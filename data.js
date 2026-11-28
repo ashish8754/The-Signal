@@ -1,6 +1,6 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-11-27T16:19:58.456Z
+   Updated: 2026-11-28T15:13:23.272Z
    Stories: 21 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-xe23l3oz",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "source": "TechCrunch",
-    "time": "20h ago",
+    "id": "rss-r0wjn4nx",
+    "topic": "LLMs & Generative AI",
+    "topicId": "llms",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "source": "OpenAI",
+    "time": "4d ago",
     "readTime": "5 min read",
-    "relevance": 87,
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    "relevance": 85,
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-ylofg8fs",
+                "id": "rss-r0wjn4nx",
                 "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
                 "source": "OpenAI",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-byg9nvjx",
+                "id": "rss-kqotrw53",
                 "title": "Introducing Tool Retrieval in the Gemini API",
                 "source": "Google Blog",
                 "time": "Nov 19",
                 "relevance": 83
             },
             {
-                "id": "rss-ucb5ki9t",
+                "id": "rss-his6q3bc",
                 "title": "Searching for distant planets with Astra",
                 "source": "OpenAI",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 82
             },
             {
-                "id": "rss-y7pnk8zi",
-                "title": "A more tailored Google Search that’s uniquely yours",
-                "source": "Google Blog",
-                "time": "3d ago",
-                "relevance": 78
+                "id": "rss-1ekmfv0j",
+                "title": "Claude Code sabotage: preliminary benchmarking",
+                "source": "Hacker News",
+                "time": "4h ago",
+                "relevance": 80
             },
             {
-                "id": "rss-wyb5577n",
-                "title": "How Gemini is changing the game for Golden State's organization and fans.",
+                "id": "rss-s2tjd9x7",
+                "title": "A more tailored Google Search that’s uniquely yours",
                 "source": "Google Blog",
-                "time": "3d ago",
-                "relevance": 76
+                "time": "4d ago",
+                "relevance": 78
             }
         ]
     },
@@ -88,31 +88,31 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-6ritc3re",
-                "title": "Z AI Releases GLM-5.4: A 750B Loop Transformer That Runs 28 Layers Twice",
+                "id": "rss-hr6nmr6d",
+                "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
                 "source": "MarkTechPost",
-                "time": "3d ago",
-                "relevance": 74
+                "time": "1d ago",
+                "relevance": 76
             },
             {
-                "id": "rss-wtakx9jf",
-                "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
+                "id": "rss-9wcm6h4h",
+                "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
                 "source": "MarkTechPost",
-                "time": "3d ago",
-                "relevance": 70
+                "time": "1d ago",
+                "relevance": 72
             },
             {
-                "id": "rss-p8cm1ljl",
-                "title": "Architect Labs Unveils Frostbite, an Interaction Net CPU Designed by AI",
+                "id": "rss-ohdijuex",
+                "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
                 "source": "MarkTechPost",
-                "time": "4d ago",
-                "relevance": 69
+                "time": "1d ago",
+                "relevance": 68
             },
             {
-                "id": "rss-0t9uj9pf",
+                "id": "rss-3thztc02",
                 "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 67
             }
         ]
@@ -124,18 +124,18 @@ const NEWSLETTER_DATA = {
         "color": "#fb923c",
         "stories": [
             {
-                "id": "rss-xe23l3oz",
+                "id": "rss-ssfxo63g",
                 "title": "Nvidia hits pause on chip shipments to Southeast Asia",
                 "source": "TechCrunch",
-                "time": "20h ago",
-                "relevance": 87
+                "time": "1d ago",
+                "relevance": 84
             },
             {
-                "id": "rss-e9ikavji",
+                "id": "rss-8v9xi5bf",
                 "title": "S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks",
                 "source": "TechCrunch",
-                "time": "1d ago",
-                "relevance": 80
+                "time": "2d ago",
+                "relevance": 78
             }
         ]
     },
@@ -146,14 +146,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-1en1cfn0",
+                "id": "rss-pejz6jcg",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-nkgcmizm",
+                "id": "rss-5rkfvdhh",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -165,7 +165,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-ipe186nt",
+        "id": "arxiv-elws6fa9",
         "title": "AnyCam: Anything Can Represent Camera for Video Generation",
         "authors": "Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang",
         "journal": "arXiv preprint",
@@ -174,7 +174,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34944v1"
     },
     {
-        "id": "arxiv-f5i5pmnj",
+        "id": "arxiv-9oh0gfeb",
         "title": "Tracking Any Point with Agentic Visual Reasoning",
         "authors": "Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu, Cheng…",
         "journal": "arXiv preprint",
@@ -183,7 +183,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34943v1"
     },
     {
-        "id": "arxiv-19lg89ul",
+        "id": "arxiv-mrgpqiit",
         "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
         "authors": "Yalin E. Sagduyu, Tugba Erpek",
         "journal": "arXiv preprint",
@@ -192,7 +192,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34942v1"
     },
     {
-        "id": "arxiv-f16gnwce",
+        "id": "arxiv-oannyw2t",
         "title": "Improving and Expanding Video Editing Capabilities Without Videos",
         "authors": "Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu,…",
         "journal": "arXiv preprint",
@@ -201,7 +201,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34941v1"
     },
     {
-        "id": "arxiv-8o6s7i1p",
+        "id": "arxiv-1hcds39y",
         "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
         "authors": "Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka…",
         "journal": "arXiv preprint",
@@ -210,7 +210,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34940v1"
     },
     {
-        "id": "arxiv-prbx2xl5",
+        "id": "arxiv-zfp6zzup",
         "title": "A Mesh for Every Moment",
         "authors": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman",
         "journal": "arXiv preprint",
@@ -222,16 +222,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-basl1rr6",
+        "id": "gh-3zvi7swd",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "266.6k",
+        "stars": "266.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-9zneb6mb",
+        "id": "gh-a7wkdek9",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so…",
         "stars": "188.2k",
@@ -240,7 +240,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-3bxifg94",
+        "id": "gh-jtoqbbpz",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "162.0k",
@@ -249,25 +249,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-a8bdrcmj",
+        "id": "gh-5wqxupfo",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.4k",
+        "stars": "169.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-d36cc06a",
+        "id": "gh-osp8axu8",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "105.8k",
+        "stars": "105.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-ly0jam79",
+        "id": "gh-8xbx87fv",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -276,10 +276,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-156r5ue6",
+        "id": "gh-akw9x4xn",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "148.9k",
+        "stars": "149.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -288,28 +288,44 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "ng-rss-ylofg8fs",
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-        "tag": "Biotech",
-        "tagClass": "biotech",
-        "source": "OpenAI"
-    },
-    {
-        "id": "ng-rss-ucb5ki9t",
-        "title": "Searching for distant planets with Astra",
-        "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "OpenAI"
-    },
-    {
-        "id": "ng-hn-50667664",
-        "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-        "desc": "Click to read more about this development.",
+        "id": "n1",
+        "title": "Quantum Error Correction Milestone Achieved",
+        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
         "tag": "Quantum",
         "tagClass": "quantum",
-        "source": "Hacker News"
+        "source": "Nature"
+    },
+    {
+        "id": "n2",
+        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
+        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
+        "tag": "Biotech",
+        "tagClass": "biotech",
+        "source": "DeepMind"
+    },
+    {
+        "id": "n3",
+        "title": "Commercial Space Stations Planned for 2027",
+        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
+        "tag": "Space",
+        "tagClass": "space",
+        "source": "SpaceNews"
+    },
+    {
+        "id": "n4",
+        "title": "Solid-State Battery Production Lines Go Live",
+        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
+        "tag": "Energy",
+        "tagClass": "energy",
+        "source": "Reuters"
+    },
+    {
+        "id": "n5",
+        "title": "Self-Healing Materials Enter Pilot Testing",
+        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
+        "tag": "Materials",
+        "tagClass": "materials",
+        "source": "MIT News"
     }
 ]
 };
