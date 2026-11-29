@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-11-28T15:13:23.272Z
-   Stories: 21 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-11-29T15:15:56.421Z
+   Stories: 24 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,13 +25,13 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-r0wjn4nx",
+    "id": "rss-m2vtmuby",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
     "source": "OpenAI",
-    "time": "4d ago",
+    "time": "5d ago",
     "readTime": "5 min read",
     "relevance": 85,
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
@@ -45,38 +45,38 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-r0wjn4nx",
+                "id": "rss-m2vtmuby",
                 "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
                 "source": "OpenAI",
-                "time": "4d ago",
+                "time": "5d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-kqotrw53",
+                "id": "rss-16ndkqqt",
                 "title": "Introducing Tool Retrieval in the Gemini API",
                 "source": "Google Blog",
                 "time": "Nov 19",
                 "relevance": 83
             },
             {
-                "id": "rss-his6q3bc",
-                "title": "Searching for distant planets with Astra",
-                "source": "OpenAI",
-                "time": "4d ago",
+                "id": "rss-e114tagi",
+                "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+                "source": "TechCrunch",
+                "time": "18h ago",
                 "relevance": 82
             },
             {
-                "id": "rss-1ekmfv0j",
-                "title": "Claude Code sabotage: preliminary benchmarking",
-                "source": "Hacker News",
-                "time": "4h ago",
-                "relevance": 80
+                "id": "rss-yuczszl1",
+                "title": "Searching for distant planets with Astra",
+                "source": "OpenAI",
+                "time": "5d ago",
+                "relevance": 82
             },
             {
-                "id": "rss-s2tjd9x7",
+                "id": "rss-yfskxg32",
                 "title": "A more tailored Google Search that’s uniquely yours",
                 "source": "Google Blog",
-                "time": "4d ago",
+                "time": "5d ago",
                 "relevance": 78
             }
         ]
@@ -88,54 +88,75 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-hr6nmr6d",
+                "id": "rss-akavzlj1",
                 "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 76
+                "time": "2d ago",
+                "relevance": 74
             },
             {
-                "id": "rss-9wcm6h4h",
-                "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+                "id": "rss-71homzzg",
+                "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
                 "source": "MarkTechPost",
                 "time": "1d ago",
                 "relevance": 72
             },
             {
-                "id": "rss-ohdijuex",
-                "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
+                "id": "rss-6ih7ju89",
+                "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 68
+                "time": "2d ago",
+                "relevance": 70
             },
             {
-                "id": "rss-3thztc02",
-                "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
+                "id": "hn-50686093",
+                "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+                "source": "Hacker News",
+                "time": "6h ago",
+                "relevance": 69
+            },
+            {
+                "id": "rss-352ou66a",
+                "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
                 "source": "MarkTechPost",
-                "time": "3d ago",
-                "relevance": 67
+                "time": "2d ago",
+                "relevance": 66
             }
         ]
     },
     {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
+        "id": "topic-opensource",
+        "name": "Open Source",
+        "icon": "⚡",
+        "color": "#4ade80",
         "stories": [
             {
-                "id": "rss-ssfxo63g",
-                "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-                "source": "TechCrunch",
-                "time": "1d ago",
-                "relevance": 84
+                "id": "hn-50688088",
+                "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+                "source": "Hacker News",
+                "time": "1h ago",
+                "relevance": 74
             },
             {
-                "id": "rss-8v9xi5bf",
-                "title": "S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-                "source": "TechCrunch",
-                "time": "2d ago",
-                "relevance": 78
+                "id": "hn-50682659",
+                "title": "PocketBase has moved off GitHub",
+                "source": "Hacker News",
+                "time": "17h ago",
+                "relevance": 71
+            },
+            {
+                "id": "hn-50676723",
+                "title": "Audible removes download option for purchased audiobooks",
+                "source": "Hacker News",
+                "time": "1d ago",
+                "relevance": 70
+            },
+            {
+                "id": "hn-50629853",
+                "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+                "source": "Hacker News",
+                "time": "4d ago",
+                "relevance": 65
             }
         ]
     },
@@ -146,14 +167,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-pejz6jcg",
+                "id": "rss-01p7o7n7",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-5rkfvdhh",
+                "id": "rss-c4vpa82t",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -165,7 +186,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-elws6fa9",
+        "id": "arxiv-fmn8nuny",
         "title": "AnyCam: Anything Can Represent Camera for Video Generation",
         "authors": "Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang",
         "journal": "arXiv preprint",
@@ -174,7 +195,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34944v1"
     },
     {
-        "id": "arxiv-9oh0gfeb",
+        "id": "arxiv-lxub6s4y",
         "title": "Tracking Any Point with Agentic Visual Reasoning",
         "authors": "Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu, Cheng…",
         "journal": "arXiv preprint",
@@ -183,7 +204,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34943v1"
     },
     {
-        "id": "arxiv-mrgpqiit",
+        "id": "arxiv-1okyjro5",
         "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
         "authors": "Yalin E. Sagduyu, Tugba Erpek",
         "journal": "arXiv preprint",
@@ -192,7 +213,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34942v1"
     },
     {
-        "id": "arxiv-oannyw2t",
+        "id": "arxiv-a3x8pwqz",
         "title": "Improving and Expanding Video Editing Capabilities Without Videos",
         "authors": "Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu,…",
         "journal": "arXiv preprint",
@@ -201,7 +222,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34941v1"
     },
     {
-        "id": "arxiv-1hcds39y",
+        "id": "arxiv-mgp29cdg",
         "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
         "authors": "Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka…",
         "journal": "arXiv preprint",
@@ -210,7 +231,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2611.34940v1"
     },
     {
-        "id": "arxiv-zfp6zzup",
+        "id": "arxiv-h5v02ld4",
         "title": "A Mesh for Every Moment",
         "authors": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman",
         "journal": "arXiv preprint",
@@ -222,16 +243,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-3zvi7swd",
+        "id": "gh-z72m5dou",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "266.7k",
+        "stars": "266.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-a7wkdek9",
+        "id": "gh-pm7xlvsh",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so…",
         "stars": "188.2k",
@@ -240,25 +261,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-jtoqbbpz",
+        "id": "gh-a2wezl5e",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.0k",
+        "stars": "162.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-5wqxupfo",
+        "id": "gh-zobl2vcb",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.3k",
+        "stars": "169.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-osp8axu8",
+        "id": "gh-irgfzf5q",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "105.7k",
@@ -267,7 +288,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-8xbx87fv",
+        "id": "gh-0hw01mgb",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -276,10 +297,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-akw9x4xn",
+        "id": "gh-xa2lc786",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "149.0k",
+        "stars": "149.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
