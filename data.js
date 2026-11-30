@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-11-29T15:15:56.421Z
-   Stories: 24 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-11-30T18:40:52.702Z
+   Stories: 20 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-m2vtmuby",
-    "topic": "LLMs & Generative AI",
-    "topicId": "llms",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "source": "OpenAI",
-    "time": "5d ago",
+    "id": "rss-w22b38je",
+    "topic": "AI Infrastructure",
+    "topicId": "infra",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "source": "TechCrunch",
+    "time": "2h ago",
     "readTime": "5 min read",
-    "relevance": 85,
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    "relevance": 91,
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-m2vtmuby",
+                "id": "rss-ba51snio",
                 "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
                 "source": "OpenAI",
-                "time": "5d ago",
+                "time": "6d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-16ndkqqt",
+                "id": "rss-u1t3o3h3",
                 "title": "Introducing Tool Retrieval in the Gemini API",
                 "source": "Google Blog",
                 "time": "Nov 19",
                 "relevance": 83
             },
             {
-                "id": "rss-e114tagi",
-                "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-                "source": "TechCrunch",
-                "time": "18h ago",
-                "relevance": 82
-            },
-            {
-                "id": "rss-yuczszl1",
+                "id": "rss-y47h7hme",
                 "title": "Searching for distant planets with Astra",
                 "source": "OpenAI",
-                "time": "5d ago",
+                "time": "6d ago",
                 "relevance": 82
             },
             {
-                "id": "rss-yfskxg32",
+                "id": "rss-j3gf9mw3",
                 "title": "A more tailored Google Search that’s uniquely yours",
                 "source": "Google Blog",
-                "time": "5d ago",
+                "time": "Nov 23",
                 "relevance": 78
+            },
+            {
+                "id": "rss-llfh36h5",
+                "title": "How Gemini is changing the game for Golden State's organization and fans.",
+                "source": "Google Blog",
+                "time": "6d ago",
+                "relevance": 76
             }
         ]
     },
@@ -88,75 +88,54 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-akavzlj1",
-                "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-                "source": "MarkTechPost",
-                "time": "2d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-71homzzg",
-                "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+                "id": "rss-a9n7s38s",
+                "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 72
+                "relevance": 77
             },
             {
-                "id": "rss-6ih7ju89",
+                "id": "rss-wvxzzvv3",
                 "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+                "source": "MarkTechPost",
+                "time": "3d ago",
+                "relevance": 70
+            },
+            {
+                "id": "rss-2c1mnb2k",
+                "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
                 "source": "MarkTechPost",
                 "time": "2d ago",
                 "relevance": 70
             },
             {
-                "id": "hn-50686093",
-                "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-                "source": "Hacker News",
-                "time": "6h ago",
-                "relevance": 69
-            },
-            {
-                "id": "rss-352ou66a",
+                "id": "rss-1r6tmsf8",
                 "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 66
             }
         ]
     },
     {
-        "id": "topic-opensource",
-        "name": "Open Source",
-        "icon": "⚡",
-        "color": "#4ade80",
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
         "stories": [
             {
-                "id": "hn-50688088",
-                "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
-                "source": "Hacker News",
-                "time": "1h ago",
-                "relevance": 74
+                "id": "rss-w22b38je",
+                "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+                "source": "TechCrunch",
+                "time": "2h ago",
+                "relevance": 91
             },
             {
-                "id": "hn-50682659",
-                "title": "PocketBase has moved off GitHub",
+                "id": "rss-l5qqcg2y",
+                "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
                 "source": "Hacker News",
-                "time": "17h ago",
-                "relevance": 71
-            },
-            {
-                "id": "hn-50676723",
-                "title": "Audible removes download option for purchased audiobooks",
-                "source": "Hacker News",
-                "time": "1d ago",
-                "relevance": 70
-            },
-            {
-                "id": "hn-50629853",
-                "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-                "source": "Hacker News",
-                "time": "4d ago",
-                "relevance": 65
+                "time": "6h ago",
+                "relevance": 72
             }
         ]
     },
@@ -167,14 +146,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-01p7o7n7",
+                "id": "rss-nk7079w2",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-c4vpa82t",
+                "id": "rss-nhhikmyl",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -186,73 +165,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-fmn8nuny",
-        "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-        "authors": "Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang",
+        "id": "arxiv-ufylltob",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael…",
         "journal": "arXiv preprint",
-        "abstract": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.34944v1"
+        "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2611.37957v1"
     },
     {
-        "id": "arxiv-lxub6s4y",
-        "title": "Tracking Any Point with Agentic Visual Reasoning",
-        "authors": "Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu, Cheng…",
+        "id": "arxiv-65rfb31w",
+        "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+        "authors": "Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin…",
         "journal": "arXiv preprint",
-        "abstract": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical…",
+        "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.34943v1"
+        "url": "http://arxiv.org/abs/2611.37956v1"
     },
     {
-        "id": "arxiv-1okyjro5",
-        "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-        "authors": "Yalin E. Sagduyu, Tugba Erpek",
+        "id": "arxiv-5pynmrya",
+        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "authors": "Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas",
         "journal": "arXiv preprint",
-        "abstract": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test…",
+        "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2611.37955v1"
+    },
+    {
+        "id": "arxiv-zl5xba86",
+        "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+        "authors": "Jacob Lin, Simon Weber, Ronald Clark",
+        "journal": "arXiv preprint",
+        "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2611.37954v1"
+    },
+    {
+        "id": "arxiv-rz3y4w4i",
+        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+        "authors": "Manush Sanchela, Pritam Anand",
+        "journal": "arXiv preprint",
+        "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens…",
         "badge": "Research",
-        "url": "http://arxiv.org/abs/2611.34942v1"
+        "url": "http://arxiv.org/abs/2611.37953v1"
     },
     {
-        "id": "arxiv-a3x8pwqz",
-        "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-        "authors": "Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu,…",
+        "id": "arxiv-3or4vjqa",
+        "title": "Native Position Reindexing for Sparse Attention",
+        "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che,…",
         "journal": "arXiv preprint",
-        "abstract": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.34941v1"
-    },
-    {
-        "id": "arxiv-mgp29cdg",
-        "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
-        "authors": "Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka…",
-        "journal": "arXiv preprint",
-        "abstract": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.34940v1"
-    },
-    {
-        "id": "arxiv-h5v02ld4",
-        "title": "A Mesh for Every Moment",
-        "authors": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman",
-        "journal": "arXiv preprint",
-        "abstract": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.34939v1"
+        "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2611.37952v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-z72m5dou",
+        "id": "gh-w32efs24",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "266.9k",
+        "stars": "267.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-pm7xlvsh",
+        "id": "gh-rcpr17lo",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so…",
         "stars": "188.2k",
@@ -261,16 +240,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-a2wezl5e",
+        "id": "gh-dxu67e5f",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.1k",
+        "stars": "162.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-zobl2vcb",
+        "id": "gh-voh64989",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.4k",
@@ -279,16 +258,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-irgfzf5q",
+        "id": "gh-widgg4a3",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "105.7k",
+        "stars": "105.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-0hw01mgb",
+        "id": "gh-b2dwzmvc",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -297,10 +276,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-xa2lc786",
+        "id": "gh-7h6x0an1",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "149.2k",
+        "stars": "149.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -309,44 +288,28 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "n1",
-        "title": "Quantum Error Correction Milestone Achieved",
-        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
-        "tag": "Quantum",
-        "tagClass": "quantum",
-        "source": "Nature"
-    },
-    {
-        "id": "n2",
-        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
-        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
+        "id": "ng-rss-3bqu73yn",
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "desc": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to…",
         "tag": "Biotech",
         "tagClass": "biotech",
-        "source": "DeepMind"
+        "source": "TechCrunch"
     },
     {
-        "id": "n3",
-        "title": "Commercial Space Stations Planned for 2027",
-        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
+        "id": "ng-rss-ba51snio",
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "tag": "Biotech",
+        "tagClass": "biotech",
+        "source": "OpenAI"
+    },
+    {
+        "id": "ng-rss-y47h7hme",
+        "title": "Searching for distant planets with Astra",
+        "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "SpaceNews"
-    },
-    {
-        "id": "n4",
-        "title": "Solid-State Battery Production Lines Go Live",
-        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
-        "tag": "Energy",
-        "tagClass": "energy",
-        "source": "Reuters"
-    },
-    {
-        "id": "n5",
-        "title": "Self-Healing Materials Enter Pilot Testing",
-        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
-        "tag": "Materials",
-        "tagClass": "materials",
-        "source": "MIT News"
+        "source": "OpenAI"
     }
 ]
 };
