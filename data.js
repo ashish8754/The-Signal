@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-11-30T18:40:52.702Z
-   Stories: 20 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-12-02T01:34:54.754Z
+   Stories: 20 | Clusters: 4 | Papers: 0 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-w22b38je",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "id": "rss-5nnrr5b7",
+    "topic": "Artificial Intelligence",
+    "topicId": "space",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "excerpt": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
     "source": "TechCrunch",
-    "time": "2h ago",
+    "time": "4h ago",
     "readTime": "5 min read",
-    "relevance": 91,
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    "relevance": 93,
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-ba51snio",
-                "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-                "source": "OpenAI",
-                "time": "6d ago",
+                "id": "rss-sxc5ohl0",
+                "title": "You can now use Claude by talking to your Apple Watch",
+                "source": "TechCrunch",
+                "time": "2h ago",
+                "relevance": 87
+            },
+            {
+                "id": "rss-q5k6s0rg",
+                "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+                "source": "TechCrunch",
+                "time": "4h ago",
                 "relevance": 85
             },
             {
-                "id": "rss-u1t3o3h3",
-                "title": "Introducing Tool Retrieval in the Gemini API",
+                "id": "rss-z5275l2c",
+                "title": "How agents are reshaping software engineering",
                 "source": "Google Blog",
-                "time": "Nov 19",
-                "relevance": 83
+                "time": "1d ago",
+                "relevance": 85
             },
             {
-                "id": "rss-y47h7hme",
-                "title": "Searching for distant planets with Astra",
+                "id": "rss-qtr6hn6f",
+                "title": "Netomi unlocks the agentic web for the enterprise",
                 "source": "OpenAI",
-                "time": "6d ago",
+                "time": "1d ago",
                 "relevance": 82
             },
             {
-                "id": "rss-j3gf9mw3",
-                "title": "A more tailored Google Search that’s uniquely yours",
-                "source": "Google Blog",
-                "time": "Nov 23",
-                "relevance": 78
-            },
-            {
-                "id": "rss-llfh36h5",
-                "title": "How Gemini is changing the game for Golden State's organization and fans.",
-                "source": "Google Blog",
-                "time": "6d ago",
-                "relevance": 76
+                "id": "rss-c9v37urn",
+                "title": "OpenAI and AWS expand partnership at re:Invent",
+                "source": "OpenAI",
+                "time": "9h ago",
+                "relevance": 80
             }
         ]
     },
@@ -88,54 +88,54 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-a9n7s38s",
+                "id": "rss-mbyj2fa8",
                 "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
+                "time": "2d ago",
+                "relevance": 75
             },
             {
-                "id": "rss-wvxzzvv3",
+                "id": "rss-maq2kzzx",
                 "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
                 "source": "MarkTechPost",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 70
             },
             {
-                "id": "rss-2c1mnb2k",
+                "id": "rss-1od8i9on",
                 "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 70
             },
             {
-                "id": "rss-1r6tmsf8",
+                "id": "rss-idzuh5pg",
                 "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
                 "source": "MarkTechPost",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 66
             }
         ]
     },
     {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
+        "id": "topic-space",
+        "name": "space",
+        "icon": "•",
+        "color": "#8b949e",
         "stories": [
             {
-                "id": "rss-w22b38je",
-                "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+                "id": "rss-5nnrr5b7",
+                "title": "SpaceX is planning to launch $19 billion of chips into space every year",
                 "source": "TechCrunch",
-                "time": "2h ago",
-                "relevance": 91
+                "time": "4h ago",
+                "relevance": 93
             },
             {
-                "id": "rss-l5qqcg2y",
-                "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+                "id": "hn-50718594",
+                "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
                 "source": "Hacker News",
-                "time": "6h ago",
-                "relevance": 72
+                "time": "7h ago",
+                "relevance": 69
             }
         ]
     },
@@ -146,14 +146,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-nk7079w2",
+                "id": "rss-2t4xosz6",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-nhhikmyl",
+                "id": "rss-50truxoi",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -165,82 +165,37 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-ufylltob",
-        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-        "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael…",
-        "journal": "arXiv preprint",
-        "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2611.37957v1"
-    },
-    {
-        "id": "arxiv-65rfb31w",
-        "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
-        "authors": "Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin…",
-        "journal": "arXiv preprint",
-        "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.37956v1"
-    },
-    {
-        "id": "arxiv-5pynmrya",
-        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-        "authors": "Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas",
-        "journal": "arXiv preprint",
-        "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2611.37955v1"
-    },
-    {
-        "id": "arxiv-zl5xba86",
-        "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
-        "authors": "Jacob Lin, Simon Weber, Ronald Clark",
-        "journal": "arXiv preprint",
-        "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2611.37954v1"
-    },
-    {
-        "id": "arxiv-rz3y4w4i",
-        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-        "authors": "Manush Sanchela, Pritam Anand",
-        "journal": "arXiv preprint",
-        "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens…",
+        "id": "p-fallback",
+        "title": "Latest AI Research Papers",
+        "authors": "Various Authors",
+        "journal": "arXiv",
+        "abstract": "Check back tomorrow for fresh research highlights.",
         "badge": "Research",
-        "url": "http://arxiv.org/abs/2611.37953v1"
-    },
-    {
-        "id": "arxiv-3or4vjqa",
-        "title": "Native Position Reindexing for Sparse Attention",
-        "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che,…",
-        "journal": "arXiv preprint",
-        "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2611.37952v1"
+        "url": "https://arxiv.org/list/cs.AI/recent"
     }
 ],
 
     repos: [
     {
-        "id": "gh-w32efs24",
+        "id": "gh-gxfpev20",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "267.2k",
+        "stars": "267.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-rcpr17lo",
+        "id": "gh-npl36xnf",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so…",
-        "stars": "188.2k",
+        "stars": "188.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-dxu67e5f",
+        "id": "gh-b5og2j9l",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "162.2k",
@@ -249,25 +204,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-voh64989",
+        "id": "gh-xlk6uu51",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.4k",
+        "stars": "169.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-widgg4a3",
+        "id": "gh-o4q41qsr",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "105.8k",
+        "stars": "105.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-b2dwzmvc",
+        "id": "gh-su5tm7pa",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -276,10 +231,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-7h6x0an1",
+        "id": "gh-lwltixhw",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "149.4k",
+        "stars": "149.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -288,28 +243,44 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "ng-rss-3bqu73yn",
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "desc": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to…",
-        "tag": "Biotech",
-        "tagClass": "biotech",
-        "source": "TechCrunch"
+        "id": "n1",
+        "title": "Quantum Error Correction Milestone Achieved",
+        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
+        "tag": "Quantum",
+        "tagClass": "quantum",
+        "source": "Nature"
     },
     {
-        "id": "ng-rss-ba51snio",
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "id": "n2",
+        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
+        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
         "tag": "Biotech",
         "tagClass": "biotech",
-        "source": "OpenAI"
+        "source": "DeepMind"
     },
     {
-        "id": "ng-rss-y47h7hme",
-        "title": "Searching for distant planets with Astra",
-        "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+        "id": "n3",
+        "title": "Commercial Space Stations Planned for 2027",
+        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "OpenAI"
+        "source": "SpaceNews"
+    },
+    {
+        "id": "n4",
+        "title": "Solid-State Battery Production Lines Go Live",
+        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
+        "tag": "Energy",
+        "tagClass": "energy",
+        "source": "Reuters"
+    },
+    {
+        "id": "n5",
+        "title": "Self-Healing Materials Enter Pilot Testing",
+        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
+        "tag": "Materials",
+        "tagClass": "materials",
+        "source": "MIT News"
     }
 ]
 };
