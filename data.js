@@ -1,6 +1,6 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-03T06:33:01.008Z
+   Updated: 2026-12-04T14:29:21.762Z
    Stories: 22 | Clusters: 5 | Papers: 6 | Repos: 7
    ============================================ */
 
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-zpo6vwvr",
-    "topic": "Artificial Intelligence",
-    "topicId": "space",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "excerpt": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "id": "rss-8xqwoqpw",
+    "topic": "AI Infrastructure",
+    "topicId": "infra",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "source": "TechCrunch",
-    "time": "4h ago",
+    "time": "1h ago",
     "readTime": "5 min read",
-    "relevance": 92,
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    "relevance": 89,
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
 },
 
     topics: [
@@ -45,75 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-4fvs25eu",
-                "title": "The demand for frontier intelligence",
-                "source": "OpenAI",
-                "time": "10h ago",
+                "id": "rss-h0hnruxq",
+                "title": "Introducing mid-conversation instructions in the Gemini API",
+                "source": "Google Blog",
+                "time": "20h ago",
                 "relevance": 88
             },
             {
-                "id": "rss-18xkzlff",
-                "title": "How agents are reshaping software engineering",
-                "source": "Google Blog",
-                "time": "2d ago",
-                "relevance": 83
-            },
-            {
-                "id": "rss-ogrjmp7a",
-                "title": "Joint statement on transition to post-quantum cryptography",
-                "source": "OpenAI",
-                "time": "22h ago",
-                "relevance": 83
-            },
-            {
-                "id": "rss-2vx6f8oo",
-                "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-                "source": "OpenAI",
-                "time": "10h ago",
-                "relevance": 82
-            },
-            {
-                "id": "rss-ay5a6v9y",
-                "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+                "id": "rss-98ue7m82",
+                "title": "How we measure alignment",
                 "source": "OpenAI",
                 "time": "1d ago",
-                "relevance": 80
-            }
-        ]
-    },
-    {
-        "id": "topic-agents",
-        "name": "AI Agents & Autonomy",
-        "icon": "◉",
-        "color": "#c9862e",
-        "stories": [
-            {
-                "id": "rss-fk0959bd",
-                "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-                "source": "TechCrunch",
-                "time": "13h ago",
-                "relevance": 80
+                "relevance": 87
             },
             {
-                "id": "rss-cvp13nc3",
-                "title": "Agent harnesses need their eBPF",
-                "source": "Hacker News",
-                "time": "2h ago",
-                "relevance": 76
+                "id": "rss-5h0s7pqi",
+                "title": "The demand for frontier intelligence",
+                "source": "OpenAI",
+                "time": "1d ago",
+                "relevance": 85
             },
             {
-                "id": "rss-5rs7h9ad",
-                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-                "source": "VentureBeat",
-                "time": "Aug 27",
-                "relevance": 69
+                "id": "rss-93vm1kgn",
+                "title": "How agents are reshaping software engineering",
+                "source": "Google Blog",
+                "time": "3d ago",
+                "relevance": 83
             },
             {
-                "id": "rss-4n0fdbrj",
-                "title": "Orchestration is the new challenge for CX in the age of AI agents",
-                "source": "VentureBeat",
-                "time": "Aug 26",
-                "relevance": 69
+                "id": "rss-hpq9onlr",
+                "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+                "source": "OpenAI",
+                "time": "1d ago",
+                "relevance": 81
             }
         ]
     },
@@ -124,47 +88,83 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-fyzznt2b",
-                "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+                "id": "rss-arq3aice",
+                "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
                 "source": "MarkTechPost",
-                "time": "4d ago",
-                "relevance": 75
+                "time": "2d ago",
+                "relevance": 74
             },
             {
-                "id": "rss-c19ahymp",
-                "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+                "id": "rss-3m4gsrgc",
+                "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
                 "source": "MarkTechPost",
-                "time": "1d ago",
+                "time": "2d ago",
                 "relevance": 70
             },
             {
-                "id": "rss-y5jmivse",
-                "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+                "id": "rss-bfmd2y39",
+                "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
                 "source": "MarkTechPost",
                 "time": "2d ago",
-                "relevance": 67
+                "relevance": 69
+            },
+            {
+                "id": "rss-vx20745j",
+                "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 69
             }
         ]
     },
     {
-        "id": "topic-space",
-        "name": "space",
-        "icon": "•",
-        "color": "#8b949e",
+        "id": "topic-agents",
+        "name": "AI Agents & Autonomy",
+        "icon": "◉",
+        "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-zpo6vwvr",
-                "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-                "source": "TechCrunch",
-                "time": "4h ago",
-                "relevance": 92
+                "id": "hn-50752625",
+                "title": "Honeypots that hack the hacking agent back",
+                "source": "Hacker News",
+                "time": "17h ago",
+                "relevance": 70
             },
             {
-                "id": "hn-50730556",
-                "title": "Nvidia partners with SpaceX to launch datacenters into space",
-                "source": "Hacker News",
-                "time": "14h ago",
-                "relevance": 77
+                "id": "rss-n573ewav",
+                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+                "source": "VentureBeat",
+                "time": "Aug 27",
+                "relevance": 69
+            },
+            {
+                "id": "rss-41rr1qss",
+                "title": "Orchestration is the new challenge for CX in the age of AI agents",
+                "source": "VentureBeat",
+                "time": "Aug 26",
+                "relevance": 69
+            }
+        ]
+    },
+    {
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
+        "stories": [
+            {
+                "id": "rss-8xqwoqpw",
+                "title": "The biggest obstacle to runaway AI is paying for compute",
+                "source": "TechCrunch",
+                "time": "1h ago",
+                "relevance": 89
+            },
+            {
+                "id": "rss-j3ztip8r",
+                "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+                "source": "TechCrunch",
+                "time": "13h ago",
+                "relevance": 85
             }
         ]
     },
@@ -175,18 +175,18 @@ const NEWSLETTER_DATA = {
         "color": "#4ade80",
         "stories": [
             {
-                "id": "rss-p4f6h1dt",
-                "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-                "source": "TechCrunch",
-                "time": "11h ago",
-                "relevance": 88
+                "id": "hn-50749139",
+                "title": "Rex is now available to everyone",
+                "source": "Hacker News",
+                "time": "21h ago",
+                "relevance": 70
             },
             {
-                "id": "hn-50712085",
-                "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+                "id": "hn-50757204",
+                "title": "Future of Software Is Open Source",
                 "source": "Hacker News",
-                "time": "1d ago",
-                "relevance": 66
+                "time": "7h ago",
+                "relevance": 70
             }
         ]
     }
@@ -194,91 +194,91 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-h6bnz0sp",
-        "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-        "authors": "Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu,…",
+        "id": "arxiv-8lxl4s4v",
+        "title": "Agentic Geometric Perception",
+        "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen…",
         "journal": "arXiv preprint",
-        "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.04362v1"
-    },
-    {
-        "id": "arxiv-5n5l1bit",
-        "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-        "authors": "Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu",
-        "journal": "arXiv preprint",
-        "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.04361v1"
-    },
-    {
-        "id": "arxiv-nid0xxpg",
-        "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-        "authors": "Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim,…",
-        "journal": "arXiv preprint",
-        "abstract": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly…",
+        "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.04359v1"
+        "url": "http://arxiv.org/abs/2612.06322v1"
     },
     {
-        "id": "arxiv-8aubkenm",
-        "title": "SomaWAM: Learning How the Body Meets the World",
-        "authors": "Yinxi Wang, Yiming Zhang, Jiaming Liu, Hao Chen, Zeping Xi,…",
+        "id": "arxiv-6w40dyv5",
+        "title": "Linear? Representation? Hypothesis?",
+        "authors": "Benjamin Heinzerling, Kentaro Inui",
         "journal": "arXiv preprint",
-        "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.04358v1"
+        "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment…",
+        "badge": "NLP",
+        "url": "http://arxiv.org/abs/2612.06321v1"
     },
     {
-        "id": "arxiv-rc8kd1dv",
-        "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-        "authors": "Guian Fang, Hai Ci, Mike Zheng Shou",
+        "id": "arxiv-pgum4pnu",
+        "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+        "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav…",
         "journal": "arXiv preprint",
-        "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.04360v1"
+        "abstract": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.06320v1"
     },
     {
-        "id": "arxiv-f8vqfk0i",
-        "title": "Grounded Policy Learning for Computer Use Agents",
-        "authors": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin",
+        "id": "arxiv-sft2e0nd",
+        "title": "Learning to Learn Experiential Knowledge",
+        "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze…",
         "journal": "arXiv preprint",
-        "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.04357v1"
+        "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective,…",
+        "badge": "NLP",
+        "url": "http://arxiv.org/abs/2612.06319v1"
+    },
+    {
+        "id": "arxiv-9atza5si",
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan…",
+        "journal": "arXiv preprint",
+        "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.06318v1"
+    },
+    {
+        "id": "arxiv-ee9cjh6r",
+        "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+        "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin…",
+        "journal": "arXiv preprint",
+        "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.06316v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-jqi0f5zv",
+        "id": "gh-lxlqc32l",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "267.9k",
+        "stars": "268.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-7rdyr8bx",
+        "id": "gh-gz84r0ak",
         "name": "Significant-Gravitas/AutoGPT",
-        "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so…",
+        "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-y2ne3mrw",
+        "id": "gh-f7dx1j69",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.3k",
+        "stars": "162.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-w59vx0j5",
+        "id": "gh-ux9pnrl3",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.6k",
@@ -287,16 +287,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-azst0sc5",
+        "id": "gh-9tm19v3i",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "105.9k",
+        "stars": "106.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-tm8l1m7k",
+        "id": "gh-p9p2kbu3",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -305,10 +305,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-79biprki",
+        "id": "gh-kbsp636y",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "149.7k",
+        "stars": "149.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -317,44 +317,44 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "ng-rss-zpo6vwvr",
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "TechCrunch"
-    },
-    {
-        "id": "ng-rss-ogrjmp7a",
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "desc": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "id": "n1",
+        "title": "Quantum Error Correction Milestone Achieved",
+        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
         "tag": "Quantum",
         "tagClass": "quantum",
-        "source": "OpenAI"
+        "source": "Nature"
     },
     {
-        "id": "ng-rss-ynn8tjom",
-        "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
-        "desc": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open…",
+        "id": "n2",
+        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
+        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
+        "tag": "Biotech",
+        "tagClass": "biotech",
+        "source": "DeepMind"
+    },
+    {
+        "id": "n3",
+        "title": "Commercial Space Stations Planned for 2027",
+        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "MarkTechPost"
+        "source": "SpaceNews"
     },
     {
-        "id": "ng-hn-50730556",
-        "title": "Nvidia partners with SpaceX to launch datacenters into space",
-        "desc": "Click to read more about this development.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "Hacker News"
+        "id": "n4",
+        "title": "Solid-State Battery Production Lines Go Live",
+        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
+        "tag": "Energy",
+        "tagClass": "energy",
+        "source": "Reuters"
     },
     {
-        "id": "ng-rss-rih5p1l5",
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "desc": "Comments",
-        "tag": "Quantum",
-        "tagClass": "quantum",
-        "source": "Hacker News"
+        "id": "n5",
+        "title": "Self-Healing Materials Enter Pilot Testing",
+        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
+        "tag": "Materials",
+        "tagClass": "materials",
+        "source": "MIT News"
     }
 ]
 };
