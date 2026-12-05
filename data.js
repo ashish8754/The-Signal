@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-04T14:29:21.762Z
-   Stories: 22 | Clusters: 5 | Papers: 6 | Repos: 7
+   Updated: 2026-12-05T15:20:34.241Z
+   Stories: 23 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-8xqwoqpw",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "source": "TechCrunch",
-    "time": "1h ago",
+    "id": "rss-bwl73uoe",
+    "topic": "LLMs & Generative AI",
+    "topicId": "llms",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "source": "Google Blog",
+    "time": "1d ago",
     "readTime": "5 min read",
-    "relevance": 89,
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    "relevance": 85,
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-h0hnruxq",
+                "id": "rss-bwl73uoe",
                 "title": "Introducing mid-conversation instructions in the Gemini API",
                 "source": "Google Blog",
-                "time": "20h ago",
-                "relevance": 88
-            },
-            {
-                "id": "rss-98ue7m82",
-                "title": "How we measure alignment",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 87
-            },
-            {
-                "id": "rss-5h0s7pqi",
-                "title": "The demand for frontier intelligence",
-                "source": "OpenAI",
                 "time": "1d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-93vm1kgn",
+                "id": "rss-wzoazsbq",
+                "title": "How we measure alignment",
+                "source": "OpenAI",
+                "time": "2d ago",
+                "relevance": 85
+            },
+            {
+                "id": "rss-15teybhb",
                 "title": "How agents are reshaping software engineering",
                 "source": "Google Blog",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 83
             },
             {
-                "id": "rss-hpq9onlr",
+                "id": "rss-307cet8h",
+                "title": "Expanding AI access for California’s public servants",
+                "source": "OpenAI",
+                "time": "23h ago",
+                "relevance": 83
+            },
+            {
+                "id": "rss-eaxigmvp",
                 "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 81
+                "time": "2d ago",
+                "relevance": 79
             }
         ]
     },
@@ -88,61 +88,39 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-arq3aice",
-                "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-                "source": "MarkTechPost",
-                "time": "2d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-3m4gsrgc",
-                "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-                "source": "MarkTechPost",
-                "time": "2d ago",
-                "relevance": 70
-            },
-            {
-                "id": "rss-bfmd2y39",
-                "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-                "source": "MarkTechPost",
-                "time": "2d ago",
-                "relevance": 69
-            },
-            {
-                "id": "rss-vx20745j",
-                "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+                "id": "rss-7yw9ilvr",
+                "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 69
-            }
-        ]
-    },
-    {
-        "id": "topic-agents",
-        "name": "AI Agents & Autonomy",
-        "icon": "◉",
-        "color": "#c9862e",
-        "stories": [
+                "relevance": 77
+            },
             {
-                "id": "hn-50752625",
-                "title": "Honeypots that hack the hacking agent back",
+                "id": "rss-cm6kwzy5",
+                "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 77
+            },
+            {
+                "id": "rss-6b6v3m2m",
+                "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 77
+            },
+            {
+                "id": "hn-50767519",
+                "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
                 "source": "Hacker News",
                 "time": "17h ago",
+                "relevance": 71
+            },
+            {
+                "id": "rss-htjntbd3",
+                "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+                "source": "MarkTechPost",
+                "time": "1d ago",
                 "relevance": 70
-            },
-            {
-                "id": "rss-n573ewav",
-                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-                "source": "VentureBeat",
-                "time": "Aug 27",
-                "relevance": 69
-            },
-            {
-                "id": "rss-41rr1qss",
-                "title": "Orchestration is the new challenge for CX in the age of AI agents",
-                "source": "VentureBeat",
-                "time": "Aug 26",
-                "relevance": 69
             }
         ]
     },
@@ -153,40 +131,40 @@ const NEWSLETTER_DATA = {
         "color": "#fb923c",
         "stories": [
             {
-                "id": "rss-8xqwoqpw",
-                "title": "The biggest obstacle to runaway AI is paying for compute",
+                "id": "rss-rmqeke9l",
+                "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
                 "source": "TechCrunch",
-                "time": "1h ago",
-                "relevance": 89
+                "time": "17h ago",
+                "relevance": 81
             },
             {
-                "id": "rss-j3ztip8r",
-                "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+                "id": "rss-9dd1z575",
+                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
                 "source": "TechCrunch",
                 "time": "13h ago",
-                "relevance": 85
+                "relevance": 81
             }
         ]
     },
     {
-        "id": "topic-opensource",
-        "name": "Open Source",
-        "icon": "⚡",
-        "color": "#4ade80",
+        "id": "topic-agents",
+        "name": "AI Agents & Autonomy",
+        "icon": "◉",
+        "color": "#c9862e",
         "stories": [
             {
-                "id": "hn-50749139",
-                "title": "Rex is now available to everyone",
-                "source": "Hacker News",
-                "time": "21h ago",
-                "relevance": 70
+                "id": "rss-04nf4t7a",
+                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+                "source": "VentureBeat",
+                "time": "Aug 27",
+                "relevance": 69
             },
             {
-                "id": "hn-50757204",
-                "title": "Future of Software Is Open Source",
-                "source": "Hacker News",
-                "time": "7h ago",
-                "relevance": 70
+                "id": "rss-i0a1v78z",
+                "title": "Orchestration is the new challenge for CX in the age of AI agents",
+                "source": "VentureBeat",
+                "time": "Aug 26",
+                "relevance": 69
             }
         ]
     }
@@ -194,7 +172,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-8lxl4s4v",
+        "id": "arxiv-skacr4k5",
         "title": "Agentic Geometric Perception",
         "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen…",
         "journal": "arXiv preprint",
@@ -203,7 +181,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06322v1"
     },
     {
-        "id": "arxiv-6w40dyv5",
+        "id": "arxiv-xv8s9pzs",
         "title": "Linear? Representation? Hypothesis?",
         "authors": "Benjamin Heinzerling, Kentaro Inui",
         "journal": "arXiv preprint",
@@ -212,7 +190,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06321v1"
     },
     {
-        "id": "arxiv-pgum4pnu",
+        "id": "arxiv-8z36o5d7",
         "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
         "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav…",
         "journal": "arXiv preprint",
@@ -221,7 +199,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06320v1"
     },
     {
-        "id": "arxiv-sft2e0nd",
+        "id": "arxiv-3a4dmpfs",
         "title": "Learning to Learn Experiential Knowledge",
         "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze…",
         "journal": "arXiv preprint",
@@ -230,7 +208,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06319v1"
     },
     {
-        "id": "arxiv-9atza5si",
+        "id": "arxiv-89h5n6xh",
         "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
         "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan…",
         "journal": "arXiv preprint",
@@ -239,7 +217,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06318v1"
     },
     {
-        "id": "arxiv-ee9cjh6r",
+        "id": "arxiv-abk1zsrr",
         "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
         "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin…",
         "journal": "arXiv preprint",
@@ -251,16 +229,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-lxlqc32l",
+        "id": "gh-jsm0ueb7",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "268.2k",
+        "stars": "268.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-gz84r0ak",
+        "id": "gh-030ay9bn",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.3k",
@@ -269,16 +247,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-f7dx1j69",
+        "id": "gh-ubv4hbr1",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.4k",
+        "stars": "162.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-ux9pnrl3",
+        "id": "gh-cx4klksk",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.6k",
@@ -287,7 +265,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-9tm19v3i",
+        "id": "gh-r2ymsfh3",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -296,7 +274,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-p9p2kbu3",
+        "id": "gh-1c5chtdm",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -305,10 +283,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-kbsp636y",
+        "id": "gh-n5j6a82r",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "149.9k",
+        "stars": "150.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
