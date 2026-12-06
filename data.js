@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-05T15:20:34.241Z
-   Stories: 23 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-12-06T15:23:47.257Z
+   Stories: 28 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-bwl73uoe",
-    "topic": "LLMs & Generative AI",
-    "topicId": "llms",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-    "source": "Google Blog",
-    "time": "1d ago",
+    "id": "rss-twfj8lya",
+    "topic": "AI Infrastructure",
+    "topicId": "infra",
+    "title": "Jensen Huang does not recall",
+    "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "source": "TechCrunch",
+    "time": "22h ago",
     "readTime": "5 min read",
-    "relevance": 85,
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    "relevance": 86,
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
 },
 
     topics: [
@@ -45,38 +45,38 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-bwl73uoe",
-                "title": "Introducing mid-conversation instructions in the Gemini API",
-                "source": "Google Blog",
-                "time": "1d ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-wzoazsbq",
+                "id": "rss-ansq8jfj",
                 "title": "How we measure alignment",
                 "source": "OpenAI",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-15teybhb",
+                "id": "rss-jn767c6n",
+                "title": "Introducing mid-conversation instructions in the Gemini API",
+                "source": "Google Blog",
+                "time": "2d ago",
+                "relevance": 83
+            },
+            {
+                "id": "rss-6qyv9jxr",
                 "title": "How agents are reshaping software engineering",
                 "source": "Google Blog",
-                "time": "4d ago",
+                "time": "5d ago",
                 "relevance": 83
             },
             {
-                "id": "rss-307cet8h",
+                "id": "rss-oof51q9w",
                 "title": "Expanding AI access for California’s public servants",
                 "source": "OpenAI",
-                "time": "23h ago",
-                "relevance": 83
+                "time": "1d ago",
+                "relevance": 80
             },
             {
-                "id": "rss-eaxigmvp",
-                "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+                "id": "rss-l98zk8qz",
+                "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
                 "source": "OpenAI",
-                "time": "2d ago",
+                "time": "1d ago",
                 "relevance": 79
             }
         ]
@@ -88,61 +88,25 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-7yw9ilvr",
+                "id": "rss-fyx4tzkj",
                 "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
+                "time": "2d ago",
+                "relevance": 75
             },
             {
-                "id": "rss-cm6kwzy5",
+                "id": "rss-4i80g7y5",
                 "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
+                "time": "2d ago",
+                "relevance": 75
             },
             {
-                "id": "rss-6b6v3m2m",
-                "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
-            },
-            {
-                "id": "hn-50767519",
-                "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-                "source": "Hacker News",
-                "time": "17h ago",
-                "relevance": 71
-            },
-            {
-                "id": "rss-htjntbd3",
+                "id": "rss-y09ja92i",
                 "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 70
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "rss-rmqeke9l",
-                "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-                "source": "TechCrunch",
-                "time": "17h ago",
-                "relevance": 81
-            },
-            {
-                "id": "rss-9dd1z575",
-                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-                "source": "TechCrunch",
-                "time": "13h ago",
-                "relevance": 81
+                "time": "2d ago",
+                "relevance": 68
             }
         ]
     },
@@ -153,18 +117,47 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-04nf4t7a",
+                "id": "hn-50779419",
+                "title": "The bitter lesson for agent memory",
+                "source": "Hacker News",
+                "time": "15h ago",
+                "relevance": 70
+            },
+            {
+                "id": "rss-w5ymj7kt",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-i0a1v78z",
+                "id": "rss-51soama2",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
                 "relevance": 69
+            }
+        ]
+    },
+    {
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
+        "stories": [
+            {
+                "id": "rss-twfj8lya",
+                "title": "Jensen Huang does not recall",
+                "source": "TechCrunch",
+                "time": "22h ago",
+                "relevance": 86
+            },
+            {
+                "id": "rss-ios0m7hn",
+                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                "source": "TechCrunch",
+                "time": "1d ago",
+                "relevance": 78
             }
         ]
     }
@@ -172,7 +165,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-skacr4k5",
+        "id": "arxiv-vnteru6j",
         "title": "Agentic Geometric Perception",
         "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen…",
         "journal": "arXiv preprint",
@@ -181,7 +174,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06322v1"
     },
     {
-        "id": "arxiv-xv8s9pzs",
+        "id": "arxiv-t10asfrf",
         "title": "Linear? Representation? Hypothesis?",
         "authors": "Benjamin Heinzerling, Kentaro Inui",
         "journal": "arXiv preprint",
@@ -190,7 +183,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06321v1"
     },
     {
-        "id": "arxiv-8z36o5d7",
+        "id": "arxiv-9mvzxw5m",
         "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
         "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav…",
         "journal": "arXiv preprint",
@@ -199,7 +192,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06320v1"
     },
     {
-        "id": "arxiv-3a4dmpfs",
+        "id": "arxiv-5lnkas6l",
         "title": "Learning to Learn Experiential Knowledge",
         "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze…",
         "journal": "arXiv preprint",
@@ -208,7 +201,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06319v1"
     },
     {
-        "id": "arxiv-89h5n6xh",
+        "id": "arxiv-joacazu9",
         "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
         "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan…",
         "journal": "arXiv preprint",
@@ -217,7 +210,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.06318v1"
     },
     {
-        "id": "arxiv-abk1zsrr",
+        "id": "arxiv-csjll0fc",
         "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
         "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin…",
         "journal": "arXiv preprint",
@@ -229,16 +222,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-jsm0ueb7",
+        "id": "gh-t8uchtv2",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "268.5k",
+        "stars": "268.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-030ay9bn",
+        "id": "gh-gfv5zw0i",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.3k",
@@ -247,7 +240,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-ubv4hbr1",
+        "id": "gh-nfcj1epr",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "162.5k",
@@ -256,16 +249,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-cx4klksk",
+        "id": "gh-45ll90u3",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.6k",
+        "stars": "169.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-r2ymsfh3",
+        "id": "gh-emh954e5",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -274,7 +267,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-1c5chtdm",
+        "id": "gh-bft6dzvz",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -283,10 +276,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-n5j6a82r",
+        "id": "gh-8yys3gkh",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.1k",
+        "stars": "150.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
