@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-06T15:23:47.257Z
-   Stories: 28 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-12-07T18:45:03.676Z
+   Stories: 23 | Clusters: 5 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-twfj8lya",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "Jensen Huang does not recall",
-    "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "id": "rss-8z3u0jo9",
+    "topic": "Artificial Intelligence",
+    "topicId": "space",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
     "source": "TechCrunch",
-    "time": "22h ago",
+    "time": "4h ago",
     "readTime": "5 min read",
-    "relevance": 86,
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    "relevance": 90,
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
 },
 
     topics: [
@@ -45,39 +45,75 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-ansq8jfj",
+                "id": "rss-2jru9i9x",
                 "title": "How we measure alignment",
                 "source": "OpenAI",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-jn767c6n",
+                "id": "rss-ir6jp8pz",
                 "title": "Introducing mid-conversation instructions in the Gemini API",
                 "source": "Google Blog",
-                "time": "2d ago",
+                "time": "4d ago",
                 "relevance": 83
             },
             {
-                "id": "rss-6qyv9jxr",
+                "id": "rss-os2j7s2y",
                 "title": "How agents are reshaping software engineering",
                 "source": "Google Blog",
-                "time": "5d ago",
+                "time": "Nov 30",
                 "relevance": 83
             },
             {
-                "id": "rss-oof51q9w",
+                "id": "rss-sj57jaia",
                 "title": "Expanding AI access for California’s public servants",
                 "source": "OpenAI",
-                "time": "1d ago",
+                "time": "3d ago",
+                "relevance": 78
+            },
+            {
+                "id": "rss-j42s2mnh",
+                "title": "3 Gemini holiday trends — and prompts to try",
+                "source": "Google Blog",
+                "time": "4d ago",
+                "relevance": 77
+            }
+        ]
+    },
+    {
+        "id": "topic-opensource",
+        "name": "Open Source",
+        "icon": "⚡",
+        "color": "#4ade80",
+        "stories": [
+            {
+                "id": "rss-7sry4xre",
+                "title": "Cohere updates its open source transcription model, launches a nano version",
+                "source": "TechCrunch",
+                "time": "4h ago",
+                "relevance": 88
+            },
+            {
+                "id": "rss-ul5eqc6a",
+                "title": "GitHub needs collective moderation primitives",
+                "source": "Hacker News",
+                "time": "1h ago",
                 "relevance": 80
             },
             {
-                "id": "rss-l98zk8qz",
-                "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 79
+                "id": "hn-50797207",
+                "title": "Little Snitch 7 is available",
+                "source": "Hacker News",
+                "time": "2h ago",
+                "relevance": 76
+            },
+            {
+                "id": "hn-50790663",
+                "title": "FreeCAD 26.3 released, moving to three releases a year",
+                "source": "Hacker News",
+                "time": "15h ago",
+                "relevance": 69
             }
         ]
     },
@@ -88,25 +124,47 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-fyx4tzkj",
+                "id": "rss-qti3xxzg",
+                "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 76
+            },
+            {
+                "id": "rss-c49im3wp",
                 "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-4i80g7y5",
-                "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+                "id": "rss-r3bxjin8",
+                "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
                 "source": "MarkTechPost",
                 "time": "2d ago",
-                "relevance": 75
+                "relevance": 67
+            }
+        ]
+    },
+    {
+        "id": "topic-space",
+        "name": "space",
+        "icon": "•",
+        "color": "#8b949e",
+        "stories": [
+            {
+                "id": "rss-8z3u0jo9",
+                "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+                "source": "TechCrunch",
+                "time": "4h ago",
+                "relevance": 90
             },
             {
-                "id": "rss-y09ja92i",
-                "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-                "source": "MarkTechPost",
-                "time": "2d ago",
-                "relevance": 68
+                "id": "hn-50794287",
+                "title": "Tesla and SpaceX end talks over merger",
+                "source": "Hacker News",
+                "time": "6h ago",
+                "relevance": 73
             }
         ]
     },
@@ -117,47 +175,18 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "hn-50779419",
-                "title": "The bitter lesson for agent memory",
-                "source": "Hacker News",
-                "time": "15h ago",
-                "relevance": 70
-            },
-            {
-                "id": "rss-w5ymj7kt",
+                "id": "rss-7ffnwvkt",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-51soama2",
+                "id": "rss-okbxtrme",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
                 "relevance": 69
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "rss-twfj8lya",
-                "title": "Jensen Huang does not recall",
-                "source": "TechCrunch",
-                "time": "22h ago",
-                "relevance": 86
-            },
-            {
-                "id": "rss-ios0m7hn",
-                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-                "source": "TechCrunch",
-                "time": "1d ago",
-                "relevance": 78
             }
         ]
     }
@@ -165,73 +194,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-vnteru6j",
-        "title": "Agentic Geometric Perception",
-        "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen…",
+        "id": "arxiv-cpwoy5z1",
+        "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+        "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc…",
         "journal": "arXiv preprint",
-        "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where…",
+        "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.06322v1"
+        "url": "http://arxiv.org/abs/2612.07985v1"
     },
     {
-        "id": "arxiv-t10asfrf",
-        "title": "Linear? Representation? Hypothesis?",
-        "authors": "Benjamin Heinzerling, Kentaro Inui",
+        "id": "arxiv-53xbvdkq",
+        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+        "authors": "George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna,…",
         "journal": "arXiv preprint",
-        "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment…",
-        "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.06321v1"
+        "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.07984v1"
     },
     {
-        "id": "arxiv-9mvzxw5m",
-        "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-        "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav…",
+        "id": "arxiv-cu8wibz4",
+        "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+        "authors": "Jaehyeok Kim, Dan Xu",
         "journal": "arXiv preprint",
-        "abstract": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and…",
+        "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.06320v1"
+        "url": "http://arxiv.org/abs/2612.07983v1"
     },
     {
-        "id": "arxiv-5lnkas6l",
-        "title": "Learning to Learn Experiential Knowledge",
-        "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze…",
+        "id": "arxiv-gld06s71",
+        "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+        "authors": "Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu,…",
         "journal": "arXiv preprint",
-        "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective,…",
-        "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.06319v1"
-    },
-    {
-        "id": "arxiv-joacazu9",
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan…",
-        "journal": "arXiv preprint",
-        "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their…",
+        "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.06318v1"
+        "url": "http://arxiv.org/abs/2612.07981v1"
     },
     {
-        "id": "arxiv-csjll0fc",
-        "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-        "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin…",
+        "id": "arxiv-bcmeld0r",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
         "journal": "arXiv preprint",
-        "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and…",
+        "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the…",
+        "badge": "Robotics",
+        "url": "http://arxiv.org/abs/2612.07980v1"
+    },
+    {
+        "id": "arxiv-xx5152br",
+        "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+        "authors": "Alican Karaomer, Yordanka Velikova, Liming Kuang, Luca…",
+        "journal": "arXiv preprint",
+        "abstract": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.06316v1"
+        "url": "http://arxiv.org/abs/2612.07976v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-t8uchtv2",
+        "id": "gh-vxkz89qw",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "268.7k",
+        "stars": "269.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-gfv5zw0i",
+        "id": "gh-at8sfyik",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.3k",
@@ -240,16 +269,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-nfcj1epr",
+        "id": "gh-ushter97",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.5k",
+        "stars": "162.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-45ll90u3",
+        "id": "gh-qynkv70k",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.7k",
@@ -258,7 +287,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-emh954e5",
+        "id": "gh-pufasjuv",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -267,7 +296,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-bft6dzvz",
+        "id": "gh-rou7gucc",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -276,10 +305,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-8yys3gkh",
+        "id": "gh-1i77bjrc",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.2k",
+        "stars": "150.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -288,44 +317,28 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "n1",
-        "title": "Quantum Error Correction Milestone Achieved",
-        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
-        "tag": "Quantum",
-        "tagClass": "quantum",
-        "source": "Nature"
-    },
-    {
-        "id": "n2",
-        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
-        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
-        "tag": "Biotech",
-        "tagClass": "biotech",
-        "source": "DeepMind"
-    },
-    {
-        "id": "n3",
-        "title": "Commercial Space Stations Planned for 2027",
-        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
+        "id": "ng-rss-8z3u0jo9",
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "desc": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "SpaceNews"
+        "source": "TechCrunch"
     },
     {
-        "id": "n4",
-        "title": "Solid-State Battery Production Lines Go Live",
-        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
-        "tag": "Energy",
-        "tagClass": "energy",
-        "source": "Reuters"
+        "id": "ng-rss-vejwcc5m",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "tag": "Quantum",
+        "tagClass": "quantum",
+        "source": "OpenAI"
     },
     {
-        "id": "n5",
-        "title": "Self-Healing Materials Enter Pilot Testing",
-        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
-        "tag": "Materials",
-        "tagClass": "materials",
-        "source": "MIT News"
+        "id": "ng-hn-50794287",
+        "title": "Tesla and SpaceX end talks over merger",
+        "desc": "Click to read more about this development.",
+        "tag": "Space",
+        "tagClass": "space",
+        "source": "Hacker News"
     }
 ]
 };
