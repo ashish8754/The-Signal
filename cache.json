@@ -1,6 +1,222 @@
 {
   "stories": [
     {
+      "id": "rss-isfb4t38",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "source": "TechCrunch",
+      "time": "Just now",
+      "rawDate": "2026-12-08 17:00:38",
+      "topic": "infra",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "score": 93,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-3ufu599v",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "source": "TechCrunch",
+      "time": "1h ago",
+      "rawDate": "2026-12-08 16:00:00",
+      "topic": "agents",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "score": 86.33333333333333,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-b66g0b61",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google Blog",
+      "time": "4d ago",
+      "rawDate": "2026-12-03 18:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "score": 83,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-n0412udn",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "source": "OpenAI",
+      "time": "12h ago",
+      "rawDate": "2026-12-08 05:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "score": 82.5,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-jwgkpash",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "Google Blog",
+      "time": "23h ago",
+      "rawDate": "2026-12-07 18:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "score": 80.5,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-hyn3f9b6",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI",
+      "time": "4d ago",
+      "rawDate": "2026-12-04 16:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "score": 77.85714285714286,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-9rzhw20u",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google Blog",
+      "time": "5d ago",
+      "rawDate": "2026-12-03 14:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "score": 77.44444444444444,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-t9f7gjpx",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "time": "3d ago",
+      "rawDate": "2026-12-05 09:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 76.81818181818181,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "hn-50810109",
+      "title": "Plasma physics progress towards fusion energy",
+      "source": "Hacker News",
+      "time": "1h ago",
+      "rawDate": "2026-12-08T16:04:57.000Z",
+      "topic": "energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "description": "",
+      "score": 75.33333333333333,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-t4u9o3fs",
+      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "source": "MarkTechPost",
+      "time": "4d ago",
+      "rawDate": "2026-12-04 16:37:31",
+      "topic": "llms",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "description": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost .",
+      "score": 75,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-f6bdb9jp",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "source": "MarkTechPost",
+      "time": "4d ago",
+      "rawDate": "2026-12-04 10:50:28",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "description": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
+      "score": 75,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-jcwcwmvn",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI",
+      "time": "4d ago",
+      "rawDate": "2026-12-04 00:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "score": 75,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-euyr6xwj",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "source": "MarkTechPost",
+      "time": "2d ago",
+      "rawDate": "2026-12-06 04:15:25",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "description": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
+      "score": 74.0909090909091,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-vz6zrce4",
+      "title": "The latest AI news we announced in November 2026",
+      "source": "Google Blog",
+      "time": "5d ago",
+      "rawDate": "2026-12-03 17:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "description": "Here are Google’s latest AI updates from November 2026",
+      "score": 73,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "hn-50805459",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "source": "Hacker News",
+      "time": "9h ago",
+      "rawDate": "2026-12-08T07:54:20.000Z",
+      "topic": "llms",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "description": "",
+      "score": 70.33333333333333,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-mvxcbrr4",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-xqogt9nq",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
+      "id": "rss-3e96a0yp",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "source": "MarkTechPost",
+      "time": "3d ago",
+      "rawDate": "2026-12-05 15:18:20",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "description": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
+      "score": 67,
+      "cachedAt": "2026-12-08T17:51:02.472Z"
+    },
+    {
       "id": "rss-8z3u0jo9",
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
       "source": "TechCrunch",
@@ -37,18 +253,6 @@
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
-      "id": "rss-ir6jp8pz",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "source": "Google Blog",
-      "time": "4d ago",
-      "rawDate": "2026-12-03 18:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "score": 83,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
       "id": "rss-os2j7s2y",
       "title": "How agents are reshaping software engineering",
       "source": "Google Blog",
@@ -73,54 +277,6 @@
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
-      "id": "rss-sj57jaia",
-      "title": "Expanding AI access for California’s public servants",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-04 16:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "score": 77.85714285714286,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-j42s2mnh",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "source": "Google Blog",
-      "time": "4d ago",
-      "rawDate": "2026-12-03 14:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "score": 77.44444444444444,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-vejwcc5m",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-05 09:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "score": 76.81818181818181,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-qti3xxzg",
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-06 04:15:25",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "description": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
-      "score": 76.0909090909091,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
       "id": "hn-50797207",
       "title": "Little Snitch 7 is available",
       "source": "Hacker News",
@@ -133,42 +289,6 @@
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
-      "id": "rss-0n7yfsd1",
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "source": "MarkTechPost",
-      "time": "3d ago",
-      "rawDate": "2026-12-04 16:37:31",
-      "topic": "llms",
-      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-      "description": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost .",
-      "score": 75,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-c49im3wp",
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "source": "MarkTechPost",
-      "time": "3d ago",
-      "rawDate": "2026-12-04 10:50:28",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-      "description": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
-      "score": 75,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-apz122s0",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-04 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "score": 75,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
       "id": "rss-6gsyl5b3",
       "title": "Materia-UI: A Final Fantasy VII UI component library",
       "source": "Hacker News",
@@ -178,18 +298,6 @@
       "url": "https://www.materia-ui.com/",
       "description": "Comments",
       "score": 74.5,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-gmc0bw2o",
-      "title": "The latest AI news we announced in November 2026",
-      "source": "Google Blog",
-      "time": "4d ago",
-      "rawDate": "2026-12-03 17:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "description": "Here are Google’s latest AI updates from November 2026",
-      "score": 73,
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
@@ -217,18 +325,6 @@
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
-      "id": "rss-7ffnwvkt",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
       "id": "hn-50790663",
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "source": "Hacker News",
@@ -238,30 +334,6 @@
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
       "description": "",
       "score": 69.22222222222223,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-okbxtrme",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
-      "cachedAt": "2026-12-07T18:45:03.674Z"
-    },
-    {
-      "id": "rss-r3bxjin8",
-      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-05 15:18:20",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
-      "description": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
-      "score": 67,
       "cachedAt": "2026-12-07T18:45:03.674Z"
     },
     {
