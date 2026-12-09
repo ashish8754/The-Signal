@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-08T17:51:02.474Z
-   Stories: 18 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-09T20:11:17.477Z
+   Stories: 26 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-isfb4t38",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "excerpt": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "id": "rss-qlcv38mi",
+    "topic": "AI Agents & Autonomy",
+    "topicId": "agents",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
     "source": "TechCrunch",
-    "time": "Just now",
+    "time": "2h ago",
     "readTime": "5 min read",
-    "relevance": 93,
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    "relevance": 88,
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-b66g0b61",
+                "id": "rss-9ki86vuq",
+                "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+                "source": "TechCrunch",
+                "time": "2h ago",
+                "relevance": 88
+            },
+            {
+                "id": "rss-9fz7h7fk",
+                "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+                "source": "OpenAI",
+                "time": "4h ago",
+                "relevance": 87
+            },
+            {
+                "id": "rss-x7e00veg",
+                "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+                "source": "TechCrunch",
+                "time": "1h ago",
+                "relevance": 85
+            },
+            {
+                "id": "rss-nu649bg2",
                 "title": "Introducing mid-conversation instructions in the Gemini API",
                 "source": "Google Blog",
-                "time": "4d ago",
+                "time": "6d ago",
                 "relevance": 83
             },
             {
-                "id": "rss-n0412udn",
-                "title": "Millennium expands access to OpenAI models and expertise",
+                "id": "rss-f0b5opob",
+                "title": "Scaling a coordinated response to critical vulnerabilities",
                 "source": "OpenAI",
-                "time": "12h ago",
+                "time": "1d ago",
                 "relevance": 83
-            },
-            {
-                "id": "rss-jwgkpash",
-                "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-                "source": "Google Blog",
-                "time": "23h ago",
-                "relevance": 81
-            },
-            {
-                "id": "rss-hyn3f9b6",
-                "title": "Expanding AI access for California’s public servants",
-                "source": "OpenAI",
-                "time": "4d ago",
-                "relevance": 78
-            },
-            {
-                "id": "rss-9rzhw20u",
-                "title": "3 Gemini holiday trends — and prompts to try",
-                "source": "Google Blog",
-                "time": "5d ago",
-                "relevance": 77
             }
         ]
     },
@@ -88,21 +88,21 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-3ufu599v",
-                "title": "Nori launches an AI agent to help families manage their everyday lives",
+                "id": "rss-qlcv38mi",
+                "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
                 "source": "TechCrunch",
-                "time": "1h ago",
-                "relevance": 86
+                "time": "2h ago",
+                "relevance": 88
             },
             {
-                "id": "rss-mvxcbrr4",
+                "id": "rss-99d92sle",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-xqogt9nq",
+                "id": "rss-lfi70kud",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -117,25 +117,47 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-f6bdb9jp",
+                "id": "rss-yrvn4mkr",
                 "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
                 "source": "MarkTechPost",
-                "time": "4d ago",
+                "time": "5d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-euyr6xwj",
+                "id": "rss-1qwg09sp",
                 "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 74
             },
             {
-                "id": "rss-3e96a0yp",
+                "id": "rss-qcaemq8y",
                 "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
                 "source": "MarkTechPost",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 67
+            }
+        ]
+    },
+    {
+        "id": "topic-hardware",
+        "name": "AI Hardware",
+        "icon": "◆",
+        "color": "#f472b6",
+        "stories": [
+            {
+                "id": "hn-50818230",
+                "title": "Building a networking switch ASIC chip",
+                "source": "Hacker News",
+                "time": "16h ago",
+                "relevance": 77
+            },
+            {
+                "id": "hn-50819142",
+                "title": "The Intel 8087 chip: logarithm algorithms",
+                "source": "Hacker News",
+                "time": "13h ago",
+                "relevance": 77
             }
         ]
     }
@@ -143,73 +165,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-yygwpsur",
-        "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-        "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik,…",
+        "id": "arxiv-5wfkhcd2",
+        "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+        "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick,…",
         "journal": "arXiv preprint",
-        "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against…",
+        "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.11716v1"
+        "url": "http://arxiv.org/abs/2612.13701v1"
     },
     {
-        "id": "arxiv-0zykjjoa",
-        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-        "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng,…",
+        "id": "arxiv-st220s5g",
+        "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+        "authors": "Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian…",
         "journal": "arXiv preprint",
-        "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such…",
+        "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.11717v1"
+        "url": "http://arxiv.org/abs/2612.13700v1"
     },
     {
-        "id": "arxiv-grico9rf",
-        "title": "LoopViM: Looped Visual Memory Transformer",
-        "authors": "Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas…",
+        "id": "arxiv-3sv2gdt2",
+        "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+        "authors": "Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua…",
         "journal": "arXiv preprint",
-        "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features…",
+        "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.11715v1"
+        "url": "http://arxiv.org/abs/2612.13699v1"
     },
     {
-        "id": "arxiv-j31aniw1",
-        "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-        "authors": "Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther…",
+        "id": "arxiv-aozm9s59",
+        "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+        "authors": "Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi,…",
         "journal": "arXiv preprint",
-        "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language…",
+        "abstract": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.11712v1"
+        "url": "http://arxiv.org/abs/2612.13697v1"
     },
     {
-        "id": "arxiv-zzq007tq",
-        "title": "Action Decision Models for Computer Use",
-        "authors": "Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He,…",
+        "id": "arxiv-ysa4f4mz",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng…",
         "journal": "arXiv preprint",
-        "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.11711v1"
+        "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while…",
+        "badge": "NLP",
+        "url": "http://arxiv.org/abs/2612.13684v1"
     },
     {
-        "id": "arxiv-lasqmyjs",
-        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-        "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj,…",
+        "id": "arxiv-jrle78sj",
+        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+        "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub…",
         "journal": "arXiv preprint",
-        "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including…",
+        "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.11710v1"
+        "url": "http://arxiv.org/abs/2612.13678v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-8ucwmd0r",
+        "id": "gh-6bkh40vk",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "269.3k",
+        "stars": "269.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-mcehglkj",
+        "id": "gh-etz2vrxd",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.4k",
@@ -218,7 +240,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-fpdcdp92",
+        "id": "gh-8t9uv46o",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "162.7k",
@@ -227,16 +249,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-e8u3qqsy",
+        "id": "gh-m02kcoe5",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.8k",
+        "stars": "169.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-ftg62q6b",
+        "id": "gh-ihsku39c",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -245,7 +267,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-uflr1awy",
+        "id": "gh-o3rqzibv",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -254,10 +276,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-mm5i2s0c",
+        "id": "gh-095e08fu",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.5k",
+        "stars": "150.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
