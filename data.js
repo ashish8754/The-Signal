@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-09T20:11:17.477Z
-   Stories: 26 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-12-10T22:08:04.963Z
+   Stories: 26 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-qlcv38mi",
-    "topic": "AI Agents & Autonomy",
-    "topicId": "agents",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "id": "rss-p38sx4xm",
+    "topic": "AI Infrastructure",
+    "topicId": "infra",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
     "source": "TechCrunch",
-    "time": "2h ago",
+    "time": "Just now",
     "readTime": "5 min read",
-    "relevance": 88,
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    "relevance": 96,
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-9ki86vuq",
-                "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-                "source": "TechCrunch",
-                "time": "2h ago",
+                "id": "rss-dskntlpi",
+                "title": "New updates to SynthID Detector",
+                "source": "Google Blog",
+                "time": "5h ago",
+                "relevance": 91
+            },
+            {
+                "id": "rss-gwtujj6f",
+                "title": "Reconstructing molecular structures with AI",
+                "source": "OpenAI",
+                "time": "14h ago",
                 "relevance": 88
             },
             {
-                "id": "rss-9fz7h7fk",
-                "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-                "source": "OpenAI",
-                "time": "4h ago",
+                "id": "rss-s73rmp0z",
+                "title": "Gemini in Chrome can now automatically apply saved AI skills",
+                "source": "TechCrunch",
+                "time": "3h ago",
                 "relevance": 87
             },
             {
-                "id": "rss-x7e00veg",
-                "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-                "source": "TechCrunch",
-                "time": "1h ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-nu649bg2",
-                "title": "Introducing mid-conversation instructions in the Gemini API",
+                "id": "rss-rn2aaen2",
+                "title": "Search Live adds new visual responses for your voice conversations.",
                 "source": "Google Blog",
-                "time": "6d ago",
-                "relevance": 83
+                "time": "5h ago",
+                "relevance": 87
             },
             {
-                "id": "rss-f0b5opob",
-                "title": "Scaling a coordinated response to critical vulnerabilities",
+                "id": "rss-p813dqko",
+                "title": "Additional privacy information for Australian users",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 83
+                "time": "10h ago",
+                "relevance": 87
             }
         ]
     },
@@ -88,21 +88,28 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-qlcv38mi",
-                "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+                "id": "rss-2p4yqis1",
+                "title": "Instinct brings its AI agent to Google Messages with RCS support",
                 "source": "TechCrunch",
-                "time": "2h ago",
-                "relevance": 88
+                "time": "5h ago",
+                "relevance": 87
             },
             {
-                "id": "rss-99d92sle",
+                "id": "hn-50844617",
+                "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+                "source": "Hacker News",
+                "time": "Just now",
+                "relevance": 79
+            },
+            {
+                "id": "rss-lmjdu72v",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-lfi70kud",
+                "id": "rss-8swzfhus",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -117,47 +124,25 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-yrvn4mkr",
-                "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+                "id": "rss-5yuuf8g7",
+                "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
                 "source": "MarkTechPost",
-                "time": "5d ago",
-                "relevance": 75
-            },
-            {
-                "id": "rss-1qwg09sp",
-                "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-                "source": "MarkTechPost",
-                "time": "3d ago",
+                "time": "1d ago",
                 "relevance": 74
             },
             {
-                "id": "rss-qcaemq8y",
-                "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+                "id": "rss-8z7rxmqp",
+                "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
                 "source": "MarkTechPost",
                 "time": "4d ago",
-                "relevance": 67
-            }
-        ]
-    },
-    {
-        "id": "topic-hardware",
-        "name": "AI Hardware",
-        "icon": "◆",
-        "color": "#f472b6",
-        "stories": [
-            {
-                "id": "hn-50818230",
-                "title": "Building a networking switch ASIC chip",
-                "source": "Hacker News",
-                "time": "16h ago",
-                "relevance": 77
+                "relevance": 74
             },
             {
-                "id": "hn-50819142",
-                "title": "The Intel 8087 chip: logarithm algorithms",
-                "source": "Hacker News",
-                "time": "13h ago",
-                "relevance": 77
+                "id": "rss-jbd9e6l8",
+                "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+                "source": "MarkTechPost",
+                "time": "5d ago",
+                "relevance": 67
             }
         ]
     }
@@ -165,73 +150,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-5wfkhcd2",
-        "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-        "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick,…",
+        "id": "arxiv-mad5ht75",
+        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+        "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh",
         "journal": "arXiv preprint",
-        "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.13701v1"
+        "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy,…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.15491v1"
     },
     {
-        "id": "arxiv-st220s5g",
-        "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-        "authors": "Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian…",
+        "id": "arxiv-yh6uz6wf",
+        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+        "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu…",
         "journal": "arXiv preprint",
-        "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on…",
+        "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.13700v1"
+        "url": "http://arxiv.org/abs/2612.15490v1"
     },
     {
-        "id": "arxiv-3sv2gdt2",
-        "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-        "authors": "Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua…",
+        "id": "arxiv-vqnf5iov",
+        "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+        "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli…",
         "journal": "arXiv preprint",
-        "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process…",
+        "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.13699v1"
+        "url": "http://arxiv.org/abs/2612.15489v1"
     },
     {
-        "id": "arxiv-aozm9s59",
-        "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
-        "authors": "Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi,…",
+        "id": "arxiv-aq7eeaiw",
+        "title": "On the science of autonomous research and discovery I",
+        "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan…",
         "journal": "arXiv preprint",
-        "abstract": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.13697v1"
+        "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2612.15488v1"
     },
     {
-        "id": "arxiv-ysa4f4mz",
-        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-        "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng…",
+        "id": "arxiv-f3hyei01",
+        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+        "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
         "journal": "arXiv preprint",
-        "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while…",
-        "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.13684v1"
+        "abstract": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program.…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.15487v1"
     },
     {
-        "id": "arxiv-jrle78sj",
-        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-        "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub…",
+        "id": "arxiv-40mvnx16",
+        "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+        "authors": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong…",
         "journal": "arXiv preprint",
-        "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control…",
+        "abstract": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder,…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.13678v1"
+        "url": "http://arxiv.org/abs/2612.15486v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-6bkh40vk",
+        "id": "gh-uurydzgq",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "269.6k",
+        "stars": "270.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-etz2vrxd",
+        "id": "gh-v4evylme",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.4k",
@@ -240,25 +225,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-8t9uv46o",
+        "id": "gh-gal8q6sx",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.7k",
+        "stars": "162.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-m02kcoe5",
+        "id": "gh-xxwwdpv8",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.7k",
+        "stars": "169.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-ihsku39c",
+        "id": "gh-0ycwixr4",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -267,7 +252,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-o3rqzibv",
+        "id": "gh-67c5mp6d",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -276,10 +261,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-095e08fu",
+        "id": "gh-l9xy5cte",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.7k",
+        "stars": "150.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
