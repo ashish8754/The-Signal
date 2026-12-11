@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-10T22:08:04.963Z
-   Stories: 26 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-11T23:00:11.984Z
+   Stories: 23 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-p38sx4xm",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "source": "TechCrunch",
-    "time": "Just now",
+    "id": "rss-wh8oq1af",
+    "topic": "LLMs & Generative AI",
+    "topicId": "llms",
+    "title": "Introducing GPT‑6.3 Astra",
+    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "source": "OpenAI",
+    "time": "3h ago",
     "readTime": "5 min read",
-    "relevance": 96,
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    "relevance": 92,
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
 },
 
     topics: [
@@ -45,75 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-dskntlpi",
+                "id": "rss-wh8oq1af",
+                "title": "Introducing GPT‑6.3 Astra",
+                "source": "OpenAI",
+                "time": "3h ago",
+                "relevance": 92
+            },
+            {
+                "id": "rss-ecvk1b0c",
                 "title": "New updates to SynthID Detector",
                 "source": "Google Blog",
-                "time": "5h ago",
-                "relevance": 91
+                "time": "1d ago",
+                "relevance": 83
             },
             {
-                "id": "rss-gwtujj6f",
-                "title": "Reconstructing molecular structures with AI",
+                "id": "rss-x6yo8jrc",
+                "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
                 "source": "OpenAI",
-                "time": "14h ago",
-                "relevance": 88
+                "time": "22h ago",
+                "relevance": 82
             },
             {
-                "id": "rss-s73rmp0z",
-                "title": "Gemini in Chrome can now automatically apply saved AI skills",
-                "source": "TechCrunch",
-                "time": "3h ago",
-                "relevance": 87
+                "id": "rss-cnsnb9gs",
+                "title": "Investing in San Francisco",
+                "source": "OpenAI",
+                "time": "1d ago",
+                "relevance": 82
             },
             {
-                "id": "rss-rn2aaen2",
+                "id": "rss-99vryj1m",
                 "title": "Search Live adds new visual responses for your voice conversations.",
                 "source": "Google Blog",
-                "time": "5h ago",
-                "relevance": 87
-            },
-            {
-                "id": "rss-p813dqko",
-                "title": "Additional privacy information for Australian users",
-                "source": "OpenAI",
-                "time": "10h ago",
-                "relevance": 87
-            }
-        ]
-    },
-    {
-        "id": "topic-agents",
-        "name": "AI Agents & Autonomy",
-        "icon": "◉",
-        "color": "#c9862e",
-        "stories": [
-            {
-                "id": "rss-2p4yqis1",
-                "title": "Instinct brings its AI agent to Google Messages with RCS support",
-                "source": "TechCrunch",
-                "time": "5h ago",
-                "relevance": 87
-            },
-            {
-                "id": "hn-50844617",
-                "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-                "source": "Hacker News",
-                "time": "Just now",
+                "time": "1d ago",
                 "relevance": 79
-            },
-            {
-                "id": "rss-lmjdu72v",
-                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-                "source": "VentureBeat",
-                "time": "Aug 27",
-                "relevance": 69
-            },
-            {
-                "id": "rss-8swzfhus",
-                "title": "Orchestration is the new challenge for CX in the age of AI agents",
-                "source": "VentureBeat",
-                "time": "Aug 26",
-                "relevance": 69
             }
         ]
     },
@@ -124,25 +88,61 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-5yuuf8g7",
-                "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+                "id": "rss-ckpiuotk",
+                "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 75
+            },
+            {
+                "id": "rss-i1j5izlz",
+                "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
                 "source": "MarkTechPost",
                 "time": "1d ago",
                 "relevance": 74
             },
             {
-                "id": "rss-8z7rxmqp",
-                "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+                "id": "rss-easjfn55",
+                "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
                 "source": "MarkTechPost",
-                "time": "4d ago",
-                "relevance": 74
+                "time": "1d ago",
+                "relevance": 72
             },
             {
-                "id": "rss-jbd9e6l8",
-                "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+                "id": "rss-nugmvkkp",
+                "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
                 "source": "MarkTechPost",
-                "time": "5d ago",
-                "relevance": 67
+                "time": "1d ago",
+                "relevance": 69
+            },
+            {
+                "id": "hn-50818495",
+                "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+                "source": "Hacker News",
+                "time": "2d ago",
+                "relevance": 66
+            }
+        ]
+    },
+    {
+        "id": "topic-agents",
+        "name": "AI Agents & Autonomy",
+        "icon": "◉",
+        "color": "#c9862e",
+        "stories": [
+            {
+                "id": "rss-3f3dsa5d",
+                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+                "source": "VentureBeat",
+                "time": "Aug 27",
+                "relevance": 69
+            },
+            {
+                "id": "rss-zbcnj6ij",
+                "title": "Orchestration is the new challenge for CX in the age of AI agents",
+                "source": "VentureBeat",
+                "time": "Aug 26",
+                "relevance": 69
             }
         ]
     }
@@ -150,100 +150,100 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-mad5ht75",
-        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-        "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh",
+        "id": "arxiv-tzo39if4",
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "authors": "Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M.…",
         "journal": "arXiv preprint",
-        "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy,…",
-        "badge": "ML",
-        "url": "http://arxiv.org/abs/2612.15491v1"
-    },
-    {
-        "id": "arxiv-yh6uz6wf",
-        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-        "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu…",
-        "journal": "arXiv preprint",
-        "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy…",
+        "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.15490v1"
+        "url": "http://arxiv.org/abs/2612.17347v1"
     },
     {
-        "id": "arxiv-vqnf5iov",
-        "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-        "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli…",
+        "id": "arxiv-t1vw2g0x",
+        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang…",
         "journal": "arXiv preprint",
-        "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores…",
+        "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.15489v1"
+        "url": "http://arxiv.org/abs/2612.17346v1"
     },
     {
-        "id": "arxiv-aq7eeaiw",
-        "title": "On the science of autonomous research and discovery I",
-        "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan…",
+        "id": "arxiv-qcppvzc2",
+        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+        "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu,…",
         "journal": "arXiv preprint",
-        "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.15488v1"
-    },
-    {
-        "id": "arxiv-f3hyei01",
-        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-        "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
-        "journal": "arXiv preprint",
-        "abstract": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program.…",
+        "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.15487v1"
+        "url": "http://arxiv.org/abs/2612.17345v1"
     },
     {
-        "id": "arxiv-40mvnx16",
-        "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-        "authors": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong…",
+        "id": "arxiv-y2u105hk",
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "authors": "Md Haider Zama, David Romero, Salman Khan, Ivan Laptev,…",
         "journal": "arXiv preprint",
-        "abstract": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder,…",
+        "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.15486v1"
+        "url": "http://arxiv.org/abs/2612.17344v1"
+    },
+    {
+        "id": "arxiv-vfrk1uqo",
+        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+        "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar…",
+        "journal": "arXiv preprint",
+        "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.17342v1"
+    },
+    {
+        "id": "arxiv-kuapvkar",
+        "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+        "authors": "Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen…",
+        "journal": "arXiv preprint",
+        "abstract": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.17343v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-uurydzgq",
+        "id": "gh-zk5njh4g",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "270.2k",
+        "stars": "270.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-v4evylme",
+        "id": "gh-b0d4s9bf",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
-        "stars": "188.4k",
+        "stars": "188.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-gal8q6sx",
+        "id": "gh-r9pa38r1",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.8k",
+        "stars": "162.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-xxwwdpv8",
+        "id": "gh-dix2dumq",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.8k",
+        "stars": "169.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-0ycwixr4",
+        "id": "gh-ubdyekkr",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -252,7 +252,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-67c5mp6d",
+        "id": "gh-uandb3t0",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -261,10 +261,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-l9xy5cte",
+        "id": "gh-j4k0zm66",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.8k",
+        "stars": "150.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
