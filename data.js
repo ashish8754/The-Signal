@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-11T23:00:11.984Z
-   Stories: 23 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-12T21:45:23.617Z
+   Stories: 20 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-wh8oq1af",
-    "topic": "LLMs & Generative AI",
-    "topicId": "llms",
-    "title": "Introducing GPT‑6.3 Astra",
-    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "source": "OpenAI",
+    "id": "rss-9d85o9cu",
+    "topic": "AI Safety",
+    "topicId": "security",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch",
     "time": "3h ago",
     "readTime": "5 min read",
-    "relevance": 92,
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    "relevance": 86,
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
 },
 
     topics: [
@@ -45,37 +45,37 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-wh8oq1af",
+                "id": "rss-or3bsltr",
                 "title": "Introducing GPT‑6.3 Astra",
                 "source": "OpenAI",
-                "time": "3h ago",
-                "relevance": 92
+                "time": "1d ago",
+                "relevance": 84
             },
             {
-                "id": "rss-ecvk1b0c",
+                "id": "rss-8omsvtb8",
                 "title": "New updates to SynthID Detector",
                 "source": "Google Blog",
-                "time": "1d ago",
-                "relevance": 83
+                "time": "2d ago",
+                "relevance": 81
             },
             {
-                "id": "rss-x6yo8jrc",
-                "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-                "source": "OpenAI",
-                "time": "22h ago",
-                "relevance": 82
-            },
-            {
-                "id": "rss-cnsnb9gs",
+                "id": "rss-n3qf9xls",
                 "title": "Investing in San Francisco",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 82
+                "time": "2d ago",
+                "relevance": 80
             },
             {
-                "id": "rss-99vryj1m",
-                "title": "Search Live adds new visual responses for your voice conversations.",
-                "source": "Google Blog",
+                "id": "hn-50869666",
+                "title": "Claude Ultra Plan now only 10x Pro",
+                "source": "Hacker News",
+                "time": "Just now",
+                "relevance": 80
+            },
+            {
+                "id": "rss-m21f8ca6",
+                "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+                "source": "OpenAI",
                 "time": "1d ago",
                 "relevance": 79
             }
@@ -88,39 +88,25 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-ckpiuotk",
-                "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+                "id": "rss-e0cush4d",
+                "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
                 "source": "MarkTechPost",
                 "time": "1d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-i1j5izlz",
-                "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+                "id": "rss-8f6llhni",
+                "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 74
+                "time": "2d ago",
+                "relevance": 73
             },
             {
-                "id": "rss-easjfn55",
-                "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 72
-            },
-            {
-                "id": "rss-nugmvkkp",
+                "id": "rss-gw1ty9hs",
                 "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 69
-            },
-            {
-                "id": "hn-50818495",
-                "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-                "source": "Hacker News",
                 "time": "2d ago",
-                "relevance": 66
+                "relevance": 67
             }
         ]
     },
@@ -131,14 +117,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-3f3dsa5d",
+                "id": "rss-xg5yrjbs",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-zbcnj6ij",
+                "id": "rss-q1k3tol8",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -150,7 +136,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-tzo39if4",
+        "id": "arxiv-nqnhn17m",
         "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
         "authors": "Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M.…",
         "journal": "arXiv preprint",
@@ -159,7 +145,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.17347v1"
     },
     {
-        "id": "arxiv-t1vw2g0x",
+        "id": "arxiv-ag94b54y",
         "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
         "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang…",
         "journal": "arXiv preprint",
@@ -168,7 +154,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.17346v1"
     },
     {
-        "id": "arxiv-qcppvzc2",
+        "id": "arxiv-due2m2a8",
         "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
         "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu,…",
         "journal": "arXiv preprint",
@@ -177,7 +163,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.17345v1"
     },
     {
-        "id": "arxiv-y2u105hk",
+        "id": "arxiv-ju5o173l",
         "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
         "authors": "Md Haider Zama, David Romero, Salman Khan, Ivan Laptev,…",
         "journal": "arXiv preprint",
@@ -186,7 +172,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.17344v1"
     },
     {
-        "id": "arxiv-vfrk1uqo",
+        "id": "arxiv-wkmtogc8",
         "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
         "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar…",
         "journal": "arXiv preprint",
@@ -195,7 +181,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.17342v1"
     },
     {
-        "id": "arxiv-kuapvkar",
+        "id": "arxiv-3ixt1gva",
         "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
         "authors": "Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen…",
         "journal": "arXiv preprint",
@@ -207,16 +193,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-zk5njh4g",
+        "id": "gh-7n6f3pxf",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "270.7k",
+        "stars": "271.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-b0d4s9bf",
+        "id": "gh-9zsw7gtb",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.5k",
@@ -225,7 +211,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-r9pa38r1",
+        "id": "gh-76r26o8v",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "162.9k",
@@ -234,25 +220,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-dix2dumq",
+        "id": "gh-zpsl90ql",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.7k",
+        "stars": "169.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-ubdyekkr",
+        "id": "gh-2xkevpka",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "106.0k",
+        "stars": "105.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-uandb3t0",
+        "id": "gh-7ow344f5",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -261,10 +247,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-j4k0zm66",
+        "id": "gh-ujv1w9yr",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "150.9k",
+        "stars": "151.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
