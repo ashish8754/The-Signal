@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-12T21:45:23.617Z
-   Stories: 20 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-13T21:02:39.926Z
+   Stories: 18 | Clusters: 3 | Papers: 0 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-9d85o9cu",
-    "topic": "AI Safety",
-    "topicId": "security",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "id": "rss-dcbg6loa",
+    "topic": "LLMs & Generative AI",
+    "topicId": "llms",
+    "title": "Claude users’ biggest request is AI safety",
+    "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
     "source": "TechCrunch",
-    "time": "3h ago",
+    "time": "1h ago",
     "readTime": "5 min read",
-    "relevance": 86,
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    "relevance": 89,
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-or3bsltr",
-                "title": "Introducing GPT‑6.3 Astra",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 84
+                "id": "rss-dcbg6loa",
+                "title": "Claude users’ biggest request is AI safety",
+                "source": "TechCrunch",
+                "time": "1h ago",
+                "relevance": 89
             },
             {
-                "id": "rss-8omsvtb8",
+                "id": "rss-ujvj2zpk",
+                "title": "Introducing GPT‑6.3 Astra",
+                "source": "OpenAI",
+                "time": "2d ago",
+                "relevance": 82
+            },
+            {
+                "id": "rss-cgkk48kg",
                 "title": "New updates to SynthID Detector",
                 "source": "Google Blog",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 81
             },
             {
-                "id": "rss-n3qf9xls",
+                "id": "rss-qjkb5nj9",
                 "title": "Investing in San Francisco",
                 "source": "OpenAI",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 80
             },
             {
-                "id": "hn-50869666",
-                "title": "Claude Ultra Plan now only 10x Pro",
-                "source": "Hacker News",
-                "time": "Just now",
-                "relevance": 80
-            },
-            {
-                "id": "rss-m21f8ca6",
-                "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 79
+                "id": "rss-vdvbwokx",
+                "title": "Search Live adds new visual responses for your voice conversations.",
+                "source": "Google Blog",
+                "time": "3d ago",
+                "relevance": 77
             }
         ]
     },
@@ -88,24 +88,24 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-e0cush4d",
+                "id": "rss-rzwi82sg",
                 "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 75
-            },
-            {
-                "id": "rss-8f6llhni",
-                "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
                 "source": "MarkTechPost",
                 "time": "2d ago",
                 "relevance": 73
             },
             {
-                "id": "rss-gw1ty9hs",
+                "id": "rss-f79irrqr",
+                "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 72
+            },
+            {
+                "id": "rss-qbenxtax",
                 "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
                 "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 67
             }
         ]
@@ -117,17 +117,24 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-xg5yrjbs",
+                "id": "rss-t5iiho93",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-q1k3tol8",
+                "id": "rss-aay4yair",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
+                "relevance": 69
+            },
+            {
+                "id": "hn-50869724",
+                "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+                "source": "Hacker News",
+                "time": "23h ago",
                 "relevance": 69
             }
         ]
@@ -136,73 +143,28 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-nqnhn17m",
-        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "authors": "Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M.…",
-        "journal": "arXiv preprint",
-        "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17347v1"
-    },
-    {
-        "id": "arxiv-ag94b54y",
-        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang…",
-        "journal": "arXiv preprint",
-        "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17346v1"
-    },
-    {
-        "id": "arxiv-due2m2a8",
-        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-        "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu,…",
-        "journal": "arXiv preprint",
-        "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17345v1"
-    },
-    {
-        "id": "arxiv-ju5o173l",
-        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-        "authors": "Md Haider Zama, David Romero, Salman Khan, Ivan Laptev,…",
-        "journal": "arXiv preprint",
-        "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17344v1"
-    },
-    {
-        "id": "arxiv-wkmtogc8",
-        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-        "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar…",
-        "journal": "arXiv preprint",
-        "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17342v1"
-    },
-    {
-        "id": "arxiv-3ixt1gva",
-        "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
-        "authors": "Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen…",
-        "journal": "arXiv preprint",
-        "abstract": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.17343v1"
+        "id": "p-fallback",
+        "title": "Latest AI Research Papers",
+        "authors": "Various Authors",
+        "journal": "arXiv",
+        "abstract": "Check back tomorrow for fresh research highlights.",
+        "badge": "Research",
+        "url": "https://arxiv.org/list/cs.AI/recent"
     }
 ],
 
     repos: [
     {
-        "id": "gh-7n6f3pxf",
+        "id": "gh-cyf3nmxj",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "271.1k",
+        "stars": "271.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-9zsw7gtb",
+        "id": "gh-7uur88nc",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.5k",
@@ -211,16 +173,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-76r26o8v",
+        "id": "gh-wcszqmyh",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "162.9k",
+        "stars": "163.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-zpsl90ql",
+        "id": "gh-dn07gebx",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.8k",
@@ -229,16 +191,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-2xkevpka",
+        "id": "gh-w81vk4lr",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "105.9k",
+        "stars": "106.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-7ow344f5",
+        "id": "gh-4koqgg8x",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -247,10 +209,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-ujv1w9yr",
+        "id": "gh-09xva88u",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "151.1k",
+        "stars": "151.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
