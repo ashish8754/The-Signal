@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-15T00:54:52.468Z
-   Stories: 20 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-16T02:00:57.688Z
+   Stories: 20 | Clusters: 5 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-7ou15ads",
+    "id": "rss-4d1j9593",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
-    "title": "Is insurance the answer?",
-    "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "title": "Dynamic Weird Machine Programming",
+    "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
     "source": "OpenAI",
-    "time": "6h ago",
+    "time": "8h ago",
     "readTime": "5 min read",
     "relevance": 90,
-    "url": "https://openai.com/index/is-insurance-the-answer"
+    "url": "https://openai.com/index/dynamic-weird-machine-programming"
 },
 
     topics: [
@@ -45,75 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-7ou15ads",
-                "title": "Is insurance the answer?",
+                "id": "rss-4d1j9593",
+                "title": "Dynamic Weird Machine Programming",
                 "source": "OpenAI",
-                "time": "6h ago",
+                "time": "8h ago",
                 "relevance": 90
             },
             {
-                "id": "rss-9nftkzbl",
-                "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-                "source": "OpenAI",
-                "time": "4h ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-iqs65elr",
-                "title": "Preserving human understanding in the age of superintelligence",
-                "source": "OpenAI",
-                "time": "12h ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-t9x2jg0v",
-                "title": "New updates to SynthID Detector",
+                "id": "rss-pekt278t",
+                "title": "How Gemini 4 is helping scientists accelerate their research",
                 "source": "Google Blog",
-                "time": "4d ago",
-                "relevance": 81
+                "time": "8h ago",
+                "relevance": 87
             },
             {
-                "id": "hn-50899093",
-                "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-                "source": "Hacker News",
-                "time": "Just now",
-                "relevance": 80
-            }
-        ]
-    },
-    {
-        "id": "topic-research",
-        "name": "Research & Breakthroughs",
-        "icon": "◎",
-        "color": "#60a5fa",
-        "stories": [
-            {
-                "id": "rss-qkeo9i4o",
-                "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 76
+                "id": "rss-tajifmb9",
+                "title": "The judgement bubble",
+                "source": "OpenAI",
+                "time": "8h ago",
+                "relevance": 87
             },
             {
-                "id": "rss-hc8j7jnt",
-                "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 76
+                "id": "rss-fdphjrxq",
+                "title": "A more helpful creative agent in Google Flow",
+                "source": "Google Blog",
+                "time": "8h ago",
+                "relevance": 86
             },
             {
-                "id": "rss-qkbpyga3",
-                "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-kaqhelv7",
-                "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 72
+                "id": "rss-xm3kuhj8",
+                "title": "How Meesho lets AI clear low-risk pull requests",
+                "source": "OpenAI",
+                "time": "18h ago",
+                "relevance": 85
             }
         ]
     },
@@ -124,32 +88,98 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "hn-50891739",
-                "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-                "source": "Hacker News",
-                "time": "9h ago",
-                "relevance": 69
+                "id": "rss-0k7kzzqm",
+                "title": "A new kind of cyberattack is targeting coding agents",
+                "source": "TechCrunch",
+                "time": "5h ago",
+                "relevance": 87
             },
             {
-                "id": "rss-zmez4ncb",
+                "id": "rss-zt3mreui",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-iq6wx9j0",
+                "id": "rss-9bsx64p1",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
                 "relevance": 69
+            }
+        ]
+    },
+    {
+        "id": "topic-research",
+        "name": "Research & Breakthroughs",
+        "icon": "◎",
+        "color": "#60a5fa",
+        "stories": [
+            {
+                "id": "rss-98b9mtw3",
+                "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 77
             },
             {
-                "id": "hn-50892628",
-                "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+                "id": "rss-o4jmefw4",
+                "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+                "source": "MarkTechPost",
+                "time": "2d ago",
+                "relevance": 74
+            },
+            {
+                "id": "rss-4u49gxjs",
+                "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+                "source": "MarkTechPost",
+                "time": "2d ago",
+                "relevance": 74
+            }
+        ]
+    },
+    {
+        "id": "topic-security",
+        "name": "AI Safety & Security",
+        "icon": "◊",
+        "color": "#ef4444",
+        "stories": [
+            {
+                "id": "rss-4qvkaxll",
+                "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+                "source": "TechCrunch",
+                "time": "2h ago",
+                "relevance": 88
+            },
+            {
+                "id": "rss-2pu5304p",
+                "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
                 "source": "Hacker News",
-                "time": "8h ago",
-                "relevance": 69
+                "time": "5h ago",
+                "relevance": 74
+            }
+        ]
+    },
+    {
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
+        "stories": [
+            {
+                "id": "rss-f3l6rggb",
+                "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+                "source": "TechCrunch",
+                "time": "4h ago",
+                "relevance": 86
+            },
+            {
+                "id": "rss-yf58krqv",
+                "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 77
             }
         ]
     }
@@ -157,73 +187,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-1cblc3v5",
-        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-        "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou,…",
+        "id": "arxiv-ndfrqocy",
+        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao,…",
         "journal": "arXiv preprint",
-        "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.19038v1"
-    },
-    {
-        "id": "arxiv-kw2dgx3o",
-        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-        "authors": "Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu",
-        "journal": "arXiv preprint",
-        "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.19037v1"
-    },
-    {
-        "id": "arxiv-mtcwnhma",
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "authors": "Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen, Cordelia…",
-        "journal": "arXiv preprint",
-        "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches…",
+        "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety…",
         "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.19034v1"
+        "url": "http://arxiv.org/abs/2612.22962v1"
     },
     {
-        "id": "arxiv-5g7fm310",
-        "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
-        "authors": "Juncheng Mu, Chengyu Bai, Longfei Li, Chenxiao Zhang,…",
+        "id": "arxiv-4oba07mx",
+        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+        "authors": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar…",
         "journal": "arXiv preprint",
-        "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that…",
+        "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.22960v1"
+    },
+    {
+        "id": "arxiv-b17frk7s",
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu,…",
+        "journal": "arXiv preprint",
+        "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this…",
         "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.19032v1"
+        "url": "http://arxiv.org/abs/2612.22959v1"
     },
     {
-        "id": "arxiv-xu2x70eu",
-        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-        "authors": "Yining Yuan, Weiru Liu, Nirav Ajmeri",
+        "id": "arxiv-moteq47s",
+        "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+        "authors": "Wenxuan Hu, Zhiguo Zeng",
         "journal": "arXiv preprint",
-        "abstract": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes,…",
-        "badge": "Research",
-        "url": "http://arxiv.org/abs/2612.19031v1"
+        "abstract": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no…",
+        "badge": "Robotics",
+        "url": "http://arxiv.org/abs/2612.22954v1"
     },
     {
-        "id": "arxiv-r1shu3de",
-        "title": "EigenMark : Robust and Undetectable Image Watermarking",
-        "authors": "Syamantak Kumar, Brian Jiang, Noah Golowich, Purnamrita…",
+        "id": "arxiv-fysxqbd6",
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "authors": "Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic",
         "journal": "arXiv preprint",
-        "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography,…",
-        "badge": "Research",
-        "url": "http://arxiv.org/abs/2612.19030v1"
+        "abstract": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.22953v1"
+    },
+    {
+        "id": "arxiv-pkfvpp5v",
+        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+        "authors": "Arkan Kautsar, Shibo Jin",
+        "journal": "arXiv preprint",
+        "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing…",
+        "badge": "NLP",
+        "url": "http://arxiv.org/abs/2612.22952v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-xf2ty3ku",
+        "id": "gh-992x3tvw",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "272.3k",
+        "stars": "273.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-8k09u4jw",
+        "id": "gh-kafmuzvd",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.5k",
@@ -232,7 +262,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-hpw4rgij",
+        "id": "gh-sq4tuh29",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "163.1k",
@@ -241,16 +271,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-xc4vlxvd",
+        "id": "gh-kb8f83vo",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.8k",
+        "stars": "169.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-rwjku4u6",
+        "id": "gh-uk7xxema",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.0k",
@@ -259,7 +289,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-pwpnacad",
+        "id": "gh-6ca2rex0",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -268,10 +298,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-norg2ob4",
+        "id": "gh-e40ypjur",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "151.3k",
+        "stars": "151.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
