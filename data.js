@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-16T16:50:10.770Z
-   Stories: 24 | Clusters: 5 | Papers: 6 | Repos: 7
+   Updated: 2026-12-17T12:36:07.499Z
+   Stories: 19 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-he00zfze",
+    "id": "rss-ojfj2u9k",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
-    "title": "Dynamic Weird Machine Programming",
-    "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "source": "OpenAI",
-    "time": "22h ago",
+    "time": "12h ago",
     "readTime": "5 min read",
     "relevance": 90,
-    "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    "url": "https://openai.com/business/customer-stories/perfectted"
 },
 
     topics: [
@@ -45,68 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-he00zfze",
-                "title": "Dynamic Weird Machine Programming",
+                "id": "rss-ojfj2u9k",
+                "title": "PerfectTed is making AI everyone’s advantage",
                 "source": "OpenAI",
-                "time": "22h ago",
+                "time": "12h ago",
                 "relevance": 90
             },
             {
-                "id": "rss-6pcqn1hf",
-                "title": "Gemini Titanium",
-                "source": "Hacker News",
-                "time": "Just now",
-                "relevance": 87
-            },
-            {
-                "id": "rss-0lnxjuws",
+                "id": "rss-6lc71d1o",
                 "title": "How Gemini 4 is helping scientists accelerate their research",
                 "source": "Google Blog",
-                "time": "23h ago",
-                "relevance": 87
+                "time": "1d ago",
+                "relevance": 84
             },
             {
-                "id": "rss-mj55isat",
+                "id": "rss-x40eau3k",
                 "title": "The judgement bubble",
                 "source": "OpenAI",
-                "time": "22h ago",
-                "relevance": 87
+                "time": "1d ago",
+                "relevance": 84
             },
             {
-                "id": "rss-r30kwrm1",
+                "id": "rss-u0ioo1yq",
                 "title": "A more helpful creative agent in Google Flow",
                 "source": "Google Blog",
-                "time": "22h ago",
-                "relevance": 86
-            }
-        ]
-    },
-    {
-        "id": "topic-security",
-        "name": "AI Safety & Security",
-        "icon": "◊",
-        "color": "#ef4444",
-        "stories": [
-            {
-                "id": "rss-itzwi5nh",
-                "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-                "source": "TechCrunch",
-                "time": "1h ago",
-                "relevance": 86
+                "time": "1d ago",
+                "relevance": 83
             },
             {
-                "id": "hn-50914441",
-                "title": "AI attack tools are making margin calls on tech debt",
-                "source": "Hacker News",
-                "time": "13h ago",
-                "relevance": 69
-            },
-            {
-                "id": "hn-50910525",
-                "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-                "source": "Hacker News",
+                "id": "rss-f2cfxj9s",
+                "title": "Advancing frontier cyber defense with Gemini Titanium",
+                "source": "Google Blog",
                 "time": "20h ago",
-                "relevance": 69
+                "relevance": 81
             }
         ]
     },
@@ -117,47 +88,32 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-4p5p7o7n",
+                "id": "rss-j7lpx3yh",
                 "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
                 "source": "MarkTechPost",
-                "time": "15h ago",
-                "relevance": 79
+                "time": "1d ago",
+                "relevance": 76
             },
             {
-                "id": "rss-gqtz0ec5",
-                "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+                "id": "rss-89cwbc2c",
+                "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-xjq5419x",
-                "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 74
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "rss-oqa0zkaf",
-                "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
-            },
-            {
-                "id": "hn-50918356",
-                "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-                "source": "Hacker News",
-                "time": "4h ago",
                 "relevance": 75
+            },
+            {
+                "id": "rss-ciiwzn5l",
+                "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 74
+            },
+            {
+                "id": "rss-5nznlab5",
+                "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+                "source": "MarkTechPost",
+                "time": "21h ago",
+                "relevance": 73
             }
         ]
     },
@@ -168,14 +124,21 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-bcaeaupz",
+                "id": "rss-fvwmdts5",
+                "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+                "source": "TechCrunch",
+                "time": "11h ago",
+                "relevance": 81
+            },
+            {
+                "id": "rss-6592ft3v",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-vv8d38yc",
+                "id": "rss-fswpchy2",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -187,82 +150,82 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-en91newj",
-        "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-        "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh,…",
+        "id": "arxiv-vju06rn0",
+        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+        "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng,…",
         "journal": "arXiv preprint",
-        "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a…",
+        "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.25148v1"
+        "url": "http://arxiv.org/abs/2612.27231v1"
     },
     {
-        "id": "arxiv-ebga1s17",
-        "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-        "authors": "Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel…",
+        "id": "arxiv-dc6w69gx",
+        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+        "authors": "Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang…",
         "journal": "arXiv preprint",
-        "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.25145v1"
-    },
-    {
-        "id": "arxiv-r3uksc10",
-        "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-        "authors": "Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir,…",
-        "journal": "arXiv preprint",
-        "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into…",
+        "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the…",
         "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.25144v1"
+        "url": "http://arxiv.org/abs/2612.27229v1"
     },
     {
-        "id": "arxiv-662d407a",
-        "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-        "authors": "Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel",
+        "id": "arxiv-r9gsc4b8",
+        "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+        "authors": "Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani",
         "journal": "arXiv preprint",
-        "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety…",
+        "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.25141v1"
+        "url": "http://arxiv.org/abs/2612.27228v1"
     },
     {
-        "id": "arxiv-07dfk6l0",
-        "title": "Tour the World Using Internet Photos",
-        "authors": "Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang",
+        "id": "arxiv-klv87w87",
+        "title": "Sampling a Language Model by Perturbing Its Weights",
+        "authors": "Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis,…",
         "journal": "arXiv preprint",
-        "abstract": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.25140v1"
+        "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2612.27227v1"
     },
     {
-        "id": "arxiv-noo4oa60",
-        "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-        "authors": "Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo,…",
+        "id": "arxiv-kecj63gv",
+        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+        "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt,…",
         "journal": "arXiv preprint",
-        "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT…",
+        "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part…",
+        "badge": "Robotics",
+        "url": "http://arxiv.org/abs/2612.27226v1"
+    },
+    {
+        "id": "arxiv-ln4yt436",
+        "title": "NanoRelive: Interactive Video Replay in Real Time",
+        "authors": "Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll,…",
+        "journal": "arXiv preprint",
+        "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens,…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.25139v1"
+        "url": "http://arxiv.org/abs/2612.27224v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-quuup8j0",
+        "id": "gh-17089ia2",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "273.5k",
+        "stars": "273.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-er1qjp24",
+        "id": "gh-8v6j3cer",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
-        "stars": "188.5k",
+        "stars": "188.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-f2ah12hb",
+        "id": "gh-dwcs90a8",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "163.2k",
@@ -271,7 +234,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-6ti63nhh",
+        "id": "gh-eg2nnicg",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "169.9k",
@@ -280,16 +243,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-y1k865kf",
+        "id": "gh-5zck0nf1",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "106.0k",
+        "stars": "106.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-y5ck0fo1",
+        "id": "gh-e4to707j",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -298,10 +261,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-unxberjo",
+        "id": "gh-exay0qyt",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "151.6k",
+        "stars": "151.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -310,28 +273,44 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "ng-rss-0lnxjuws",
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "id": "n1",
+        "title": "Quantum Error Correction Milestone Achieved",
+        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
         "tag": "Quantum",
         "tagClass": "quantum",
-        "source": "Google Blog"
+        "source": "Nature"
     },
     {
-        "id": "ng-rss-r30kwrm1",
-        "title": "A more helpful creative agent in Google Flow",
-        "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "Google Blog"
+        "id": "n2",
+        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
+        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
+        "tag": "Biotech",
+        "tagClass": "biotech",
+        "source": "DeepMind"
     },
     {
-        "id": "ng-rss-gqtz0ec5",
-        "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-        "desc": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1…",
+        "id": "n3",
+        "title": "Commercial Space Stations Planned for 2027",
+        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "MarkTechPost"
+        "source": "SpaceNews"
+    },
+    {
+        "id": "n4",
+        "title": "Solid-State Battery Production Lines Go Live",
+        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
+        "tag": "Energy",
+        "tagClass": "energy",
+        "source": "Reuters"
+    },
+    {
+        "id": "n5",
+        "title": "Self-Healing Materials Enter Pilot Testing",
+        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
+        "tag": "Materials",
+        "tagClass": "materials",
+        "source": "MIT News"
     }
 ]
 };
