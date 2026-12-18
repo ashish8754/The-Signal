@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-17T12:36:07.499Z
-   Stories: 19 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-18T12:11:18.357Z
+   Stories: 20 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-ojfj2u9k",
+    "id": "rss-6s90smfp",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "source": "OpenAI",
-    "time": "12h ago",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "excerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "source": "Google Blog",
+    "time": "19h ago",
     "readTime": "5 min read",
-    "relevance": 90,
-    "url": "https://openai.com/business/customer-stories/perfectted"
+    "relevance": 88,
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
 },
 
     topics: [
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-ojfj2u9k",
+                "id": "rss-6s90smfp",
+                "title": "Introducing EmbeddingGemma for Biomedicine",
+                "source": "Google Blog",
+                "time": "19h ago",
+                "relevance": 88
+            },
+            {
+                "id": "rss-nyvs0jox",
                 "title": "PerfectTed is making AI everyone’s advantage",
                 "source": "OpenAI",
-                "time": "12h ago",
-                "relevance": 90
-            },
-            {
-                "id": "rss-6lc71d1o",
-                "title": "How Gemini 4 is helping scientists accelerate their research",
-                "source": "Google Blog",
                 "time": "1d ago",
-                "relevance": 84
+                "relevance": 87
             },
             {
-                "id": "rss-x40eau3k",
-                "title": "The judgement bubble",
+                "id": "rss-a7owvags",
+                "title": "Global post-election report",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 84
+                "time": "19h ago",
+                "relevance": 87
             },
             {
-                "id": "rss-u0ioo1yq",
-                "title": "A more helpful creative agent in Google Flow",
-                "source": "Google Blog",
-                "time": "1d ago",
-                "relevance": 83
+                "id": "rss-83bh7t94",
+                "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+                "source": "TechCrunch",
+                "time": "13h ago",
+                "relevance": 82
             },
             {
-                "id": "rss-f2cfxj9s",
-                "title": "Advancing frontier cyber defense with Gemini Titanium",
+                "id": "rss-e9r6l9vv",
+                "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
                 "source": "Google Blog",
-                "time": "20h ago",
-                "relevance": 81
+                "time": "19h ago",
+                "relevance": 79
             }
         ]
     },
@@ -88,32 +88,47 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-j7lpx3yh",
-                "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 76
-            },
-            {
-                "id": "rss-89cwbc2c",
-                "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+                "id": "rss-doyomo1n",
+                "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
                 "source": "MarkTechPost",
                 "time": "1d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-ciiwzn5l",
-                "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+                "id": "rss-bw4o2ohm",
+                "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 74
+                "relevance": 73
             },
             {
-                "id": "rss-5nznlab5",
-                "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+                "id": "rss-o156qa0p",
+                "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
                 "source": "MarkTechPost",
-                "time": "21h ago",
-                "relevance": 73
+                "time": "1d ago",
+                "relevance": 72
+            }
+        ]
+    },
+    {
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
+        "stories": [
+            {
+                "id": "hn-50946561",
+                "title": "My first hardware project in Shenzhen",
+                "source": "Hacker News",
+                "time": "8h ago",
+                "relevance": 70
+            },
+            {
+                "id": "rss-noq90djd",
+                "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+                "source": "Hacker News",
+                "time": "6h ago",
+                "relevance": 70
             }
         ]
     },
@@ -124,21 +139,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-fvwmdts5",
-                "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-                "source": "TechCrunch",
-                "time": "11h ago",
-                "relevance": 81
-            },
-            {
-                "id": "rss-6592ft3v",
+                "id": "rss-7s8k9w72",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-fswpchy2",
+                "id": "rss-g8ms5alh",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -150,73 +158,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-vju06rn0",
-        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-        "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng,…",
+        "id": "arxiv-wtgexku0",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang,…",
         "journal": "arXiv preprint",
-        "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of…",
+        "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.27231v1"
+        "url": "http://arxiv.org/abs/2612.29449v1"
     },
     {
-        "id": "arxiv-dc6w69gx",
-        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-        "authors": "Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang…",
+        "id": "arxiv-vbs2y62l",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber,…",
         "journal": "arXiv preprint",
-        "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.27229v1"
+        "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study…",
+        "badge": "NLP",
+        "url": "http://arxiv.org/abs/2612.29450v1"
     },
     {
-        "id": "arxiv-r9gsc4b8",
-        "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
-        "authors": "Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani",
+        "id": "arxiv-t8fxkusn",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "authors": "Connor Dunlop, Pinar Yanardag",
         "journal": "arXiv preprint",
-        "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable…",
+        "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.27228v1"
+        "url": "http://arxiv.org/abs/2612.29448v1"
     },
     {
-        "id": "arxiv-klv87w87",
-        "title": "Sampling a Language Model by Perturbing Its Weights",
-        "authors": "Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis,…",
+        "id": "arxiv-kfyz39iy",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad…",
         "journal": "arXiv preprint",
-        "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.27227v1"
-    },
-    {
-        "id": "arxiv-kecj63gv",
-        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-        "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt,…",
-        "journal": "arXiv preprint",
-        "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.27226v1"
-    },
-    {
-        "id": "arxiv-ln4yt436",
-        "title": "NanoRelive: Interactive Video Replay in Real Time",
-        "authors": "Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll,…",
-        "journal": "arXiv preprint",
-        "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens,…",
+        "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.27224v1"
+        "url": "http://arxiv.org/abs/2612.29447v1"
+    },
+    {
+        "id": "arxiv-a69p05ab",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad…",
+        "journal": "arXiv preprint",
+        "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.29444v1"
+    },
+    {
+        "id": "arxiv-7lo67xfk",
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar…",
+        "journal": "arXiv preprint",
+        "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.29445v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-17089ia2",
+        "id": "gh-ltcvcwu2",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "273.8k",
+        "stars": "274.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-8v6j3cer",
+        "id": "gh-xqntk2pg",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.6k",
@@ -225,25 +233,25 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-dwcs90a8",
+        "id": "gh-aocmv6f9",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.2k",
+        "stars": "163.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-eg2nnicg",
+        "id": "gh-4mvy8xk3",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "169.9k",
+        "stars": "170.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-5zck0nf1",
+        "id": "gh-3sh2ks2z",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.1k",
@@ -252,7 +260,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-e4to707j",
+        "id": "gh-f3b1twnx",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -261,10 +269,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-exay0qyt",
+        "id": "gh-f2ylvsdd",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "151.7k",
+        "stars": "151.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
