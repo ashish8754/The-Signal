@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-19T11:39:00.363Z
-   Stories: 19 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-20T11:46:55.735Z
+   Stories: 24 | Clusters: 5 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,15 +25,15 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-5cymg4sx",
+    "id": "rss-mk843k27",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
     "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
     "source": "OpenAI",
-    "time": "1d ago",
+    "time": "2d ago",
     "readTime": "5 min read",
-    "relevance": 87,
+    "relevance": 85,
     "url": "https://openai.com/index/introducing-gpt-live-1-2"
 },
 
@@ -45,39 +45,39 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-5cymg4sx",
+                "id": "rss-mk843k27",
                 "title": "Introducing GPT-Live-1.2 with full-duplex video",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 87
-            },
-            {
-                "id": "rss-62si22qi",
-                "title": "How we built Intelligent UI in ChatGPT",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 86
-            },
-            {
-                "id": "rss-pkl2qr3e",
-                "title": "Introducing EmbeddingGemma for Biomedicine",
-                "source": "Google Blog",
-                "time": "1d ago",
+                "time": "2d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-oq4f1mak",
-                "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+                "id": "rss-pzhhln8j",
+                "title": "How we built Intelligent UI in ChatGPT",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 82
+                "time": "2d ago",
+                "relevance": 84
             },
             {
-                "id": "rss-zudh5q6v",
+                "id": "rss-yrvhgxd4",
+                "title": "Introducing EmbeddingGemma for Biomedicine",
+                "source": "Google Blog",
+                "time": "2d ago",
+                "relevance": 83
+            },
+            {
+                "id": "rss-jnbotxmy",
+                "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+                "source": "OpenAI",
+                "time": "2d ago",
+                "relevance": 80
+            },
+            {
+                "id": "rss-4uietvcw",
                 "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
                 "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 81
+                "time": "2d ago",
+                "relevance": 79
             }
         ]
     },
@@ -88,32 +88,76 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-tv64fvdn",
-                "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+                "id": "rss-u5tabc2l",
+                "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
                 "source": "MarkTechPost",
                 "time": "1d ago",
                 "relevance": 77
             },
             {
-                "id": "rss-frb3m4vv",
+                "id": "rss-dpgh7jg4",
+                "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 76
+            },
+            {
+                "id": "rss-o54617jv",
                 "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
                 "source": "MarkTechPost",
-                "time": "23h ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-wtp3gjwv",
-                "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-                "source": "MarkTechPost",
-                "time": "2d ago",
+                "time": "1d ago",
                 "relevance": 71
             },
             {
-                "id": "hn-50954980",
-                "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+                "id": "rss-gt5jixzo",
+                "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 69
+            }
+        ]
+    },
+    {
+        "id": "topic-opensource",
+        "name": "Open Source",
+        "icon": "⚡",
+        "color": "#4ade80",
+        "stories": [
+            {
+                "id": "hn-50966598",
+                "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+                "source": "Hacker News",
+                "time": "19h ago",
+                "relevance": 77
+            },
+            {
+                "id": "rss-zcfy49n0",
+                "title": "The reconstructed Simula 1986 standard is now available",
+                "source": "Hacker News",
+                "time": "3d ago",
+                "relevance": 65
+            }
+        ]
+    },
+    {
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
+        "stories": [
+            {
+                "id": "hn-50967977",
+                "title": "Brilliant computer chip Diné weaving",
                 "source": "Hacker News",
                 "time": "17h ago",
-                "relevance": 71
+                "relevance": 77
+            },
+            {
+                "id": "hn-50972864",
+                "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+                "source": "Hacker News",
+                "time": "9h ago",
+                "relevance": 70
             }
         ]
     },
@@ -124,21 +168,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-x430zljq",
-                "title": "Anna's Archive Torrent Swarm Triage",
-                "source": "Hacker News",
-                "time": "17h ago",
-                "relevance": 71
-            },
-            {
-                "id": "rss-wi8qiy5q",
+                "id": "rss-kivru3t4",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-ki83t1v0",
+                "id": "rss-6bh9htse",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -150,7 +187,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-bystke1v",
+        "id": "arxiv-66am3knl",
         "title": "AMoMo: The Future as a Query for World Motion Models",
         "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang,…",
         "journal": "arXiv preprint",
@@ -159,7 +196,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.29449v1"
     },
     {
-        "id": "arxiv-hjq5m9h5",
+        "id": "arxiv-b01bbzl6",
         "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
         "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber,…",
         "journal": "arXiv preprint",
@@ -168,7 +205,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.29450v1"
     },
     {
-        "id": "arxiv-7ixbfwcg",
+        "id": "arxiv-xa1cwvgw",
         "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
         "authors": "Connor Dunlop, Pinar Yanardag",
         "journal": "arXiv preprint",
@@ -177,7 +214,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.29448v1"
     },
     {
-        "id": "arxiv-ixi74z9a",
+        "id": "arxiv-7vtfl23u",
         "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
         "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad…",
         "journal": "arXiv preprint",
@@ -186,7 +223,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.29447v1"
     },
     {
-        "id": "arxiv-qav3v4b8",
+        "id": "arxiv-sx92naw4",
         "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
         "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad…",
         "journal": "arXiv preprint",
@@ -195,7 +232,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.29444v1"
     },
     {
-        "id": "arxiv-nfzyf1yh",
+        "id": "arxiv-38a0y0xo",
         "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
         "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar…",
         "journal": "arXiv preprint",
@@ -207,16 +244,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-7xojjhuh",
+        "id": "gh-oymbhydf",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "274.4k",
+        "stars": "274.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-6kgi5kqz",
+        "id": "gh-a8ujrx20",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.6k",
@@ -225,16 +262,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-4qutlbh0",
+        "id": "gh-3xiz83dp",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.3k",
+        "stars": "163.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-7ew42azj",
+        "id": "gh-8zn1ihow",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "170.0k",
@@ -243,7 +280,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-cw5ycfcr",
+        "id": "gh-bw9vb3oc",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.2k",
@@ -252,7 +289,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-0yk3eawd",
+        "id": "gh-k5dxwb4j",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -261,10 +298,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-dbx5befx",
+        "id": "gh-xd3wxquv",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "152.0k",
+        "stars": "152.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
