@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-20T11:46:55.735Z
-   Stories: 24 | Clusters: 5 | Papers: 6 | Repos: 7
+   Updated: 2026-12-21T14:33:19.974Z
+   Stories: 21 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-mk843k27",
+    "id": "rss-euhb172e",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "title": "Introducing OpenAI Voyager",
+    "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "source": "OpenAI",
-    "time": "2d ago",
+    "time": "Just now",
     "readTime": "5 min read",
-    "relevance": 85,
-    "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    "relevance": 90,
+    "url": "https://openai.com/index/voyager"
 },
 
     topics: [
@@ -45,38 +45,38 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-mk843k27",
-                "title": "Introducing GPT-Live-1.2 with full-duplex video",
+                "id": "rss-euhb172e",
+                "title": "Introducing OpenAI Voyager",
                 "source": "OpenAI",
-                "time": "2d ago",
-                "relevance": 85
+                "time": "Just now",
+                "relevance": 90
             },
             {
-                "id": "rss-pzhhln8j",
-                "title": "How we built Intelligent UI in ChatGPT",
+                "id": "rss-u6hljry7",
+                "title": "The next generation of game development",
                 "source": "OpenAI",
-                "time": "2d ago",
-                "relevance": 84
-            },
-            {
-                "id": "rss-yrvhgxd4",
-                "title": "Introducing EmbeddingGemma for Biomedicine",
-                "source": "Google Blog",
-                "time": "2d ago",
+                "time": "8h ago",
                 "relevance": 83
             },
             {
-                "id": "rss-jnbotxmy",
-                "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-                "source": "OpenAI",
-                "time": "2d ago",
-                "relevance": 80
+                "id": "rss-f8htesrc",
+                "title": "Introducing EmbeddingGemma for Biomedicine",
+                "source": "Google Blog",
+                "time": "3d ago",
+                "relevance": 83
             },
             {
-                "id": "rss-4uietvcw",
+                "id": "rss-9ai03nsj",
+                "title": "GPT-Ada helps physicists make progress on decades-old problems",
+                "source": "OpenAI",
+                "time": "8h ago",
+                "relevance": 83
+            },
+            {
+                "id": "rss-jkepa0xe",
                 "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
                 "source": "OpenAI",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 79
             }
         ]
@@ -88,76 +88,25 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-u5tabc2l",
-                "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+                "id": "rss-bltsv426",
+                "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 77
+                "relevance": 75
             },
             {
-                "id": "rss-dpgh7jg4",
-                "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+                "id": "rss-s1cxzoig",
+                "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
                 "source": "MarkTechPost",
                 "time": "1d ago",
-                "relevance": 76
+                "relevance": 72
             },
             {
-                "id": "rss-o54617jv",
-                "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 71
-            },
-            {
-                "id": "rss-gt5jixzo",
+                "id": "rss-bhh758jo",
                 "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 69
-            }
-        ]
-    },
-    {
-        "id": "topic-opensource",
-        "name": "Open Source",
-        "icon": "⚡",
-        "color": "#4ade80",
-        "stories": [
-            {
-                "id": "hn-50966598",
-                "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-                "source": "Hacker News",
-                "time": "19h ago",
-                "relevance": 77
-            },
-            {
-                "id": "rss-zcfy49n0",
-                "title": "The reconstructed Simula 1986 standard is now available",
-                "source": "Hacker News",
-                "time": "3d ago",
-                "relevance": 65
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "hn-50967977",
-                "title": "Brilliant computer chip Diné weaving",
-                "source": "Hacker News",
-                "time": "17h ago",
-                "relevance": 77
-            },
-            {
-                "id": "hn-50972864",
-                "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-                "source": "Hacker News",
-                "time": "9h ago",
-                "relevance": 70
+                "time": "2d ago",
+                "relevance": 67
             }
         ]
     },
@@ -168,14 +117,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-kivru3t4",
+                "id": "rss-q5fs3t9n",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-6bh9htse",
+                "id": "rss-4na4m2h2",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -187,100 +136,100 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-66am3knl",
-        "title": "AMoMo: The Future as a Query for World Motion Models",
-        "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang,…",
+        "id": "arxiv-4scaob0e",
+        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+        "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie…",
         "journal": "arXiv preprint",
-        "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on…",
+        "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.29449v1"
+        "url": "http://arxiv.org/abs/2612.31363v1"
     },
     {
-        "id": "arxiv-b01bbzl6",
-        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-        "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber,…",
+        "id": "arxiv-ao8hebxl",
+        "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+        "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li,…",
         "journal": "arXiv preprint",
-        "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study…",
-        "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.29450v1"
+        "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.31362v1"
     },
     {
-        "id": "arxiv-xa1cwvgw",
-        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-        "authors": "Connor Dunlop, Pinar Yanardag",
+        "id": "arxiv-tka5mz1o",
+        "title": "CaRP: Confidence and Reliability in Parsing",
+        "authors": "Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey",
         "journal": "arXiv preprint",
-        "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.29448v1"
+        "abstract": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.   We introduce CaRP…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.31361v1"
     },
     {
-        "id": "arxiv-7vtfl23u",
-        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-        "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad…",
+        "id": "arxiv-mf7tjcos",
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "authors": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini…",
         "journal": "arXiv preprint",
-        "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive…",
+        "abstract": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.29447v1"
+        "url": "http://arxiv.org/abs/2612.31360v1"
     },
     {
-        "id": "arxiv-sx92naw4",
-        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-        "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad…",
+        "id": "arxiv-uhmlclys",
+        "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+        "authors": "Yifan Lin, Bowen Li, Ziyong Ma, Patrick Yin, Wenshan Wang,…",
         "journal": "arXiv preprint",
-        "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.29444v1"
+        "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from…",
+        "badge": "Robotics",
+        "url": "http://arxiv.org/abs/2612.31359v1"
     },
     {
-        "id": "arxiv-38a0y0xo",
-        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-        "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar…",
+        "id": "arxiv-iqmho4u2",
+        "title": "Optimal Sequential Calibration",
+        "authors": "Georgy Noarov",
         "journal": "arXiv preprint",
-        "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.29445v1"
+        "abstract": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.31356v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-oymbhydf",
+        "id": "gh-8v4nwi4f",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "274.7k",
+        "stars": "275.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-a8ujrx20",
+        "id": "gh-u3g1p793",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
-        "stars": "188.6k",
+        "stars": "188.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-3xiz83dp",
+        "id": "gh-tydezt30",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.4k",
+        "stars": "163.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-8zn1ihow",
+        "id": "gh-jmo84vtc",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "170.0k",
+        "stars": "170.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-bw9vb3oc",
+        "id": "gh-4sptyon4",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.2k",
@@ -289,7 +238,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-k5dxwb4j",
+        "id": "gh-ggxy3dpg",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.4k",
@@ -298,10 +247,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-xd3wxquv",
+        "id": "gh-5n7k4xpm",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "152.1k",
+        "stars": "152.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"

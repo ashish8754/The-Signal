@@ -1,6 +1,258 @@
 {
   "stories": [
     {
+      "id": "rss-euhb172e",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "time": "Just now",
+      "rawDate": "2026-12-21 14:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/voyager",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "score": 90,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-u6hljry7",
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "time": "8h ago",
+      "rawDate": "2026-12-21 05:44:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "score": 83.33333333333333,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-f8htesrc",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "Google Blog",
+      "time": "3d ago",
+      "rawDate": "2026-12-17 17:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "score": 83,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-9ai03nsj",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "time": "8h ago",
+      "rawDate": "2026-12-21 06:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "score": 82.5,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-7135ismg",
+      "title": "US Senate passes new chip export controls",
+      "source": "TechCrunch",
+      "time": "17h ago",
+      "rawDate": "2026-12-20 21:05:06",
+      "topic": "infra",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "description": "The House could take up the bill on Monday.",
+      "score": 78.71428571428571,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-jkepa0xe",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "time": "3d ago",
+      "rawDate": "2026-12-18 11:30:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "score": 78.63636363636364,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "hn-50982646",
+      "title": "Mixture-of-Loops Transformer",
+      "source": "Hacker News",
+      "time": "15h ago",
+      "rawDate": "2026-12-20T22:37:03.000Z",
+      "topic": "llms",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "description": "",
+      "score": 77,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-zkwc1tvi",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "source": "Hacker News",
+      "time": "1h ago",
+      "rawDate": "2026-12-21 12:54:46",
+      "topic": "biotech",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "description": "Comments",
+      "score": 76,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-0olvzbpj",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "source": "MarkTechPost",
+      "time": "1d ago",
+      "rawDate": "2026-12-20 06:17:58",
+      "topic": "llms",
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "description": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+      "score": 75.88888888888889,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-bltsv426",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "source": "MarkTechPost",
+      "time": "1d ago",
+      "rawDate": "2026-12-19 18:34:00",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "description": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
+      "score": 75.33333333333333,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-fu0wpneg",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google Blog",
+      "time": "2d ago",
+      "rawDate": "2026-12-18 16:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "score": 74.81818181818181,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-b9886zib",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "source": "Google Blog",
+      "time": "3d ago",
+      "rawDate": "2026-12-17 17:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "score": 74.33333333333333,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-xqf4x226",
+      "title": "What artists taught us about creative tools in 2026",
+      "source": "Google Blog",
+      "time": "4d ago",
+      "rawDate": "2026-12-17 14:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "score": 73,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-s1cxzoig",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "source": "MarkTechPost",
+      "time": "1d ago",
+      "rawDate": "2026-12-19 19:11:05",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "description": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+      "score": 72,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "hn-50983544",
+      "title": "The digital library of inscriptions and calligraphies",
+      "source": "Hacker News",
+      "time": "14h ago",
+      "rawDate": "2026-12-21T00:29:23.000Z",
+      "topic": "devtools",
+      "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+      "description": "",
+      "score": 69.85714285714286,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-q5fs3t9n",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-4na4m2h2",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "hn-50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "source": "Hacker News",
+      "time": "18h ago",
+      "rawDate": "2026-12-20T19:52:05.000Z",
+      "topic": "llms",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "description": "",
+      "score": 69,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "hn-50952276",
+      "title": "Mistral 5 Architecture Notes",
+      "source": "Hacker News",
+      "time": "2d ago",
+      "rawDate": "2026-12-18T14:51:24.000Z",
+      "topic": "llms",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "description": "",
+      "score": 67,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "rss-bhh758jo",
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "source": "MarkTechPost",
+      "time": "2d ago",
+      "rawDate": "2026-12-19 09:26:59",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "description": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
+      "score": 66.81818181818181,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
+      "id": "hn-50959387",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "source": "Hacker News",
+      "time": "2d ago",
+      "rawDate": "2026-12-19T00:03:29.000Z",
+      "topic": "llms",
+      "url": "https://goodrag.design/",
+      "description": "",
+      "score": 64.85714285714286,
+      "cachedAt": "2026-12-21T14:33:19.970Z"
+    },
+    {
       "id": "rss-mk843k27",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "source": "OpenAI",
@@ -25,18 +277,6 @@
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
-      "id": "rss-yrvhgxd4",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "source": "Google Blog",
-      "time": "2d ago",
-      "rawDate": "2026-12-17 17:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "score": 83,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
       "id": "rss-jnbotxmy",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "source": "OpenAI",
@@ -58,18 +298,6 @@
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "score": 79.53846153846153,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-4uietvcw",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-18 11:30:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "score": 78.63636363636364,
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
@@ -109,18 +337,6 @@
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
-      "id": "rss-itt25wio",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "Google Blog",
-      "time": "1d ago",
-      "rawDate": "2026-12-18 16:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "score": 76.81818181818181,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
       "id": "rss-dpgh7jg4",
       "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
       "source": "MarkTechPost",
@@ -145,18 +361,6 @@
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
-      "id": "rss-xghaci69",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "source": "Google Blog",
-      "time": "2d ago",
-      "rawDate": "2026-12-17 17:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "score": 74.33333333333333,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
       "id": "rss-b2dst2iz",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "source": "Hacker News",
@@ -166,18 +370,6 @@
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "description": "Comments",
       "score": 74.22222222222223,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-h8h51jcu",
-      "title": "What artists taught us about creative tools in 2026",
-      "source": "Google Blog",
-      "time": "2d ago",
-      "rawDate": "2026-12-17 14:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "score": 73,
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
@@ -229,18 +421,6 @@
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
-      "id": "rss-kivru3t4",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
       "id": "hn-50972876",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "source": "Hacker News",
@@ -250,30 +430,6 @@
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "description": "",
       "score": 69.22222222222223,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-6bh9htse",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-gt5jixzo",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-19 09:26:59",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "description": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
-      "score": 68.81818181818181,
       "cachedAt": "2026-12-20T11:46:55.733Z"
     },
     {
@@ -1175,150 +1331,6 @@
       "description": "Comments",
       "score": 63.81818181818182,
       "cachedAt": "2026-12-15T00:54:52.467Z"
-    },
-    {
-      "id": "rss-dcbg6loa",
-      "title": "Claude users’ biggest request is AI safety",
-      "source": "TechCrunch",
-      "time": "1h ago",
-      "rawDate": "2026-12-13 19:33:17",
-      "topic": "llms",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "score": 88.71428571428571,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-ujvj2zpk",
-      "title": "Introducing GPT‑6.3 Astra",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-11 19:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "score": 81.66666666666667,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-qjkb5nj9",
-      "title": "Investing in San Francisco",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-10 15:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "score": 80,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-juqjgcke",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-11 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "score": 77,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-e0c92mlo",
-      "title": "Honoring human rights defenders",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-10 14:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "score": 75,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-2q01pbrg",
-      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-11 12:02:45",
-      "topic": "llms",
-      "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
-      "description": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost .",
-      "score": 73.88888888888889,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-uwf2btou",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "source": "Hacker News",
-      "time": "1h ago",
-      "rawDate": "2026-12-13 19:39:58",
-      "topic": "space",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "description": "Comments",
-      "score": 73.53846153846153,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-rzwi82sg",
-      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-11 03:32:19",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-      "description": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost .",
-      "score": 73,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-f79irrqr",
-      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-12 00:56:45",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
-      "description": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appeared first on MarkTechPost .",
-      "score": 72,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "hn-50869724",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "source": "Hacker News",
-      "time": "23h ago",
-      "rawDate": "2026-12-12T21:18:38.000Z",
-      "topic": "agents",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "description": "",
-      "score": 68.66666666666667,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "rss-qbenxtax",
-      "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
-      "source": "MarkTechPost",
-      "time": "3d ago",
-      "rawDate": "2026-12-10 15:32:23",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
-      "description": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost .",
-      "score": 67.3529411764706,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
-    },
-    {
-      "id": "hn-50812187",
-      "title": "An FSK radio on a tiny open-source chip",
-      "source": "Hacker News",
-      "time": "5d ago",
-      "rawDate": "2026-12-08T18:20:46.000Z",
-      "topic": "infra",
-      "url": "https://zerotoasiccourse.com/fsk-radio/",
-      "description": "",
-      "score": 67,
-      "cachedAt": "2026-12-13T21:02:39.925Z"
     }
   ]
 }
