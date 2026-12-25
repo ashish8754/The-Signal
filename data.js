@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-24T13:28:12.039Z
-   Stories: 21 | Clusters: 5 | Papers: 6 | Repos: 7
+   Updated: 2026-12-25T13:17:04.926Z
+   Stories: 20 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,15 +25,15 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-4pq3bw0b",
+    "id": "rss-92dy755a",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
     "title": "A Sonnet for Another Machine",
     "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
     "source": "OpenAI",
-    "time": "1d ago",
+    "time": "2d ago",
     "readTime": "5 min read",
-    "relevance": 87,
+    "relevance": 85,
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
 },
 
@@ -45,67 +45,38 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-4pq3bw0b",
+                "id": "rss-92dy755a",
                 "title": "A Sonnet for Another Machine",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 87
-            },
-            {
-                "id": "rss-n4lke627",
-                "title": "An update on OpenAI’s approach to safety cases",
                 "source": "OpenAI",
                 "time": "2d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-10uj35ju",
+                "id": "rss-uxm35cum",
+                "title": "An update on OpenAI’s approach to safety cases",
+                "source": "OpenAI",
+                "time": "3d ago",
+                "relevance": 85
+            },
+            {
+                "id": "rss-ux1rzv0x",
                 "title": "Introducing EmbeddingGemma for Biomedicine",
                 "source": "Google Blog",
-                "time": "6d ago",
+                "time": "Dec 17",
                 "relevance": 83
             },
             {
-                "id": "rss-ab5bu0z7",
-                "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-                "source": "OpenAI",
-                "time": "1d ago",
-                "relevance": 81
-            },
-            {
-                "id": "rss-tebksi0k",
-                "title": "70 of our most helpful tips and prompts of 2026",
-                "source": "Google Blog",
-                "time": "2d ago",
-                "relevance": 77
-            }
-        ]
-    },
-    {
-        "id": "topic-security",
-        "name": "AI Safety & Security",
-        "icon": "◊",
-        "color": "#ef4444",
-        "stories": [
-            {
-                "id": "rss-em2q5mch",
-                "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+                "id": "rss-9ayx7mh9",
+                "title": "Popular to-do app Things now works with ChatGPT and Claude",
                 "source": "TechCrunch",
-                "time": "20h ago",
+                "time": "22h ago",
                 "relevance": 82
             },
             {
-                "id": "rss-uvtc07dz",
-                "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-                "source": "TechCrunch",
-                "time": "19h ago",
-                "relevance": 81
-            },
-            {
-                "id": "rss-ny1qqx45",
-                "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-                "source": "TechCrunch",
-                "time": "15h ago",
+                "id": "rss-5dtgbr7f",
+                "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+                "source": "OpenAI",
+                "time": "2d ago",
                 "relevance": 79
             }
         ]
@@ -117,25 +88,25 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-iylebyv1",
+                "id": "rss-dix92z6w",
+                "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 77
+            },
+            {
+                "id": "rss-kx83cqxq",
                 "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
                 "source": "MarkTechPost",
-                "time": "3d ago",
+                "time": "4d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-wcfep562",
+                "id": "rss-ash265v0",
                 "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
                 "source": "MarkTechPost",
-                "time": "3d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-d601illk",
-                "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-                "source": "MarkTechPost",
                 "time": "4d ago",
-                "relevance": 70
+                "relevance": 74
             }
         ]
     },
@@ -146,47 +117,18 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-axejl9q0",
-                "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-                "source": "Hacker News",
-                "time": "7h ago",
-                "relevance": 70
-            },
-            {
-                "id": "rss-bh4md4r8",
+                "id": "rss-i9i2f22p",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-b40x0hg8",
+                "id": "rss-85hix1rf",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
                 "relevance": 69
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "rss-d3hv2l5l",
-                "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-                "source": "Hacker News",
-                "time": "1h ago",
-                "relevance": 75
-            },
-            {
-                "id": "hn-51028154",
-                "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-                "source": "Hacker News",
-                "time": "17h ago",
-                "relevance": 71
             }
         ]
     }
@@ -194,73 +136,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-32ci139k",
-        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-        "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+        "id": "arxiv-n1yf1q5a",
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai,…",
         "journal": "arXiv preprint",
-        "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.39769v1"
-    },
-    {
-        "id": "arxiv-r31gdtju",
-        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-        "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar…",
-        "journal": "arXiv preprint",
-        "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.39768v1"
-    },
-    {
-        "id": "arxiv-ws4596fg",
-        "title": "SolarWM-Lite: Less Is More for Interactive World Models",
-        "authors": "Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao,…",
-        "journal": "arXiv preprint",
-        "abstract": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled…",
+        "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.39765v1"
+        "url": "http://arxiv.org/abs/2612.41457v1"
     },
     {
-        "id": "arxiv-7uv0ag25",
-        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao…",
+        "id": "arxiv-4w3gaqtf",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian…",
         "journal": "arXiv preprint",
-        "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The…",
+        "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.41456v1"
+    },
+    {
+        "id": "arxiv-7rs2aycl",
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+        "journal": "arXiv preprint",
+        "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.41455v1"
+    },
+    {
+        "id": "arxiv-a1hl29br",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao…",
+        "journal": "arXiv preprint",
+        "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B…",
+        "badge": "Robotics",
+        "url": "http://arxiv.org/abs/2612.41454v1"
+    },
+    {
+        "id": "arxiv-qawsa9do",
+        "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+        "authors": "You Qin, Bobo Li, Roger Zimmermann, Hao Fei",
+        "journal": "arXiv preprint",
+        "abstract": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.41453v1"
+    },
+    {
+        "id": "arxiv-9y3r73ki",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao…",
+        "journal": "arXiv preprint",
+        "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can…",
         "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.39766v1"
-    },
-    {
-        "id": "arxiv-yrtngid1",
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "authors": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
-        "journal": "arXiv preprint",
-        "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.39754v1"
-    },
-    {
-        "id": "arxiv-shihtw8g",
-        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-        "authors": "Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou",
-        "journal": "arXiv preprint",
-        "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in…",
-        "badge": "Research",
-        "url": "http://arxiv.org/abs/2612.39749v1"
+        "url": "http://arxiv.org/abs/2612.41450v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-ho41o9e1",
+        "id": "gh-j8f4s203",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "275.9k",
+        "stars": "276.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-wj39ogmf",
+        "id": "gh-rmbxsc3q",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.7k",
@@ -269,34 +211,34 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-814gqyj5",
+        "id": "gh-e84l0ugp",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.6k",
+        "stars": "163.7k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-ykkiggd5",
+        "id": "gh-aq2y4r41",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "170.2k",
+        "stars": "170.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-phq5yn5u",
+        "id": "gh-hf5b6m8j",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "106.3k",
+        "stars": "106.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-vfxew8xb",
+        "id": "gh-2hx52i06",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -305,10 +247,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-w5l06mdv",
+        "id": "gh-7ibelr2b",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "152.8k",
+        "stars": "153.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
