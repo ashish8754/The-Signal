@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-25T13:17:04.926Z
-   Stories: 20 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-26T12:37:46.178Z
+   Stories: 20 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,13 +25,13 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-92dy755a",
+    "id": "rss-7d56cim1",
     "topic": "LLMs & Generative AI",
     "topicId": "llms",
     "title": "A Sonnet for Another Machine",
     "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
     "source": "OpenAI",
-    "time": "2d ago",
+    "time": "3d ago",
     "readTime": "5 min read",
     "relevance": 85,
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
@@ -45,38 +45,38 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-92dy755a",
+                "id": "rss-7d56cim1",
                 "title": "A Sonnet for Another Machine",
-                "source": "OpenAI",
-                "time": "2d ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-uxm35cum",
-                "title": "An update on OpenAI’s approach to safety cases",
                 "source": "OpenAI",
                 "time": "3d ago",
                 "relevance": 85
             },
             {
-                "id": "rss-ux1rzv0x",
+                "id": "rss-w3k5on6m",
+                "title": "An update on OpenAI’s approach to safety cases",
+                "source": "OpenAI",
+                "time": "4d ago",
+                "relevance": 85
+            },
+            {
+                "id": "rss-iujuitdi",
                 "title": "Introducing EmbeddingGemma for Biomedicine",
                 "source": "Google Blog",
                 "time": "Dec 17",
                 "relevance": 83
             },
             {
-                "id": "rss-9ayx7mh9",
+                "id": "rss-y0b3b2ab",
                 "title": "Popular to-do app Things now works with ChatGPT and Claude",
                 "source": "TechCrunch",
-                "time": "22h ago",
-                "relevance": 82
+                "time": "1d ago",
+                "relevance": 79
             },
             {
-                "id": "rss-5dtgbr7f",
+                "id": "rss-1b3kug5y",
                 "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
                 "source": "OpenAI",
-                "time": "2d ago",
+                "time": "3d ago",
                 "relevance": 79
             }
         ]
@@ -88,24 +88,46 @@ const NEWSLETTER_DATA = {
         "color": "#60a5fa",
         "stories": [
             {
-                "id": "rss-dix92z6w",
+                "id": "rss-mrcbaq8q",
                 "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
                 "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 77
-            },
-            {
-                "id": "rss-kx83cqxq",
-                "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-                "source": "MarkTechPost",
-                "time": "4d ago",
+                "time": "2d ago",
                 "relevance": 75
             },
             {
-                "id": "rss-ash265v0",
+                "id": "rss-21vrtdcn",
+                "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+                "source": "MarkTechPost",
+                "time": "5d ago",
+                "relevance": 75
+            },
+            {
+                "id": "rss-pn35ex90",
                 "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
                 "source": "MarkTechPost",
-                "time": "4d ago",
+                "time": "5d ago",
+                "relevance": 74
+            }
+        ]
+    },
+    {
+        "id": "topic-security",
+        "name": "AI Safety & Security",
+        "icon": "◊",
+        "color": "#ef4444",
+        "stories": [
+            {
+                "id": "rss-7x5pck6b",
+                "title": "2026 was the year AI pace-quitting became a thing",
+                "source": "TechCrunch",
+                "time": "13h ago",
+                "relevance": 85
+            },
+            {
+                "id": "hn-51059804",
+                "title": "London's facial recognition cameras blur the lines between security and privacy",
+                "source": "Hacker News",
+                "time": "1h ago",
                 "relevance": 74
             }
         ]
@@ -117,14 +139,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-i9i2f22p",
+                "id": "rss-w4lzxx0o",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-85hix1rf",
+                "id": "rss-5na6rhjj",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -136,7 +158,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-n1yf1q5a",
+        "id": "arxiv-gv98kiq0",
         "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
         "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai,…",
         "journal": "arXiv preprint",
@@ -145,7 +167,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41457v1"
     },
     {
-        "id": "arxiv-4w3gaqtf",
+        "id": "arxiv-r64269ad",
         "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
         "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian…",
         "journal": "arXiv preprint",
@@ -154,7 +176,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41456v1"
     },
     {
-        "id": "arxiv-7rs2aycl",
+        "id": "arxiv-iuafijzb",
         "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
         "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
         "journal": "arXiv preprint",
@@ -163,7 +185,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41455v1"
     },
     {
-        "id": "arxiv-a1hl29br",
+        "id": "arxiv-kunbem4e",
         "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
         "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao…",
         "journal": "arXiv preprint",
@@ -172,7 +194,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41454v1"
     },
     {
-        "id": "arxiv-qawsa9do",
+        "id": "arxiv-6wom4t4n",
         "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
         "authors": "You Qin, Bobo Li, Roger Zimmermann, Hao Fei",
         "journal": "arXiv preprint",
@@ -181,7 +203,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41453v1"
     },
     {
-        "id": "arxiv-9y3r73ki",
+        "id": "arxiv-ygl6nzce",
         "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
         "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao…",
         "journal": "arXiv preprint",
@@ -193,16 +215,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-j8f4s203",
+        "id": "gh-bccgqdpp",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "276.1k",
+        "stars": "276.3k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-rmbxsc3q",
+        "id": "gh-j2mlw6na",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.7k",
@@ -211,7 +233,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-e84l0ugp",
+        "id": "gh-2a3mkov1",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "163.7k",
@@ -220,7 +242,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-aq2y4r41",
+        "id": "gh-ry55c2ve",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "170.3k",
@@ -229,7 +251,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-hf5b6m8j",
+        "id": "gh-4z9q1b08",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.4k",
@@ -238,7 +260,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-2hx52i06",
+        "id": "gh-3445h0op",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -247,10 +269,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-7ibelr2b",
+        "id": "gh-iunqr7py",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "153.0k",
+        "stars": "153.1k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
