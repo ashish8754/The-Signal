@@ -1,43 +1,31 @@
 {
   "stories": [
     {
-      "id": "rss-7d56cim1",
+      "id": "rss-3dlljh39",
       "title": "A Sonnet for Another Machine",
       "source": "OpenAI",
-      "time": "3d ago",
+      "time": "4d ago",
       "rawDate": "2026-12-23 00:00:00",
       "topic": "llms",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 85,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
+      "cachedAt": "2026-12-27T12:49:50.337Z"
     },
     {
-      "id": "rss-w3k5on6m",
+      "id": "rss-p4x3q1ld",
       "title": "An update on OpenAI’s approach to safety cases",
       "source": "OpenAI",
-      "time": "4d ago",
+      "time": "5d ago",
       "rawDate": "2026-12-22 12:00:00",
       "topic": "llms",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 85,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
+      "cachedAt": "2026-12-27T12:49:50.337Z"
     },
     {
-      "id": "rss-7x5pck6b",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch",
-      "time": "13h ago",
-      "rawDate": "2026-12-25 23:25:29",
-      "topic": "security",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "score": 84.66666666666667,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-iujuitdi",
+      "id": "rss-0lzr5xjd",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "source": "Google Blog",
       "time": "Dec 17",
@@ -46,7 +34,187 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "score": 83,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-397bkkor",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch",
+      "time": "1d ago",
+      "rawDate": "2026-12-25 23:25:29",
+      "topic": "security",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "score": 81.66666666666667,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-a8sv6fiz",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI",
+      "time": "4d ago",
+      "rawDate": "2026-12-22 19:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "score": 78.63636363636364,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-r0tgosz4",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "source": "Google Blog",
+      "time": "5d ago",
+      "rawDate": "2026-12-21 16:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "score": 77,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "hn-51070392",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "source": "Hacker News",
+      "time": "8h ago",
+      "rawDate": "2026-12-27T04:36:46.000Z",
+      "topic": "multimodal",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "description": "",
+      "score": 77,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-7izz4qvp",
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "source": "MarkTechPost",
+      "time": "3d ago",
+      "rawDate": "2026-12-24 06:13:54",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "description": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
+      "score": 75,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-4yeajp07",
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "time": "4d ago",
+      "rawDate": "2026-12-23 00:00:00",
+      "topic": "llms",
+      "url": "https://openai.com/index/animating-worlds",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "score": 75,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-teg5a0wd",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google Blog",
+      "time": "Dec 18",
+      "rawDate": "2026-12-18 16:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "score": 74.81818181818181,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-rbrlf13b",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "source": "Google Blog",
+      "time": "Dec 17",
+      "rawDate": "2026-12-17 17:00:00",
+      "topic": "llms",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "score": 74.33333333333333,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-ifdmrxjg",
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "source": "MarkTechPost",
+      "time": "6d ago",
+      "rawDate": "2026-12-21 04:24:45",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "description": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+      "score": 73.88888888888889,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-syc1kcc8",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "source": "MarkTechPost",
+      "time": "3d ago",
+      "rawDate": "2026-12-24 06:45:15",
+      "topic": "llms",
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "description": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+      "score": 72.5,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "hn-51070459",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "source": "Hacker News",
+      "time": "8h ago",
+      "rawDate": "2026-12-27T04:46:00.000Z",
+      "topic": "infra",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "description": "",
+      "score": 71.44444444444444,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "hn-51061657",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "source": "Hacker News",
+      "time": "21h ago",
+      "rawDate": "2026-12-26T14:51:39.000Z",
+      "topic": "infra",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "description": "",
+      "score": 71.44444444444444,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-g5m8k81k",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-4w6hs5af",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
+    },
+    {
+      "id": "rss-zowhesca",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "source": "MarkTechPost",
+      "time": "1d ago",
+      "rawDate": "2026-12-26 11:16:24",
+      "topic": "research",
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "description": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
+      "score": 68.66666666666667,
+      "cachedAt": "2026-12-27T12:49:50.337Z"
     },
     {
       "id": "rss-y0b3b2ab",
@@ -58,30 +226,6 @@
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "score": 79,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-1b3kug5y",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-22 19:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "score": 78.63636363636364,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-fv3dc8o8",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "source": "Google Blog",
-      "time": "4d ago",
-      "rawDate": "2026-12-21 16:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "score": 77,
       "cachedAt": "2026-12-26T12:37:46.175Z"
     },
     {
@@ -97,18 +241,6 @@
       "cachedAt": "2026-12-26T12:37:46.175Z"
     },
     {
-      "id": "rss-mrcbaq8q",
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-24 06:13:54",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "description": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
-      "score": 75,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
       "id": "rss-21vrtdcn",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
       "source": "MarkTechPost",
@@ -118,54 +250,6 @@
       "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
       "description": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […] The post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTechPost .",
       "score": 75,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-ralprmm7",
-      "title": "Animating worlds",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-23 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/animating-worlds",
-      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "score": 75,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-nbpvt951",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "Google Blog",
-      "time": "Dec 18",
-      "rawDate": "2026-12-18 16:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "score": 74.81818181818181,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-2qvbyjaj",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "source": "Google Blog",
-      "time": "Dec 17",
-      "rawDate": "2026-12-17 17:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "score": 74.33333333333333,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-pn35ex90",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "source": "MarkTechPost",
-      "time": "5d ago",
-      "rawDate": "2026-12-21 04:24:45",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "description": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
-      "score": 73.88888888888889,
       "cachedAt": "2026-12-26T12:37:46.175Z"
     },
     {
@@ -181,18 +265,6 @@
       "cachedAt": "2026-12-26T12:37:46.175Z"
     },
     {
-      "id": "rss-lncjjmul",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-24 06:45:15",
-      "topic": "llms",
-      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "description": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
-      "score": 72.5,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
       "id": "hn-51056331",
       "title": "In-browser STM32 bare metal Arduino-like IDE",
       "source": "Hacker News",
@@ -202,30 +274,6 @@
       "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
       "description": "",
       "score": 70.33333333333333,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-w4lzxx0o",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-26T12:37:46.175Z"
-    },
-    {
-      "id": "rss-5na6rhjj",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
       "cachedAt": "2026-12-26T12:37:46.175Z"
     },
     {
@@ -803,198 +851,6 @@
       "description": "",
       "score": 64.85714285714286,
       "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-mk843k27",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-18 08:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "score": 85,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-pzhhln8j",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-18 08:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "score": 83.57142857142857,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-jnbotxmy",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "source": "OpenAI",
-      "time": "2d ago",
-      "rawDate": "2026-12-18 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "score": 80,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-il4thin4",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "TechCrunch",
-      "time": "15h ago",
-      "rawDate": "2026-12-19 20:05:57",
-      "topic": "security",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "score": 79.53846153846153,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-u5tabc2l",
-      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-18 14:43:28",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "description": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
-      "score": 77,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50966598",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "source": "Hacker News",
-      "time": "19h ago",
-      "rawDate": "2026-12-19T16:14:51.000Z",
-      "topic": "opensource",
-      "url": "https://github.com/the-shop/mitnc",
-      "description": "",
-      "score": 77,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50967977",
-      "title": "Brilliant computer chip Diné weaving",
-      "source": "Hacker News",
-      "time": "17h ago",
-      "rawDate": "2026-12-19T17:58:06.000Z",
-      "topic": "infra",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "description": "",
-      "score": 77,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-dpgh7jg4",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-19 01:33:27",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "description": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost .",
-      "score": 76.0909090909091,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50971112",
-      "title": "Don't pay Claude API rates",
-      "source": "Hacker News",
-      "time": "12h ago",
-      "rawDate": "2026-12-19T22:47:07.000Z",
-      "topic": "llms",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "description": "",
-      "score": 75,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-b2dst2iz",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "source": "Hacker News",
-      "time": "3h ago",
-      "rawDate": "2026-12-20 07:48:49",
-      "topic": "devtools",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "description": "Comments",
-      "score": 74.22222222222223,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-o54617jv",
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-18 11:58:44",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "description": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-      "score": 70.63636363636364,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50973175",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "source": "Hacker News",
-      "time": "8h ago",
-      "rawDate": "2026-12-20T03:36:13.000Z",
-      "topic": "hardware",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "description": "",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50972864",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "source": "Hacker News",
-      "time": "9h ago",
-      "rawDate": "2026-12-20T02:43:03.000Z",
-      "topic": "infra",
-      "url": "https://github.com/gianklug/esp-dect",
-      "description": "",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50972693",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "source": "Hacker News",
-      "time": "9h ago",
-      "rawDate": "2026-12-20T02:16:33.000Z",
-      "topic": "llms",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "description": "",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "hn-50972876",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "source": "Hacker News",
-      "time": "9h ago",
-      "rawDate": "2026-12-20T02:44:21.000Z",
-      "topic": "llms",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "description": "",
-      "score": 69.22222222222223,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
-    },
-    {
-      "id": "rss-zcfy49n0",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "source": "Hacker News",
-      "time": "3d ago",
-      "rawDate": "2026-12-17 02:15:52",
-      "topic": "opensource",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "description": "Comments",
-      "score": 64.5,
-      "cachedAt": "2026-12-20T11:46:55.733Z"
     }
   ]
 }
