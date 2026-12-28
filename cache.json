@@ -1,6 +1,138 @@
 {
   "stories": [
     {
+      "id": "rss-gmhmlvb2",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "time": "17h ago",
+      "rawDate": "2026-12-27 22:15:00",
+      "topic": "infra",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "score": 84.15384615384616,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "rss-2s2rpg6w",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch",
+      "time": "20h ago",
+      "rawDate": "2026-12-27 19:32:22",
+      "topic": "llms",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "score": 81.63636363636364,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "rss-qid2zn1s",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "time": "22h ago",
+      "rawDate": "2026-12-27 17:00:00",
+      "topic": "security",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "score": 80.85714285714286,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "hn-51087429",
+      "title": "OpenSSH 10.7 Released",
+      "source": "Hacker News",
+      "time": "2h ago",
+      "rawDate": "2026-12-28T13:41:43.000Z",
+      "topic": "opensource",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "description": "",
+      "score": 78.66666666666667,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "hn-51086990",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "Hacker News",
+      "time": "2h ago",
+      "rawDate": "2026-12-28T13:07:00.000Z",
+      "topic": "space",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "description": "",
+      "score": 77,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "rss-9okpkxc4",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "hn-51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "Hacker News",
+      "time": "13h ago",
+      "rawDate": "2026-12-28T02:32:15.000Z",
+      "topic": "llms",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "description": "",
+      "score": 69.22222222222223,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "rss-nhq0om9w",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "rss-abzp8xni",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "Hacker News",
+      "time": "14h ago",
+      "rawDate": "2026-12-28 00:56:44",
+      "topic": "energy",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "description": "Comments",
+      "score": 69,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "hn-51050612",
+      "title": "Simulating audio effects with SPICE (2013)",
+      "source": "Hacker News",
+      "time": "3d ago",
+      "rawDate": "2026-12-25T15:44:31.000Z",
+      "topic": "multimodal",
+      "url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+      "description": "",
+      "score": 65.33333333333333,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
+      "id": "hn-51036649",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "source": "Hacker News",
+      "time": "4d ago",
+      "rawDate": "2026-12-24T12:23:51.000Z",
+      "topic": "space",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "description": "",
+      "score": 64.5,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
+    },
+    {
       "id": "rss-3dlljh39",
       "title": "A Sonnet for Another Machine",
       "source": "OpenAI",
@@ -9,8 +141,8 @@
       "topic": "llms",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "score": 85,
-      "cachedAt": "2026-12-27T12:49:50.337Z"
+      "score": 59,
+      "cachedAt": "2026-12-28T15:50:58.805Z"
     },
     {
       "id": "rss-p4x3q1ld",
@@ -178,30 +310,6 @@
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "description": "",
       "score": 71.44444444444444,
-      "cachedAt": "2026-12-27T12:49:50.337Z"
-    },
-    {
-      "id": "rss-g5m8k81k",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-27T12:49:50.337Z"
-    },
-    {
-      "id": "rss-4w6hs5af",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
       "cachedAt": "2026-12-27T12:49:50.337Z"
     },
     {
@@ -719,138 +827,6 @@
       "description": "",
       "score": 65.53846153846153,
       "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "rss-7135ismg",
-      "title": "US Senate passes new chip export controls",
-      "source": "TechCrunch",
-      "time": "17h ago",
-      "rawDate": "2026-12-20 21:05:06",
-      "topic": "infra",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "description": "The House could take up the bill on Monday.",
-      "score": 78.71428571428571,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-jkepa0xe",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "time": "3d ago",
-      "rawDate": "2026-12-18 11:30:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "score": 78.63636363636364,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "hn-50982646",
-      "title": "Mixture-of-Loops Transformer",
-      "source": "Hacker News",
-      "time": "15h ago",
-      "rawDate": "2026-12-20T22:37:03.000Z",
-      "topic": "llms",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "description": "",
-      "score": 77,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-zkwc1tvi",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "source": "Hacker News",
-      "time": "1h ago",
-      "rawDate": "2026-12-21 12:54:46",
-      "topic": "biotech",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "description": "Comments",
-      "score": 76,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-bltsv426",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "source": "MarkTechPost",
-      "time": "1d ago",
-      "rawDate": "2026-12-19 18:34:00",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "description": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
-      "score": 75.33333333333333,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-xqf4x226",
-      "title": "What artists taught us about creative tools in 2026",
-      "source": "Google Blog",
-      "time": "4d ago",
-      "rawDate": "2026-12-17 14:00:00",
-      "topic": "llms",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "score": 73,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "hn-50983544",
-      "title": "The digital library of inscriptions and calligraphies",
-      "source": "Hacker News",
-      "time": "14h ago",
-      "rawDate": "2026-12-21T00:29:23.000Z",
-      "topic": "devtools",
-      "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
-      "description": "",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "hn-50980867",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "source": "Hacker News",
-      "time": "18h ago",
-      "rawDate": "2026-12-20T19:52:05.000Z",
-      "topic": "llms",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "description": "",
-      "score": 69,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "hn-50952276",
-      "title": "Mistral 5 Architecture Notes",
-      "source": "Hacker News",
-      "time": "2d ago",
-      "rawDate": "2026-12-18T14:51:24.000Z",
-      "topic": "llms",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "description": "",
-      "score": 67,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "rss-bhh758jo",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-      "source": "MarkTechPost",
-      "time": "2d ago",
-      "rawDate": "2026-12-19 09:26:59",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "description": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
-      "score": 66.81818181818181,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
-    },
-    {
-      "id": "hn-50959387",
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "source": "Hacker News",
-      "time": "2d ago",
-      "rawDate": "2026-12-19T00:03:29.000Z",
-      "topic": "llms",
-      "url": "https://goodrag.design/",
-      "description": "",
-      "score": 64.85714285714286,
-      "cachedAt": "2026-12-21T14:33:19.970Z"
     }
   ]
 }

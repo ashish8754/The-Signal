@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-27T12:49:50.339Z
-   Stories: 18 | Clusters: 4 | Papers: 6 | Repos: 7
+   Updated: 2026-12-28T15:50:58.825Z
+   Stories: 12 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-3dlljh39",
-    "topic": "LLMs & Generative AI",
-    "topicId": "llms",
-    "title": "A Sonnet for Another Machine",
-    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "source": "OpenAI",
-    "time": "4d ago",
+    "id": "rss-gmhmlvb2",
+    "topic": "AI Infrastructure",
+    "topicId": "infra",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "source": "TechCrunch",
+    "time": "17h ago",
     "readTime": "5 min read",
-    "relevance": 85,
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    "relevance": 84,
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
 },
 
     topics: [
@@ -45,90 +45,47 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
+                "id": "rss-2s2rpg6w",
+                "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+                "source": "TechCrunch",
+                "time": "20h ago",
+                "relevance": 82
+            },
+            {
+                "id": "hn-51080837",
+                "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+                "source": "Hacker News",
+                "time": "13h ago",
+                "relevance": 69
+            },
+            {
                 "id": "rss-3dlljh39",
                 "title": "A Sonnet for Another Machine",
                 "source": "OpenAI",
                 "time": "4d ago",
-                "relevance": 85
-            },
+                "relevance": 65
+            }
+        ]
+    },
+    {
+        "id": "topic-space",
+        "name": "space",
+        "icon": "•",
+        "color": "#8b949e",
+        "stories": [
             {
-                "id": "rss-p4x3q1ld",
-                "title": "An update on OpenAI’s approach to safety cases",
-                "source": "OpenAI",
-                "time": "5d ago",
-                "relevance": 85
-            },
-            {
-                "id": "rss-0lzr5xjd",
-                "title": "Introducing EmbeddingGemma for Biomedicine",
-                "source": "Google Blog",
-                "time": "Dec 17",
-                "relevance": 83
-            },
-            {
-                "id": "rss-a8sv6fiz",
-                "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-                "source": "OpenAI",
-                "time": "4d ago",
-                "relevance": 79
-            },
-            {
-                "id": "rss-r0tgosz4",
-                "title": "70 of our most helpful tips and prompts of 2026",
-                "source": "Google Blog",
-                "time": "5d ago",
+                "id": "hn-51086990",
+                "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+                "source": "Hacker News",
+                "time": "2h ago",
                 "relevance": 77
-            }
-        ]
-    },
-    {
-        "id": "topic-research",
-        "name": "Research & Breakthroughs",
-        "icon": "◎",
-        "color": "#60a5fa",
-        "stories": [
-            {
-                "id": "rss-7izz4qvp",
-                "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-                "source": "MarkTechPost",
-                "time": "3d ago",
-                "relevance": 75
             },
             {
-                "id": "rss-ifdmrxjg",
-                "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-                "source": "MarkTechPost",
-                "time": "6d ago",
-                "relevance": 74
-            },
-            {
-                "id": "rss-zowhesca",
-                "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-                "source": "MarkTechPost",
-                "time": "1d ago",
-                "relevance": 69
-            }
-        ]
-    },
-    {
-        "id": "topic-infra",
-        "name": "AI Infrastructure",
-        "icon": "▣",
-        "color": "#fb923c",
-        "stories": [
-            {
-                "id": "hn-51070459",
-                "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+                "id": "hn-51036649",
+                "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
                 "source": "Hacker News",
-                "time": "8h ago",
-                "relevance": 71
-            },
-            {
-                "id": "hn-51061657",
-                "title": "The bitter lesson of biology: Compute doesn’t always win",
-                "source": "Hacker News",
-                "time": "21h ago",
-                "relevance": 71
+                "time": "4d ago",
+                "relevance": 65
             }
         ]
     },
@@ -139,14 +96,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-g5m8k81k",
+                "id": "rss-9okpkxc4",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-4w6hs5af",
+                "id": "rss-nhq0om9w",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -158,7 +115,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-3hv9m9m9",
+        "id": "arxiv-bt511azm",
         "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
         "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai,…",
         "journal": "arXiv preprint",
@@ -167,7 +124,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41457v1"
     },
     {
-        "id": "arxiv-6nordf4m",
+        "id": "arxiv-a17d6sdx",
         "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
         "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian…",
         "journal": "arXiv preprint",
@@ -176,7 +133,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41456v1"
     },
     {
-        "id": "arxiv-9estq5ci",
+        "id": "arxiv-yvlw559b",
         "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
         "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
         "journal": "arXiv preprint",
@@ -185,7 +142,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41455v1"
     },
     {
-        "id": "arxiv-0tt393n8",
+        "id": "arxiv-e14vqrge",
         "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
         "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao…",
         "journal": "arXiv preprint",
@@ -194,7 +151,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41454v1"
     },
     {
-        "id": "arxiv-j09pd6tp",
+        "id": "arxiv-zi94c8z4",
         "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
         "authors": "You Qin, Bobo Li, Roger Zimmermann, Hao Fei",
         "journal": "arXiv preprint",
@@ -203,7 +160,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.41453v1"
     },
     {
-        "id": "arxiv-g0lnfabj",
+        "id": "arxiv-b9jzknnv",
         "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
         "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao…",
         "journal": "arXiv preprint",
@@ -215,16 +172,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-g324j3t0",
+        "id": "gh-o0bkep7f",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "276.6k",
+        "stars": "276.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-k5vs5j3o",
+        "id": "gh-gbuuzyvr",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.8k",
@@ -233,34 +190,34 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-3zb21vk8",
+        "id": "gh-3ym4m688",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.8k",
+        "stars": "163.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-0laugdbr",
+        "id": "gh-3xg7ga2h",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
-        "stars": "170.4k",
+        "stars": "170.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-eb3nmxcs",
+        "id": "gh-sigr69c7",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "106.4k",
+        "stars": "106.5k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-dgixakhs",
+        "id": "gh-g45tkefy",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -269,10 +226,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-tvl1lk2m",
+        "id": "gh-hlaugvad",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "153.3k",
+        "stars": "153.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -281,44 +238,28 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "n1",
-        "title": "Quantum Error Correction Milestone Achieved",
-        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
-        "tag": "Quantum",
-        "tagClass": "quantum",
-        "source": "Nature"
-    },
-    {
-        "id": "n2",
-        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
-        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
-        "tag": "Biotech",
-        "tagClass": "biotech",
-        "source": "DeepMind"
-    },
-    {
-        "id": "n3",
-        "title": "Commercial Space Stations Planned for 2027",
-        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
+        "id": "ng-hn-51086990",
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "desc": "Click to read more about this development.",
         "tag": "Space",
         "tagClass": "space",
-        "source": "SpaceNews"
+        "source": "Hacker News"
     },
     {
-        "id": "n4",
-        "title": "Solid-State Battery Production Lines Go Live",
-        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
+        "id": "ng-rss-abzp8xni",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "desc": "Comments",
         "tag": "Energy",
         "tagClass": "energy",
-        "source": "Reuters"
+        "source": "Hacker News"
     },
     {
-        "id": "n5",
-        "title": "Self-Healing Materials Enter Pilot Testing",
-        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
-        "tag": "Materials",
-        "tagClass": "materials",
-        "source": "MIT News"
+        "id": "ng-hn-51036649",
+        "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+        "desc": "Click to read more about this development.",
+        "tag": "Space",
+        "tagClass": "space",
+        "source": "Hacker News"
     }
 ]
 };
