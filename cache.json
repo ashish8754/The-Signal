@@ -1,16 +1,112 @@
 {
   "stories": [
     {
-      "id": "rss-gmhmlvb2",
+      "id": "rss-2b32rv82",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "source": "TechCrunch",
-      "time": "17h ago",
+      "time": "1d ago",
       "rawDate": "2026-12-27 22:15:00",
       "topic": "infra",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "score": 84.15384615384616,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
+      "score": 81.15384615384616,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "hn-51104011",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "source": "Hacker News",
+      "time": "Just now",
+      "rawDate": "2026-12-29T14:16:35.000Z",
+      "topic": "llms",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "description": "",
+      "score": 81,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "rss-7w20x9tr",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "Hacker News",
+      "time": "3h ago",
+      "rawDate": "2026-12-29 11:12:53",
+      "topic": "llms",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "description": "Comments",
+      "score": 74.22222222222223,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "rss-doj5qaw7",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "Hacker News",
+      "time": "3h ago",
+      "rawDate": "2026-12-29 11:37:46",
+      "topic": "security",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "description": "Comments",
+      "score": 73.53846153846153,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "hn-51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "source": "Hacker News",
+      "time": "18h ago",
+      "rawDate": "2026-12-28T20:36:56.000Z",
+      "topic": "llms",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "description": "",
+      "score": 70.63636363636364,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "rss-1w1kmnr4",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "Hacker News",
+      "time": "13h ago",
+      "rawDate": "2026-12-29 01:18:53",
+      "topic": "llms",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "description": "Comments",
+      "score": 69.85714285714286,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "rss-7b6nc7en",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "rss-c2uuf4ta",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
+    },
+    {
+      "id": "hn-51099304",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "source": "Hacker News",
+      "time": "9h ago",
+      "rawDate": "2026-12-29T05:21:30.000Z",
+      "topic": "hardware",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "description": "",
+      "score": 68.81818181818181,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
     },
     {
       "id": "rss-2s2rpg6w",
@@ -21,8 +117,8 @@
       "topic": "llms",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "score": 81.63636363636364,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
+      "score": 57,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
     },
     {
       "id": "rss-qid2zn1s",
@@ -33,8 +129,8 @@
       "topic": "security",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "score": 80.85714285714286,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
+      "score": 56,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
     },
     {
       "id": "hn-51087429",
@@ -45,8 +141,8 @@
       "topic": "opensource",
       "url": "https://www.openssh.org/releasenotes.html",
       "description": "",
-      "score": 78.66666666666667,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
+      "score": 55,
+      "cachedAt": "2026-12-29T14:42:39.240Z"
     },
     {
       "id": "hn-51086990",
@@ -61,18 +157,6 @@
       "cachedAt": "2026-12-28T15:50:58.805Z"
     },
     {
-      "id": "rss-9okpkxc4",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
-    },
-    {
       "id": "hn-51080837",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "source": "Hacker News",
@@ -82,18 +166,6 @@
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "description": "",
       "score": 69.22222222222223,
-      "cachedAt": "2026-12-28T15:50:58.805Z"
-    },
-    {
-      "id": "rss-nhq0om9w",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
       "cachedAt": "2026-12-28T15:50:58.805Z"
     },
     {
@@ -695,138 +767,6 @@
       "description": "",
       "score": 69.22222222222223,
       "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-uh3mnnn6",
-      "title": "The next generation of game development",
-      "source": "OpenAI",
-      "time": "1d ago",
-      "rawDate": "2026-12-21 05:44:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "score": 80.33333333333333,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "rss-i02db8w9",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "TechCrunch",
-      "time": "16h ago",
-      "rawDate": "2026-12-21 21:35:40",
-      "topic": "opensource",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "score": 80,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "rss-4ioyf3i9",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "time": "1d ago",
-      "rawDate": "2026-12-21 06:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "score": 79.5,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "rss-to1m0vrw",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "source": "OpenAI",
-      "time": "1d ago",
-      "rawDate": "2026-12-21 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "score": 78.81818181818181,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-51005287",
-      "title": "A Language Model Built by Hand",
-      "source": "Hacker News",
-      "time": "1h ago",
-      "rawDate": "2026-12-22T11:50:33.000Z",
-      "topic": "llms",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "description": "",
-      "score": 75.33333333333333,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "source": "Hacker News",
-      "time": "17h ago",
-      "rawDate": "2026-12-21T19:52:37.000Z",
-      "topic": "llms",
-      "url": "https://commontraces.org/",
-      "description": "",
-      "score": 71.44444444444444,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-50999634",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "source": "Hacker News",
-      "time": "13h ago",
-      "rawDate": "2026-12-22T00:09:39.000Z",
-      "topic": "llms",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "description": "",
-      "score": 70.07692307692308,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "source": "Hacker News",
-      "time": "6h ago",
-      "rawDate": "2026-12-22T07:21:28.000Z",
-      "topic": "llms",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "description": "",
-      "score": 69,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "rss-jjuixofr",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "source": "Hacker News",
-      "time": "7h ago",
-      "rawDate": "2026-12-22 06:05:14",
-      "topic": "llms",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "description": "Comments",
-      "score": 68.53846153846153,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-51001491",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "source": "Hacker News",
-      "time": "10h ago",
-      "rawDate": "2026-12-22T03:39:25.000Z",
-      "topic": "llms",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "description": "",
-      "score": 68.42857142857143,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
-    },
-    {
-      "id": "hn-50987780",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "source": "Hacker News",
-      "time": "1d ago",
-      "rawDate": "2026-12-21T08:55:01.000Z",
-      "topic": "devtools",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "description": "",
-      "score": 65.53846153846153,
-      "cachedAt": "2026-12-22T13:40:27.267Z"
     }
   ]
 }

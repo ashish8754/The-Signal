@@ -1,6 +1,6 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-28T15:50:58.825Z
+   Updated: 2026-12-29T14:42:39.242Z
    Stories: 12 | Clusters: 3 | Papers: 6 | Repos: 7
    ============================================ */
 
@@ -25,15 +25,15 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-gmhmlvb2",
+    "id": "rss-2b32rv82",
     "topic": "AI Infrastructure",
     "topicId": "infra",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "source": "TechCrunch",
-    "time": "17h ago",
+    "time": "1d ago",
     "readTime": "5 min read",
-    "relevance": 84,
+    "relevance": 81,
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
 },
 
@@ -45,46 +45,60 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
+                "id": "hn-51104011",
+                "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+                "source": "Hacker News",
+                "time": "Just now",
+                "relevance": 81
+            },
+            {
+                "id": "rss-7w20x9tr",
+                "title": "Anthropic removes Claude feature that silently scanned your devices",
+                "source": "Hacker News",
+                "time": "3h ago",
+                "relevance": 74
+            },
+            {
+                "id": "hn-51093851",
+                "title": "Check if Claude Desktop's hidden device check ran on your computer",
+                "source": "Hacker News",
+                "time": "18h ago",
+                "relevance": 71
+            },
+            {
+                "id": "rss-1w1kmnr4",
+                "title": "Removing a fraud prevention test from Claude",
+                "source": "Hacker News",
+                "time": "13h ago",
+                "relevance": 70
+            },
+            {
                 "id": "rss-2s2rpg6w",
                 "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
                 "source": "TechCrunch",
                 "time": "20h ago",
-                "relevance": 82
-            },
-            {
-                "id": "hn-51080837",
-                "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-                "source": "Hacker News",
-                "time": "13h ago",
-                "relevance": 69
-            },
-            {
-                "id": "rss-3dlljh39",
-                "title": "A Sonnet for Another Machine",
-                "source": "OpenAI",
-                "time": "4d ago",
                 "relevance": 65
             }
         ]
     },
     {
-        "id": "topic-space",
-        "name": "space",
-        "icon": "•",
-        "color": "#8b949e",
+        "id": "topic-security",
+        "name": "AI Safety & Security",
+        "icon": "◊",
+        "color": "#ef4444",
         "stories": [
             {
-                "id": "hn-51086990",
-                "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+                "id": "rss-doj5qaw7",
+                "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
                 "source": "Hacker News",
-                "time": "2h ago",
-                "relevance": 77
+                "time": "3h ago",
+                "relevance": 74
             },
             {
-                "id": "hn-51036649",
-                "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-                "source": "Hacker News",
-                "time": "4d ago",
+                "id": "rss-qid2zn1s",
+                "title": "Asia-Pacific ends 2026 on high cyber alert",
+                "source": "TechCrunch",
+                "time": "22h ago",
                 "relevance": 65
             }
         ]
@@ -96,14 +110,14 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-9okpkxc4",
+                "id": "rss-7b6nc7en",
                 "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
                 "source": "VentureBeat",
                 "time": "Aug 27",
                 "relevance": 69
             },
             {
-                "id": "rss-nhq0om9w",
+                "id": "rss-c2uuf4ta",
                 "title": "Orchestration is the new challenge for CX in the age of AI agents",
                 "source": "VentureBeat",
                 "time": "Aug 26",
@@ -115,73 +129,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-bt511azm",
-        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-        "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai,…",
+        "id": "arxiv-ds160zij",
+        "title": "Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation",
+        "authors": "Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew…",
         "journal": "arXiv preprint",
-        "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer…",
+        "abstract": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.41457v1"
+        "url": "http://arxiv.org/abs/2612.45392v1"
     },
     {
-        "id": "arxiv-a17d6sdx",
-        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-        "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian…",
+        "id": "arxiv-yyaek8i6",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi…",
         "journal": "arXiv preprint",
-        "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.41456v1"
+        "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while…",
+        "badge": "AI",
+        "url": "http://arxiv.org/abs/2612.45391v1"
     },
     {
-        "id": "arxiv-yvlw559b",
-        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-        "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+        "id": "arxiv-m13l3mnn",
+        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+        "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai…",
         "journal": "arXiv preprint",
-        "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches…",
-        "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.41455v1"
-    },
-    {
-        "id": "arxiv-e14vqrge",
-        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-        "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao…",
-        "journal": "arXiv preprint",
-        "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B…",
+        "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team…",
         "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.41454v1"
+        "url": "http://arxiv.org/abs/2612.45387v1"
     },
     {
-        "id": "arxiv-zi94c8z4",
-        "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
-        "authors": "You Qin, Bobo Li, Roger Zimmermann, Hao Fei",
+        "id": "arxiv-5mkj5ud1",
+        "title": "Beyond Invariance: Learning Typed Multiview Representations",
+        "authors": "Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber, Ronald…",
         "journal": "arXiv preprint",
-        "abstract": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present…",
+        "abstract": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.41453v1"
+        "url": "http://arxiv.org/abs/2612.45388v1"
     },
     {
-        "id": "arxiv-b9jzknnv",
-        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-        "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao…",
+        "id": "arxiv-eyapthqr",
+        "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+        "authors": "Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang, Zhekai…",
         "journal": "arXiv preprint",
-        "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can…",
+        "abstract": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves…",
+        "badge": "Vision",
+        "url": "http://arxiv.org/abs/2612.45386v1"
+    },
+    {
+        "id": "arxiv-0bikvszt",
+        "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+        "authors": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo…",
+        "journal": "arXiv preprint",
+        "abstract": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident…",
         "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.41450v1"
+        "url": "http://arxiv.org/abs/2612.45385v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-o0bkep7f",
+        "id": "gh-9u35615z",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "276.9k",
+        "stars": "277.2k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-gbuuzyvr",
+        "id": "gh-ycrxcu7o",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.8k",
@@ -190,7 +204,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-3ym4m688",
+        "id": "gh-220va75v",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "163.9k",
@@ -199,7 +213,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-3xg7ga2h",
+        "id": "gh-0ajx8k6w",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "170.5k",
@@ -208,7 +222,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-sigr69c7",
+        "id": "gh-oea3qfo1",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.5k",
@@ -217,7 +231,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-g45tkefy",
+        "id": "gh-z2ogk7tq",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -226,10 +240,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-hlaugvad",
+        "id": "gh-wflmgd8a",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "153.6k",
+        "stars": "153.8k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
@@ -238,28 +252,44 @@ const NEWSLETTER_DATA = {
 
     nextgen: [
     {
-        "id": "ng-hn-51086990",
-        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-        "desc": "Click to read more about this development.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "Hacker News"
+        "id": "n1",
+        "title": "Quantum Error Correction Milestone Achieved",
+        "desc": "Recent breakthroughs in logical qubit stability bring fault-tolerant quantum computing closer to reality.",
+        "tag": "Quantum",
+        "tagClass": "quantum",
+        "source": "Nature"
     },
     {
-        "id": "ng-rss-abzp8xni",
-        "title": "M4 Max on Linux: up to 2.8× the battery life",
-        "desc": "Comments",
+        "id": "n2",
+        "title": "AlphaFold Updates Expand Drug Discovery Pipeline",
+        "desc": "New protein interaction predictions are accelerating pharmaceutical research timelines.",
+        "tag": "Biotech",
+        "tagClass": "biotech",
+        "source": "DeepMind"
+    },
+    {
+        "id": "n3",
+        "title": "Commercial Space Stations Planned for 2027",
+        "desc": "Multiple companies are racing to deploy orbital habitats for research and tourism.",
+        "tag": "Space",
+        "tagClass": "space",
+        "source": "SpaceNews"
+    },
+    {
+        "id": "n4",
+        "title": "Solid-State Battery Production Lines Go Live",
+        "desc": "Manufacturing scale-up begins for next-generation batteries with 2x energy density.",
         "tag": "Energy",
         "tagClass": "energy",
-        "source": "Hacker News"
+        "source": "Reuters"
     },
     {
-        "id": "ng-hn-51036649",
-        "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-        "desc": "Click to read more about this development.",
-        "tag": "Space",
-        "tagClass": "space",
-        "source": "Hacker News"
+        "id": "n5",
+        "title": "Self-Healing Materials Enter Pilot Testing",
+        "desc": "New polymers that autonomously repair cracks could revolutionize construction and aerospace.",
+        "tag": "Materials",
+        "tagClass": "materials",
+        "source": "MIT News"
     }
 ]
 };
