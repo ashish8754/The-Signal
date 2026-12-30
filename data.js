@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2026-12-29T14:42:39.242Z
-   Stories: 12 | Clusters: 3 | Papers: 6 | Repos: 7
+   Updated: 2026-12-30T13:50:13.776Z
+   Stories: 12 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,19 +25,48 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-2b32rv82",
-    "topic": "AI Infrastructure",
-    "topicId": "infra",
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "id": "rss-p6fws7io",
+    "topic": "AI Hardware",
+    "topicId": "hardware",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "source": "TechCrunch",
-    "time": "1d ago",
+    "time": "21h ago",
     "readTime": "5 min read",
-    "relevance": 81,
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    "relevance": 85,
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
 },
 
     topics: [
+    {
+        "id": "topic-agents",
+        "name": "AI Agents & Autonomy",
+        "icon": "◉",
+        "color": "#c9862e",
+        "stories": [
+            {
+                "id": "rss-83sk7qrm",
+                "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+                "source": "TechCrunch",
+                "time": "14h ago",
+                "relevance": 82
+            },
+            {
+                "id": "rss-yu44gl9y",
+                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+                "source": "VentureBeat",
+                "time": "Aug 27",
+                "relevance": 69
+            },
+            {
+                "id": "rss-370h3ds8",
+                "title": "Orchestration is the new challenge for CX in the age of AI agents",
+                "source": "VentureBeat",
+                "time": "Aug 26",
+                "relevance": 69
+            }
+        ]
+    },
     {
         "id": "topic-llms",
         "name": "Large Language Models",
@@ -45,39 +74,25 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "hn-51104011",
-                "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+                "id": "hn-51106023",
+                "title": "Small, quirky, needy: building language models from scratch [video]",
                 "source": "Hacker News",
-                "time": "Just now",
-                "relevance": 81
-            },
-            {
-                "id": "rss-7w20x9tr",
-                "title": "Anthropic removes Claude feature that silently scanned your devices",
-                "source": "Hacker News",
-                "time": "3h ago",
-                "relevance": 74
-            },
-            {
-                "id": "hn-51093851",
-                "title": "Check if Claude Desktop's hidden device check ran on your computer",
-                "source": "Hacker News",
-                "time": "18h ago",
+                "time": "21h ago",
                 "relevance": 71
             },
             {
-                "id": "rss-1w1kmnr4",
-                "title": "Removing a fraud prevention test from Claude",
+                "id": "hn-51114459",
+                "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
                 "source": "Hacker News",
-                "time": "13h ago",
-                "relevance": 70
+                "time": "9h ago",
+                "relevance": 69
             },
             {
-                "id": "rss-2s2rpg6w",
-                "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-                "source": "TechCrunch",
-                "time": "20h ago",
-                "relevance": 65
+                "id": "hn-51105330",
+                "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+                "source": "Hacker News",
+                "time": "22h ago",
+                "relevance": 69
             }
         ]
     },
@@ -88,40 +103,40 @@ const NEWSLETTER_DATA = {
         "color": "#ef4444",
         "stories": [
             {
-                "id": "rss-doj5qaw7",
-                "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+                "id": "hn-51108394",
+                "title": "We have forgotten that privacy is a means, not a goal [video]",
                 "source": "Hacker News",
-                "time": "3h ago",
-                "relevance": 74
+                "time": "18h ago",
+                "relevance": 70
             },
             {
-                "id": "rss-qid2zn1s",
-                "title": "Asia-Pacific ends 2026 on high cyber alert",
-                "source": "TechCrunch",
-                "time": "22h ago",
-                "relevance": 65
+                "id": "hn-51102137",
+                "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+                "source": "Hacker News",
+                "time": "1d ago",
+                "relevance": 67
             }
         ]
     },
     {
-        "id": "topic-agents",
-        "name": "AI Agents & Autonomy",
-        "icon": "◉",
-        "color": "#c9862e",
+        "id": "topic-infra",
+        "name": "AI Infrastructure",
+        "icon": "▣",
+        "color": "#fb923c",
         "stories": [
             {
-                "id": "rss-7b6nc7en",
-                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-                "source": "VentureBeat",
-                "time": "Aug 27",
-                "relevance": 69
+                "id": "hn-51076195",
+                "title": "ARMing Java: digging into an obscure hardware JVM",
+                "source": "Hacker News",
+                "time": "2d ago",
+                "relevance": 65
             },
             {
-                "id": "rss-c2uuf4ta",
-                "title": "Orchestration is the new challenge for CX in the age of AI agents",
-                "source": "VentureBeat",
-                "time": "Aug 26",
-                "relevance": 69
+                "id": "rss-2b32rv82",
+                "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+                "source": "TechCrunch",
+                "time": "1d ago",
+                "relevance": 65
             }
         ]
     }
@@ -129,73 +144,73 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-ds160zij",
-        "title": "Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation",
-        "authors": "Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew…",
+        "id": "arxiv-3c9i7vjv",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian…",
         "journal": "arXiv preprint",
-        "abstract": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying…",
+        "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.45392v1"
+        "url": "http://arxiv.org/abs/2612.47191v1"
     },
     {
-        "id": "arxiv-yyaek8i6",
-        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-        "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi…",
+        "id": "arxiv-p4ex0xa9",
+        "title": "Imagine a World with an Evolving Panoramic Memory",
+        "authors": "Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen",
         "journal": "arXiv preprint",
-        "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while…",
-        "badge": "AI",
-        "url": "http://arxiv.org/abs/2612.45391v1"
-    },
-    {
-        "id": "arxiv-m13l3mnn",
-        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-        "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai…",
-        "journal": "arXiv preprint",
-        "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team…",
-        "badge": "Robotics",
-        "url": "http://arxiv.org/abs/2612.45387v1"
-    },
-    {
-        "id": "arxiv-5mkj5ud1",
-        "title": "Beyond Invariance: Learning Typed Multiview Representations",
-        "authors": "Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber, Ronald…",
-        "journal": "arXiv preprint",
-        "abstract": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview…",
+        "abstract": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.45388v1"
+        "url": "http://arxiv.org/abs/2612.47188v1"
     },
     {
-        "id": "arxiv-eyapthqr",
-        "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
-        "authors": "Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang, Zhekai…",
+        "id": "arxiv-sxwi9e68",
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "authors": "Yuxuan Wu, Gus Xia",
         "journal": "arXiv preprint",
-        "abstract": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves…",
+        "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.47187v1"
+    },
+    {
+        "id": "arxiv-0cwhk3fz",
+        "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+        "authors": "Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu, Menghan Xia,…",
+        "journal": "arXiv preprint",
+        "abstract": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack…",
         "badge": "Vision",
-        "url": "http://arxiv.org/abs/2612.45386v1"
+        "url": "http://arxiv.org/abs/2612.47186v1"
     },
     {
-        "id": "arxiv-0bikvszt",
-        "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-        "authors": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo…",
+        "id": "arxiv-mgy9j3tp",
+        "title": "Toner: Improving Muon and AdamW with Input Geometry",
+        "authors": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li",
         "journal": "arXiv preprint",
-        "abstract": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident…",
-        "badge": "NLP",
-        "url": "http://arxiv.org/abs/2612.45385v1"
+        "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each…",
+        "badge": "ML",
+        "url": "http://arxiv.org/abs/2612.47176v1"
+    },
+    {
+        "id": "arxiv-infigwyc",
+        "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+        "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis…",
+        "journal": "arXiv preprint",
+        "abstract": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object…",
+        "badge": "Research",
+        "url": "http://arxiv.org/abs/2612.47174v1"
     }
 ],
 
     repos: [
     {
-        "id": "gh-9u35615z",
+        "id": "gh-0onguxgf",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "277.2k",
+        "stars": "277.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-ycrxcu7o",
+        "id": "gh-mvtru6qp",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.8k",
@@ -204,16 +219,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-220va75v",
+        "id": "gh-vz4jackq",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
-        "stars": "163.9k",
+        "stars": "164.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-0ajx8k6w",
+        "id": "gh-kcv97u2v",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "170.5k",
@@ -222,16 +237,16 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-oea3qfo1",
+        "id": "gh-2zugx7m1",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stars": "106.5k",
+        "stars": "106.6k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-z2ogk7tq",
+        "id": "gh-7z4en52y",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -240,10 +255,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-wflmgd8a",
+        "id": "gh-mnkmgf49",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "153.8k",
+        "stars": "153.9k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"

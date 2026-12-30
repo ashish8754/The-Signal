@@ -1,6 +1,138 @@
 {
   "stories": [
     {
+      "id": "rss-p6fws7io",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "time": "21h ago",
+      "rawDate": "2026-12-29 16:05:00",
+      "topic": "hardware",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "score": 85.27272727272728,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "rss-83sk7qrm",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "time": "14h ago",
+      "rawDate": "2026-12-29 23:23:56",
+      "topic": "agents",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "score": 81.63636363636364,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "rss-ilt7mwxs",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "time": "17h ago",
+      "rawDate": "2026-12-29 20:15:00",
+      "topic": "robotics",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "score": 81.33333333333333,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51106023",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "source": "Hacker News",
+      "time": "21h ago",
+      "rawDate": "2026-12-29T16:30:26.000Z",
+      "topic": "llms",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "description": "",
+      "score": 71.44444444444444,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51108394",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "source": "Hacker News",
+      "time": "18h ago",
+      "rawDate": "2026-12-29T19:14:09.000Z",
+      "topic": "security",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "description": "",
+      "score": 70.33333333333333,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "rss-yu44gl9y",
+      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+      "source": "VentureBeat",
+      "time": "Aug 27",
+      "rawDate": "2026-08-27 14:01:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+      "description": "Presented by Gravitee Read more",
+      "score": 69.33333333333333,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "rss-370h3ds8",
+      "title": "Orchestration is the new challenge for CX in the age of AI agents",
+      "source": "VentureBeat",
+      "time": "Aug 26",
+      "rawDate": "2026-08-26 14:30:00",
+      "topic": "agents",
+      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+      "description": "Presented by Tata Communications Read more",
+      "score": 69.07692307692308,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51114459",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "Hacker News",
+      "time": "9h ago",
+      "rawDate": "2026-12-30T04:39:27.000Z",
+      "topic": "llms",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "description": "",
+      "score": 68.81818181818181,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "Hacker News",
+      "time": "22h ago",
+      "rawDate": "2026-12-29T15:45:09.000Z",
+      "topic": "llms",
+      "url": "https://github.com/simeronAI/marlin",
+      "description": "",
+      "score": 68.66666666666667,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51102137",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "source": "Hacker News",
+      "time": "1d ago",
+      "rawDate": "2026-12-29T11:30:35.000Z",
+      "topic": "security",
+      "url": "https://github.com/colombo-77/trapman",
+      "description": "",
+      "score": 67.07692307692308,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
+      "id": "hn-51076195",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "source": "Hacker News",
+      "time": "2d ago",
+      "rawDate": "2026-12-27T17:39:29.000Z",
+      "topic": "infra",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "description": "",
+      "score": 64.5,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
+    },
+    {
       "id": "rss-2b32rv82",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "source": "TechCrunch",
@@ -9,8 +141,8 @@
       "topic": "infra",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "score": 81.15384615384616,
-      "cachedAt": "2026-12-29T14:42:39.240Z"
+      "score": 56,
+      "cachedAt": "2026-12-30T13:50:13.775Z"
     },
     {
       "id": "hn-51104011",
@@ -70,30 +202,6 @@
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "description": "Comments",
       "score": 69.85714285714286,
-      "cachedAt": "2026-12-29T14:42:39.240Z"
-    },
-    {
-      "id": "rss-7b6nc7en",
-      "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "source": "VentureBeat",
-      "time": "Aug 27",
-      "rawDate": "2026-08-27 14:01:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-      "description": "Presented by Gravitee Read more",
-      "score": 69.33333333333333,
-      "cachedAt": "2026-12-29T14:42:39.240Z"
-    },
-    {
-      "id": "rss-c2uuf4ta",
-      "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "source": "VentureBeat",
-      "time": "Aug 26",
-      "rawDate": "2026-08-26 14:30:00",
-      "topic": "agents",
-      "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
-      "description": "Presented by Tata Communications Read more",
-      "score": 69.07692307692308,
       "cachedAt": "2026-12-29T14:42:39.240Z"
     },
     {
@@ -623,150 +731,6 @@
       "description": "Comments",
       "score": 69.85714285714286,
       "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-3i74j5sp",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "TechCrunch",
-      "time": "20h ago",
-      "rawDate": "2026-12-22 16:41:50",
-      "topic": "agents",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "score": 83.45454545454545,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-aid5cr1p",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "source": "TechCrunch",
-      "time": "21h ago",
-      "rawDate": "2026-12-22 15:45:15",
-      "topic": "agents",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "score": 80.85714285714286,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-thibtszr",
-      "title": "Opening an OpenAI Office in Canada",
-      "source": "OpenAI",
-      "time": "1d ago",
-      "rawDate": "2026-12-22 00:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "score": 77,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-gjgtrq0m",
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI",
-      "time": "1d ago",
-      "rawDate": "2026-12-21 14:00:00",
-      "topic": "llms",
-      "url": "https://openai.com/index/voyager",
-      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "score": 77,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51012156",
-      "title": "Starship Caught",
-      "source": "Hacker News",
-      "time": "17h ago",
-      "rawDate": "2026-12-22T19:46:26.000Z",
-      "topic": "space",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "description": "",
-      "score": 77,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-gxpqeqvs",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "source": "Hacker News",
-      "time": "5h ago",
-      "rawDate": "2026-12-23 08:07:08",
-      "topic": "llms",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "description": "Comments",
-      "score": 74.85714285714286,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "rss-rkfbimhe",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "source": "Hacker News",
-      "time": "4h ago",
-      "rawDate": "2026-12-23 08:57:45",
-      "topic": "security",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "description": "Comments",
-      "score": 73.53846153846153,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "source": "Hacker News",
-      "time": "15h ago",
-      "rawDate": "2026-12-22T22:02:33.000Z",
-      "topic": "llms",
-      "url": "https://mistral.ai/pricing/",
-      "description": "",
-      "score": 72,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51019417",
-      "title": "Using GitHub from IPv6-only hosts",
-      "source": "Hacker News",
-      "time": "6h ago",
-      "rawDate": "2026-12-23T07:02:00.000Z",
-      "topic": "opensource",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "description": "",
-      "score": 71,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51019239",
-      "title": "Targeted model compression leads to compute multipliers",
-      "source": "Hacker News",
-      "time": "6h ago",
-      "rawDate": "2026-12-23T06:36:28.000Z",
-      "topic": "infra",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "description": "",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51007158",
-      "title": "Show HN: A benchmark for Libc string/memory functions",
-      "source": "Hacker News",
-      "time": "22h ago",
-      "rawDate": "2026-12-22T14:25:01.000Z",
-      "topic": "research",
-      "url": "https://github.com/ClickHouse/libcBench",
-      "description": "",
-      "score": 69.5,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
-    },
-    {
-      "id": "hn-51008586",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "source": "Hacker News",
-      "time": "21h ago",
-      "rawDate": "2026-12-22T15:58:09.000Z",
-      "topic": "llms",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "description": "",
-      "score": 69.22222222222223,
-      "cachedAt": "2026-12-23T13:18:44.908Z"
     }
   ]
 }
