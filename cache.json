@@ -1,6 +1,114 @@
 {
   "stories": [
     {
+      "id": "rss-vyxjd4ig",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "Hacker News",
+      "time": "5h ago",
+      "rawDate": "2026-12-31 08:50:46",
+      "topic": "llms",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "description": "Comments",
+      "score": 82,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "rss-z8maoxft",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch",
+      "time": "22h ago",
+      "rawDate": "2026-12-30 15:27:00",
+      "topic": "llms",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "score": 79.53846153846153,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "rss-s69iqpkt",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "time": "1d ago",
+      "rawDate": "2026-12-29 23:23:56",
+      "topic": "agents",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "score": 78.63636363636364,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "rss-ln7zcm6e",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "time": "1d ago",
+      "rawDate": "2026-12-29 20:15:00",
+      "topic": "robotics",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "score": 78.33333333333333,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "hn-51130664",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "source": "Hacker News",
+      "time": "4h ago",
+      "rawDate": "2026-12-31T09:58:59.000Z",
+      "topic": "llms",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "description": "",
+      "score": 75.63636363636364,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "hn-51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "Hacker News",
+      "time": "21h ago",
+      "rawDate": "2026-12-30T16:38:29.000Z",
+      "topic": "vision",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "description": "",
+      "score": 74.5,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "hn-51120999",
+      "title": "Ladybird is now available for Windows",
+      "source": "Hacker News",
+      "time": "21h ago",
+      "rawDate": "2026-12-30T16:50:14.000Z",
+      "topic": "opensource",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "description": "",
+      "score": 70.33333333333333,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "hn-51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "Hacker News",
+      "time": "21h ago",
+      "rawDate": "2026-12-30T16:34:35.000Z",
+      "topic": "agents",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "description": "",
+      "score": 69.85714285714286,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
+      "id": "hn-51076195",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "source": "Hacker News",
+      "time": "3d ago",
+      "rawDate": "2026-12-27T17:39:29.000Z",
+      "topic": "infra",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "description": "",
+      "score": 64.5,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
+    },
+    {
       "id": "rss-p6fws7io",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "source": "TechCrunch",
@@ -9,32 +117,8 @@
       "topic": "hardware",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "score": 85.27272727272728,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
-    },
-    {
-      "id": "rss-83sk7qrm",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "source": "TechCrunch",
-      "time": "14h ago",
-      "rawDate": "2026-12-29 23:23:56",
-      "topic": "agents",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "score": 81.63636363636364,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
-    },
-    {
-      "id": "rss-ilt7mwxs",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "time": "17h ago",
-      "rawDate": "2026-12-29 20:15:00",
-      "topic": "robotics",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "score": 81.33333333333333,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
+      "score": 59,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
     },
     {
       "id": "hn-51106023",
@@ -45,8 +129,8 @@
       "topic": "llms",
       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "description": "",
-      "score": 71.44444444444444,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
+      "score": 50,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
     },
     {
       "id": "hn-51108394",
@@ -57,8 +141,8 @@
       "topic": "security",
       "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "description": "",
-      "score": 70.33333333333333,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
+      "score": 49,
+      "cachedAt": "2026-12-31T14:01:49.297Z"
     },
     {
       "id": "rss-yu44gl9y",
@@ -118,18 +202,6 @@
       "url": "https://github.com/colombo-77/trapman",
       "description": "",
       "score": 67.07692307692308,
-      "cachedAt": "2026-12-30T13:50:13.775Z"
-    },
-    {
-      "id": "hn-51076195",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "source": "Hacker News",
-      "time": "2d ago",
-      "rawDate": "2026-12-27T17:39:29.000Z",
-      "topic": "infra",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "description": "",
-      "score": 64.5,
       "cachedAt": "2026-12-30T13:50:13.775Z"
     },
     {
@@ -635,102 +707,6 @@
       "description": "Comments",
       "score": 68.66666666666667,
       "cachedAt": "2026-12-25T13:17:04.924Z"
-    },
-    {
-      "id": "rss-em2q5mch",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "TechCrunch",
-      "time": "20h ago",
-      "rawDate": "2026-12-23 16:43:29",
-      "topic": "security",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "score": 82,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-uvtc07dz",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "source": "TechCrunch",
-      "time": "19h ago",
-      "rawDate": "2026-12-23 18:12:10",
-      "topic": "security",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "score": 81.33333333333333,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-d3hv2l5l",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "source": "Hacker News",
-      "time": "1h ago",
-      "rawDate": "2026-12-24 11:33:09",
-      "topic": "infra",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "description": "Comments",
-      "score": 75.33333333333333,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "hn-51034783",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "source": "Hacker News",
-      "time": "5h ago",
-      "rawDate": "2026-12-24T08:12:25.000Z",
-      "topic": "devtools",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "description": "",
-      "score": 74.85714285714286,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-lyzs0keg",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "source": "MarkTechPost",
-      "time": "4d ago",
-      "rawDate": "2026-12-20 06:17:58",
-      "topic": "llms",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "description": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
-      "score": 73.88888888888889,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "hn-51028154",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "source": "Hacker News",
-      "time": "17h ago",
-      "rawDate": "2026-12-23T20:02:11.000Z",
-      "topic": "infra",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "description": "",
-      "score": 71,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-d601illk",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "source": "MarkTechPost",
-      "time": "4d ago",
-      "rawDate": "2026-12-19 19:11:05",
-      "topic": "research",
-      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "description": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
-      "score": 70,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
-    },
-    {
-      "id": "rss-axejl9q0",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "source": "Hacker News",
-      "time": "7h ago",
-      "rawDate": "2026-12-24 06:01:58",
-      "topic": "agents",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "description": "Comments",
-      "score": 69.85714285714286,
-      "cachedAt": "2026-12-24T13:28:12.037Z"
     }
   ]
 }
