@@ -1,7 +1,7 @@
 /* ============================================
    THE SIGNAL — Auto-Generated Content
-   Updated: 2027-01-01T14:41:20.199Z
-   Stories: 12 | Clusters: 2 | Papers: 6 | Repos: 7
+   Updated: 2027-01-02T13:14:15.722Z
+   Stories: 20 | Clusters: 4 | Papers: 6 | Repos: 7
    ============================================ */
 
 const NEWSLETTER_DATA = {
@@ -25,16 +25,16 @@ const NEWSLETTER_DATA = {
     ],
 
     featured: {
-    "id": "rss-tnvsolh4",
-    "topic": "Artificial Intelligence",
-    "topicId": "space",
-    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-    "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-    "source": "TechCrunch",
-    "time": "20h ago",
+    "id": "rss-o57ue6li",
+    "topic": "LLMs & Generative AI",
+    "topicId": "llms",
+    "title": "A Sonnet for Another Machine",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "source": "OpenAI",
+    "time": "Dec 23",
     "readTime": "5 min read",
-    "relevance": 79,
-    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    "relevance": 85,
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
 },
 
     topics: [
@@ -45,32 +45,75 @@ const NEWSLETTER_DATA = {
         "color": "#d4a03d",
         "stories": [
             {
-                "id": "rss-4j7naf6o",
-                "title": "How to get the AI pop-ups in your Google Docs to go away",
-                "source": "TechCrunch",
-                "time": "1d ago",
+                "id": "rss-o57ue6li",
+                "title": "A Sonnet for Another Machine",
+                "source": "OpenAI",
+                "time": "Dec 23",
+                "relevance": 85
+            },
+            {
+                "id": "rss-h2ujt1t3",
+                "title": "An update on OpenAI’s approach to safety cases",
+                "source": "OpenAI",
+                "time": "Dec 22",
+                "relevance": 85
+            },
+            {
+                "id": "rss-v04shd0b",
+                "title": "60 of our biggest announcements in 2026",
+                "source": "Google Blog",
+                "time": "3d ago",
+                "relevance": 79
+            },
+            {
+                "id": "rss-i6ja4a3p",
+                "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+                "source": "OpenAI",
+                "time": "Dec 22",
+                "relevance": 79
+            },
+            {
+                "id": "rss-hy47amyr",
+                "title": "70 of our most helpful tips and prompts of 2026",
+                "source": "Google Blog",
+                "time": "Dec 21",
                 "relevance": 77
+            }
+        ]
+    },
+    {
+        "id": "topic-research",
+        "name": "Research & Breakthroughs",
+        "icon": "◎",
+        "color": "#60a5fa",
+        "stories": [
+            {
+                "id": "rss-1vqhwr3n",
+                "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+                "source": "MarkTechPost",
+                "time": "23h ago",
+                "relevance": 75
             },
             {
-                "id": "hn-51139409",
-                "title": "Ask HN: Good alternatives to Claude?",
-                "source": "Hacker News",
-                "time": "16h ago",
-                "relevance": 70
+                "id": "rss-t7mpfjs7",
+                "title": "What Is a Distillation Attack? How It Works and Defenses",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 75
             },
             {
-                "id": "rss-vyxjd4ig",
-                "title": "Claude Sift Beacon Evidence",
-                "source": "Hacker News",
-                "time": "5h ago",
-                "relevance": 65
+                "id": "rss-nmrg2eux",
+                "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+                "source": "MarkTechPost",
+                "time": "1d ago",
+                "relevance": 71
             },
             {
-                "id": "hn-51130664",
-                "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-                "source": "Hacker News",
-                "time": "4h ago",
-                "relevance": 65
+                "id": "rss-jjgpgilh",
+                "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+                "source": "MarkTechPost",
+                "time": "2d ago",
+                "relevance": 68
             }
         ]
     },
@@ -81,18 +124,40 @@ const NEWSLETTER_DATA = {
         "color": "#c9862e",
         "stories": [
             {
-                "id": "rss-s69iqpkt",
-                "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-                "source": "TechCrunch",
-                "time": "1d ago",
-                "relevance": 65
+                "id": "rss-mjurg1ru",
+                "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+                "source": "VentureBeat",
+                "time": "Aug 27",
+                "relevance": 69
             },
             {
-                "id": "hn-51120843",
-                "title": "Shrooms.md – recreational drugs for your agent",
+                "id": "rss-lhxva6a0",
+                "title": "Orchestration is the new challenge for CX in the age of AI agents",
+                "source": "VentureBeat",
+                "time": "Aug 26",
+                "relevance": 69
+            }
+        ]
+    },
+    {
+        "id": "topic-multimodal",
+        "name": "Multimodal AI",
+        "icon": "◑",
+        "color": "#b87333",
+        "stories": [
+            {
+                "id": "hn-51152038",
+                "title": "Detecting speech without AI in just 18 KiB of C",
                 "source": "Hacker News",
-                "time": "21h ago",
-                "relevance": 65
+                "time": "16h ago",
+                "relevance": 69
+            },
+            {
+                "id": "hn-51137544",
+                "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+                "source": "Hacker News",
+                "time": "1d ago",
+                "relevance": 67
             }
         ]
     }
@@ -100,7 +165,7 @@ const NEWSLETTER_DATA = {
 
     papers: [
     {
-        "id": "arxiv-p92fe1cy",
+        "id": "arxiv-yqy321sx",
         "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
         "authors": "Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, Jonguk Cheon,…",
         "journal": "arXiv preprint",
@@ -109,7 +174,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.51199v1"
     },
     {
-        "id": "arxiv-oao7blpq",
+        "id": "arxiv-z4btskpd",
         "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
         "authors": "Jiahua Dong, Shuai Tang, Yu-Xiong Wang",
         "journal": "arXiv preprint",
@@ -118,7 +183,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.51197v1"
     },
     {
-        "id": "arxiv-3pupgl3n",
+        "id": "arxiv-85oxxuna",
         "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
         "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison…",
         "journal": "arXiv preprint",
@@ -127,7 +192,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.51192v1"
     },
     {
-        "id": "arxiv-1f0vj4a6",
+        "id": "arxiv-6o0cewc9",
         "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
         "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik…",
         "journal": "arXiv preprint",
@@ -136,7 +201,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.51184v1"
     },
     {
-        "id": "arxiv-wyojlnyk",
+        "id": "arxiv-258miusl",
         "title": "Clio: Long Video Generation with Memory Caching",
         "authors": "Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian, Ali…",
         "journal": "arXiv preprint",
@@ -145,7 +210,7 @@ const NEWSLETTER_DATA = {
         "url": "http://arxiv.org/abs/2612.51179v1"
     },
     {
-        "id": "arxiv-877x3o1l",
+        "id": "arxiv-uc3u5n08",
         "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
         "authors": "Zibing Wang, Mojtaba Safari, Shansong Wang, Mingzhe Hu,…",
         "journal": "arXiv preprint",
@@ -157,16 +222,16 @@ const NEWSLETTER_DATA = {
 
     repos: [
     {
-        "id": "gh-qdva65h1",
+        "id": "gh-e85nzpcv",
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": "278.7k",
+        "stars": "279.0k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-        "id": "gh-xjnzcgc3",
+        "id": "gh-urpic2sp",
         "name": "Significant-Gravitas/AutoGPT",
         "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or…",
         "stars": "188.9k",
@@ -175,7 +240,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
-        "id": "gh-2g55zqt2",
+        "id": "gh-29zh6ein",
         "name": "langgenius/dify",
         "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on…",
         "stars": "164.1k",
@@ -184,7 +249,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/langgenius/dify"
     },
     {
-        "id": "gh-zrsz6r9n",
+        "id": "gh-3g7lxeaw",
         "name": "huggingface/transformers",
         "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio,…",
         "stars": "170.6k",
@@ -193,7 +258,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/huggingface/transformers"
     },
     {
-        "id": "gh-sjn962y2",
+        "id": "gh-j06c6wkc",
         "name": "pytorch/pytorch",
         "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "stars": "106.6k",
@@ -202,7 +267,7 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/pytorch/pytorch"
     },
     {
-        "id": "gh-sia2xvua",
+        "id": "gh-vm2fufs3",
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "desc": "Stable Diffusion web UI",
         "stars": "165.5k",
@@ -211,10 +276,10 @@ const NEWSLETTER_DATA = {
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
     {
-        "id": "gh-rclhyr6a",
+        "id": "gh-x832v09i",
         "name": "Comfy-Org/ComfyUI",
         "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local…",
-        "stars": "154.2k",
+        "stars": "154.4k",
         "lang": "Python",
         "langColor": "#3572A5",
         "url": "https://github.com/Comfy-Org/ComfyUI"
